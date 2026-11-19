@@ -3,11 +3,11 @@
   "cycle_id": "week08-r3-confirmatory-20261116",
   "release_id": "pre-week08-g5r3r3-20261119",
   "gate": "G5",
-  "status": "G5_APPROVED_TAG_PENDING",
-  "generated_utc": "2026-11-19T18:20:10Z",
+  "status": "G5_PASS",
+  "generated_utc": "2026-11-19T18:26:36Z",
   "implementation_checkpoint": "98b56dac785aa455aad2c4d964b8e88869241402",
-  "release_commit": null,
-  "release_tag": null,
+  "release_commit": "f0368b7571db2d078504027ae611b0a9aee527d8",
+  "release_tag": "pre-week08-g5r3r3-20261119",
   "proposed_release_tag": "pre-week08-g5r3r3-20261119",
   "clean_worktree": true,
   "required_signoffs_complete": true,
@@ -66,7 +66,7 @@
     "reports/pre_week08_r3_source_registration.json"
   ],
   "g6_enrollment": {
-    "status": "BLOCKED_PENDING_G5_TAG_AND_FRESH_SOURCE",
+    "status": "BLOCKED_PENDING_FRESH_SOURCE",
     "reviewed_commit": null,
     "source_ids": [],
     "source_ledger_sha256": null,
@@ -74,7 +74,7 @@
     "source_registration_sha256": null
   },
   "g7_authorization": {
-    "status": "BLOCKED_PENDING_G5_TAG_G6",
+    "status": "BLOCKED_PENDING_G6",
     "authorization_id": null,
     "authorization_sha256": null
   },
@@ -82,7 +82,6 @@
     "authorized": false,
     "release_reviewer_approval_pending": true,
     "expected_remaining_blocks": [
-      "G5",
       "G6",
       "G7"
     ],
@@ -99,7 +98,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
-    "Release reviewer Md Moshiur Rahman approved the checkpoint, reviewed package, both incident dispositions, restored pre-enrollment boundary, Stage B rebinding, and proposed tag; the tag is not yet created or bound.",
+    "Release reviewer Md Moshiur Rahman approved the checkpoint, reviewed package, both incident dispositions, restored pre-enrollment boundary, and Stage B rebinding; annotated tag pre-week08-g5r3r3-20261119 is bound to release commit f0368b7571db2d078504027ae611b0a9aee527d8.",
     "The historical tags pre-week08-g5r3-20261117 and pre-week08-g5r3r2-20261117 remain immutable; their respective G5 and G5/G6 chains are ineligible for further authorization.",
     "The post-G6 regression failure was caused by a phase-state-coupled test fixture. The production evaluator and registration runtime did not require correction; the test fixture and governance inventory were remediated, the tracked pre-enrollment boundary was restored, and the disposition is reviewer-approved.",
     "The NGA source raw bytes were transferred and hashed under the historical G6 approval but were never previewed or decoded; no label, outcome, preparation, decision, registration attempt, or evaluation occurred.",
