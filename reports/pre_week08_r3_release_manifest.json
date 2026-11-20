@@ -4,7 +4,7 @@
   "release_id": "pre-week08-g5r3r4-20261120",
   "gate": "G5",
   "status": "G5_PASS",
-  "generated_utc": "2026-11-20T01:12:02Z",
+  "generated_utc": "2026-11-20T01:15:24Z",
   "implementation_checkpoint": "4e5d09e98581a27040b5a0129c60356898814ddf",
   "release_commit": "fb267f7f33e1619743992200295ad9392c2548ca",
   "release_tag": "pre-week08-g5r3r4-20261120",
@@ -99,6 +99,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "Post-tag verification passed on the exact bound live state: 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Every G5 technical-readiness check passes; readiness stops only at the intentionally absent G6 enrollment, with G7 deferred.",
     "Release reviewer Md Moshiur Rahman approved implementation checkpoint 4e5d09e98581a27040b5a0129c60356898814ddf, final package commit a02c1e325ec2d390eba255cd2bb1c41bdf1c0763, all three incident dispositions, the typed privacy-boundary contract, restored pre-enrollment boundary, and Stage B rebinding. Pre-tag verification passed with 99 focused tests and the complete 784-test suite (781 passed, 3 skipped, 0 failed), and annotated tag pre-week08-g5r3r4-20261120 is bound to release commit fb267f7f33e1619743992200295ad9392c2548ca.",
     "Historical tags pre-week08-g5r3-20261117, pre-week08-g5r3r2-20261117, and pre-week08-g5r3r3-20261119 remain immutable and are ineligible for their respective next gates.",
     "The r3r3 tag failed post-tag verification because the approved validation report renamed source_bytes_decoded. The canonical field is restored, and the review-package validator now machine-enforces every typed zero-decode privacy field before approval.",
