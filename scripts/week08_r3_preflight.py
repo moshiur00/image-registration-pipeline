@@ -51,6 +51,7 @@ CHECKLIST_REL = "docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md"
 VALIDATION_REL = "reports/pre_week08_r3_validation.json"
 G5_INCIDENT_REL = "reports/pre_week08_r3_g5_incident.json"
 G6_INCIDENT_REL = "reports/pre_week08_r3_g6_incident.json"
+G5R3_INCIDENT_REL = "reports/pre_week08_r3_g5r3_incident.json"
 SOURCE_REGISTRATION_REL = "reports/pre_week08_r3_source_registration.json"
 AUTHORIZATION_REL = "reports/pre_week08_r3_phase7_authorization.json"
 
@@ -93,6 +94,7 @@ CRITICAL_ARTIFACTS = frozenset({
     VALIDATION_REL,
     G5_INCIDENT_REL,
     G6_INCIDENT_REL,
+    G5R3_INCIDENT_REL,
     CHECKLIST_REL,
 })
 REVIEW_PACKAGE_ARTIFACTS = frozenset({
@@ -100,6 +102,7 @@ REVIEW_PACKAGE_ARTIFACTS = frozenset({
     VALIDATION_REL,
     G5_INCIDENT_REL,
     G6_INCIDENT_REL,
+    G5R3_INCIDENT_REL,
     CHECKLIST_REL,
 })
 RUNTIME_BINDINGS = {
@@ -614,6 +617,54 @@ def _pending_stage_b_errors(report: Mapping[str, Any]) -> list[str]:
     return errors
 
 
+PENDING_VALIDATION_PRIVACY_BOUNDARY = {
+    "fresh_sources_enrolled": 0,
+    "raw_source_bytes_transferred_and_hashed_without_decode": True,
+    "source_pixels_previewed": False,
+    "source_bytes_decoded": 0,
+    "labels_accessed": 0,
+    "scientific_outcomes_accessed": 0,
+    "registration_attempts": 0,
+    "policy_decisions": 0,
+    "evaluation_runs": 0,
+    "r3_output_roots_absent_or_empty": True,
+    "r2_holdout_reuse_permitted": False,
+}
+
+
+def _pending_validation_errors(
+    validation: Mapping[str, Any],
+    expected_checkpoint: Any,
+) -> list[str]:
+    """Validate the typed zero-decode evidence before human G5 review."""
+    errors = _self_hash_errors(
+        validation,
+        "report_payload_sha256",
+        "R3 G5 validation",
+    )
+    if validation.get("implementation_checkpoint") != expected_checkpoint:
+        errors.append("R3 G5 validation checkpoint mismatch")
+    if validation.get("status") != "PASS_TECHNICAL_REVIEW_READY":
+        errors.append("R3 G5 validation is not technically review-ready")
+    if validation.get("human_g5_decision") != "PENDING":
+        errors.append("R3 G5 validation invents a human decision")
+    privacy = (
+        validation.get("privacy_boundary")
+        if isinstance(validation.get("privacy_boundary"), dict)
+        else {}
+    )
+    for field, expected in PENDING_VALIDATION_PRIVACY_BOUNDARY.items():
+        if field not in privacy:
+            errors.append(f"R3 G5 validation privacy field is missing: {field}")
+            continue
+        observed = privacy[field]
+        if type(observed) is not type(expected) or observed != expected:
+            errors.append(
+                f"R3 G5 validation privacy field is invalid: {field}"
+            )
+    return errors
+
+
 def validate_review_package(root: Path = ROOT) -> dict[str, Any]:
     """Validate a tracked, clean, still-unapproved G5 review package."""
     errors: list[str] = []
@@ -712,13 +763,10 @@ def validate_review_package(root: Path = ROOT) -> dict[str, Any]:
 
     try:
         validation = read_json(root / VALIDATION_REL)
-        errors.extend(_self_hash_errors(validation, "report_payload_sha256", "R3 G5 validation"))
-        if validation.get("implementation_checkpoint") != release.get("implementation_checkpoint"):
-            errors.append("R3 G5 validation checkpoint mismatch")
-        if validation.get("status") != "PASS_TECHNICAL_REVIEW_READY":
-            errors.append("R3 G5 validation is not technically review-ready")
-        if validation.get("human_g5_decision") != "PENDING":
-            errors.append("R3 G5 validation invents a human decision")
+        errors.extend(_pending_validation_errors(
+            validation,
+            release.get("implementation_checkpoint"),
+        ))
     except (OSError, ValueError, json.JSONDecodeError) as exc:
         errors.append(f"invalid R3 G5 validation report: {exc}")
     checklist = safe_file(root, CHECKLIST_REL)

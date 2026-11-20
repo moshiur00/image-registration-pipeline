@@ -1,0 +1,77 @@
+{
+  "schema_version": "pre_week08_r3_g5r3_incident_v1",
+  "incident_id": "r3-g5r3-post-tag-validation-schema-test-20261119",
+  "recorded_utc": "2026-11-20T00:47:10Z",
+  "status": "REMEDIATED_PENDING_RENEWED_G5_REVIEW",
+  "historical_freeze": {
+    "release_commit": "f0368b7571db2d078504027ae611b0a9aee527d8",
+    "release_tag": "pre-week08-g5r3r3-20261119",
+    "tag_type": "annotated",
+    "manifest_binding_commit": "5bbcc52583beb6d09d9a10a8032bef8d2799ae57",
+    "invalidation_commit": "88bf6e1644f33e2bc12b55975424eb3c3f2009ca",
+    "disposition": "immutable_historical_nonconforming_freeze_not_eligible_for_g6"
+  },
+  "trigger": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider tests\\test_week08_r3_preflight.py tests\\test_week08_r3_reporting.py tests\\test_week08_final_evaluation.py tests\\test_week08_phase3_cli.py",
+    "failed_test": "tests/test_week08_r3_preflight.py::test_r3_candidate_evidence_is_self_hashed_zero_access_and_private",
+    "observed": "The approved validation report used privacy_boundary.source_pixels_decoded while the established validation evidence contract and test require privacy_boundary.source_bytes_decoded.",
+    "result": {
+      "focused_tests_passed": 97,
+      "focused_tests_failed": 1,
+      "full_suite_started": false
+    }
+  },
+  "root_cause": {
+    "category": "review_package_validation_schema_gap",
+    "description": "The review package renamed an established zero-decode evidence field after the exact-checkpoint test run. The review-package validator verified the validation self-hash, status, checkpoint, and pending human decision but did not verify the required privacy-boundary field names and typed values.",
+    "production_runtime_failure": false,
+    "scientific_evaluator_failure": false,
+    "registration_algorithm_failure": false,
+    "source_content_failure": false
+  },
+  "impact": {
+    "g5_freeze_valid_for_g6": false,
+    "g6_opened": false,
+    "g7_opened": false,
+    "new_source_enrolled": false,
+    "source_pixels_previewed": false,
+    "source_pixels_decoded": false,
+    "labels_accessed": false,
+    "scientific_outcomes_accessed": false,
+    "registration_attempts": 0,
+    "policy_decisions": 0,
+    "evaluation_runs": 0,
+    "r3_output_roots_created": false
+  },
+  "remediation": {
+    "restore_canonical_source_bytes_decoded_field": true,
+    "review_package_privacy_schema_machine_enforced": true,
+    "missing_renamed_or_wrong_typed_privacy_fields_block_review": true,
+    "incident_added_to_critical_artifact_inventory": true,
+    "targeted_tests": {
+      "passed": 7,
+      "failed": 0
+    },
+    "focused_tests": {
+      "passed": 99,
+      "failed": 0
+    },
+    "full_suite": {
+      "collected": 784,
+      "passed": 781,
+      "skipped": 3,
+      "failed": 0
+    }
+  },
+  "renewal_requirements": {
+    "new_implementation_checkpoint": true,
+    "renewed_stage_b_rebinding": true,
+    "renewed_g5_release_review": true,
+    "new_immutable_g5_tag": true,
+    "renewed_g6_custodian_rebinding": true,
+    "new_g7_one_run_authorization": true,
+    "historical_tags_must_not_move_or_be_deleted": true
+  },
+  "next": "Complete and test the validation-schema remediation, prepare a renewed G5 review package under proposed tag pre-week08-g5r3r4-20261120, and stop for release-reviewer approval before tagging or G6 rebinding.",
+  "incident_payload_sha256": "e004d40e8e29bb871025c08fde3a3b78d49d5fdac24d24a479e87175b0ad3c4b"
+}

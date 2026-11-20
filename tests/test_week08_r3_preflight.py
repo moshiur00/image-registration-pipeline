@@ -150,6 +150,46 @@ def test_pending_release_record_cannot_claim_human_or_later_gate_approval() -> N
     )
 
 
+def test_pending_validation_requires_typed_zero_decode_privacy_contract() -> None:
+    module = load_module()
+    checkpoint = "a" * 40
+
+    def sealed(privacy):
+        record = {
+            "implementation_checkpoint": checkpoint,
+            "status": "PASS_TECHNICAL_REVIEW_READY",
+            "human_g5_decision": "PENDING",
+            "privacy_boundary": dict(privacy),
+        }
+        record["report_payload_sha256"] = module.canonical_sha256(record)
+        return record
+
+    expected = dict(module.PENDING_VALIDATION_PRIVACY_BOUNDARY)
+    assert module._pending_validation_errors(sealed(expected), checkpoint) == []
+
+    for field in expected:
+        missing = dict(expected)
+        missing.pop(field)
+        errors = module._pending_validation_errors(sealed(missing), checkpoint)
+        assert any(field in error and "missing" in error for error in errors)
+
+    renamed = dict(expected)
+    renamed["source_pixels_decoded"] = renamed.pop("source_bytes_decoded")
+    errors = module._pending_validation_errors(sealed(renamed), checkpoint)
+    assert any(
+        "source_bytes_decoded" in error and "missing" in error
+        for error in errors
+    )
+
+    wrong_type = dict(expected)
+    wrong_type["source_bytes_decoded"] = False
+    errors = module._pending_validation_errors(sealed(wrong_type), checkpoint)
+    assert any(
+        "source_bytes_decoded" in error and "invalid" in error
+        for error in errors
+    )
+
+
 def test_strict_readiness_bridge_propagates_named_blockers(monkeypatch) -> None:
     from scripts import week08_prepare_holdout as prepare
     import scripts.week08_r3_preflight as preflight

@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_week08_r3_validation_v1",
   "cycle_id": "week08-r3-confirmatory-20261116",
-  "generated_utc": "2026-11-19T18:20:10Z",
-  "status": "PASS_RENEWED_G5_APPROVED",
+  "generated_utc": "2026-11-20T00:56:46Z",
+  "status": "PASS_TECHNICAL_REMEDIATION_RENEWED_G5_REVIEW_REQUIRED",
   "implementation_checkpoint": "98b56dac785aa455aad2c4d964b8e88869241402",
   "g3_checkpoint": {
     "commit": "1208c7d93da3646eb9a02c30ff59f21f530325d2",
@@ -64,7 +64,7 @@
     "fresh_sources_enrolled": 0,
     "raw_source_bytes_transferred_and_hashed_without_decode": true,
     "source_pixels_previewed": false,
-    "source_pixels_decoded": 0,
+    "source_bytes_decoded": 0,
     "labels_accessed": 0,
     "scientific_outcomes_accessed": 0,
     "registration_attempts": 0,
@@ -99,8 +99,17 @@
     "remediation_complete": true,
     "tracked_pre_enrollment_boundary_restored": true
   },
-  "human_g5_decision": "APPROVED",
-  "human_g5_approval": {
+  "g5r3_incident": {
+    "path": "reports/pre_week08_r3_g5r3_incident.json",
+    "incident_id": "r3-g5r3-post-tag-validation-schema-test-20261119",
+    "historical_tag": "pre-week08-g5r3r3-20261119",
+    "historical_freeze_valid_for_g6": false,
+    "source_or_label_exposure": false,
+    "scientific_execution_occurred": false,
+    "remediation_complete": true
+  },
+  "human_g5_decision": "INVALIDATED_REVIEW_REQUIRED",
+  "historical_human_g5_approval": {
     "reviewer": "Md Moshiur Rahman",
     "role": "release reviewer",
     "attested_utc": "2026-11-19T18:20:10Z",
@@ -117,6 +126,6 @@
     "benchmark_execution_authorized": false,
     "statement": "Approve the renewed R3 G5 release freeze and Stage B rebinding for implementation checkpoint 98b56dac785aa455aad2c4d964b8e88869241402, reviewed through package commit ef6968b86beeca9d9f658a9e06f696c4edc77711, including disposition of incidents r3-g5-post-tag-phase-state-test-20261117 and r3-g6-post-enrollment-phase-state-test-20261118, under proposed tag pre-week08-g5r3r3-20261119 as release reviewer Md Moshiur Rahman. I approve the restored tracked pre-enrollment boundary with zero currently enrolled sources, zero pixel preview or decode, zero label or outcome access, and zero prepare, decide, or evaluate activity. I acknowledge that pre-week08-g5r3-20261117 and pre-week08-g5r3r2-20261117 remain immutable historical evidence and their respective chains are ineligible for further authorization as documented. This approval does not authorize G6 source rebinding, synthetic ground-truth generation, G7, or benchmark execution."
   },
-  "next": "Commit and tag the approved renewed G5 freeze. G6 remains blocked pending tag binding and separate renewed custodian rebinding; G7 remains blocked.",
-  "report_payload_sha256": "2d7b0e07d6647acea739ec073e0c0e1dc9a53fc69c243df54973063eb8efd6fe"
+  "next": "Prepare a new committed G5 review package under proposed tag pre-week08-g5r3r4-20261120. G6 and G7 remain blocked.",
+  "report_payload_sha256": "bbf9800b493a84b99c4927d80080b5a12db2e14c3f75c0eb0adc5744ea1dafa7"
 }
