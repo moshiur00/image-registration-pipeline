@@ -2,7 +2,7 @@
 
 **Prepared:** 20 November 2026
 
-**Status:** G5 REVIEW PENDING
+**Status:** RENEWED G5 APPROVED - TAG CREATION AUTHORIZED
 
 **Cycle:** `week08-r3-confirmatory-20261116`
 
@@ -79,7 +79,8 @@ their respective next gates.
 - [x] No UI runtime or UI test path changed.
 - [x] The original 5/5 scenarios and 5/5 supplemental checks are unchanged
   inherited observations, not a new manual run.
-- [ ] Release reviewer approval of this renewed Stage B rebinding is pending.
+- [x] Release reviewer Md Moshiur Rahman approved this renewed Stage B
+  rebinding and all three incident dispositions at `2026-11-20T01:06:29Z`.
 
 ## Pre-enrollment and source boundary
 
@@ -91,19 +92,38 @@ their respective next gates.
   outcomes, preparation, decision, registration attempt, or evaluation ran.
 - [x] The NGA source is not currently enrolled. Rebinding it requires a valid
   new G5 freeze and a separate renewed custodian approval.
-- [x] G6 remains blocked pending renewed G5 and custodian rebinding.
+- [x] G6 remains blocked pending creation and binding of the renewed G5 tag,
+  followed by separate custodian rebinding.
 - [x] G7 remains blocked pending reviewed G5 and G6 evidence.
 
 ## Required G5 decision
 
 - **Requested reviewer:** Md Moshiur Rahman
 - **Role:** release reviewer
-- **Decision: PENDING**
-- **Attested UTC:** pending
+- **Decision: APPROVED**
+- **Attested UTC:** `2026-11-20T01:06:29Z`
 - **Reviewed implementation:** `4e5d09e98581a27040b5a0129c60356898814ddf`
-- **Reviewed package:** pending committed package object ID
-- **Candidate tag:** `pre-week08-g5r3r4-20261120` (not created)
+- **Reviewed package:** `a02c1e325ec2d390eba255cd2bb1c41bdf1c0763`
+- **Candidate tag:** `pre-week08-g5r3r4-20261120` authorized for creation
 
-Any future approval is limited to renewed G5, the three incident dispositions,
-and Stage B rebinding. It will not enroll a source, authorize G7, decode an
-image, generate synthetic ground truth, or execute the benchmark.
+Recorded approval statement:
+
+> Approve the renewed R3 G5 release freeze and Stage B rebinding for
+> implementation checkpoint 4e5d09e98581a27040b5a0129c60356898814ddf,
+> reviewed through final package commit a02c1e325ec2d390eba255cd2bb1c41bdf1c0763,
+> including disposition of incidents r3-g5-post-tag-phase-state-test-20261117,
+> r3-g6-post-enrollment-phase-state-test-20261118, and
+> r3-g5r3-post-tag-validation-schema-test-20261119, under proposed tag
+> pre-week08-g5r3r4-20261120 as release reviewer Md Moshiur Rahman. I approve
+> the machine-enforced typed privacy-boundary contract and restored tracked
+> pre-enrollment boundary with zero currently enrolled sources, zero
+> source-byte decoding, zero label or outcome access, and zero prepare, decide,
+> or evaluate activity. I acknowledge that pre-week08-g5r3-20261117,
+> pre-week08-g5r3r2-20261117, and pre-week08-g5r3r3-20261119 remain immutable
+> historical evidence and their respective chains are ineligible for further
+> authorization as documented. This approval does not authorize G6 source
+> rebinding, synthetic ground-truth generation, G7, or benchmark execution.
+
+This approval is limited to renewed G5, the three incident dispositions, and
+Stage B rebinding. G6 enrollment and G7 one-run authorization remain separate
+gates.
