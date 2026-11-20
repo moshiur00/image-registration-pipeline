@@ -280,16 +280,16 @@
       "human_scientific_attestation": "not_recorded",
       "release_review": "blocked_by_scientific_review",
       "fresh_holdout_required": true,
-      "next_work_package": "r3r4_g5_review_after_validation_schema_remediation",
+      "next_work_package": "r3r4_renewed_g5_release_review",
       "r3_cycle": {
         "cycle_id": "week08-r3-confirmatory-20261116",
-        "status": "validation_schema_remediation_complete_renewed_g5_review_pending",
+        "status": "technical_remediation_complete_renewed_g5_review_pending",
         "protocol": "docs/WEEK08_R3_CONFIRMATORY_CYCLE.md",
         "config": "configs/week08_r3_final_evaluation.yaml",
         "cycle_start": "reports/week08_r3_cycle_start.json",
         "g3_remediation": "reports/week08_r3_g3_remediation.json",
         "g3_status": "pass_technical_remediation",
-        "g5_candidate_commit": "98b56dac785aa455aad2c4d964b8e88869241402",
+        "g5_candidate_commit": "4e5d09e98581a27040b5a0129c60356898814ddf",
         "g5_release_manifest": "reports/pre_week08_r3_release_manifest.json",
         "g5_validation": "reports/pre_week08_r3_validation.json",
         "g5_stage_b_rebinding": "reports/pre_week08_r3_stage_b_rebinding.json",
@@ -302,9 +302,9 @@
         "g5_incident": "reports/pre_week08_r3_g5_incident.json",
         "g6_incident": "reports/pre_week08_r3_g6_incident.json",
         "g5r3_incident": "reports/pre_week08_r3_g5r3_incident.json",
-        "g5_status": "invalidated_post_tag_validation_schema_failure",
-        "g6_status": "blocked_invalid_g5",
-        "g7_status": "blocked_invalid_g5_g6",
+        "g5_status": "renewed_review_pending",
+        "g6_status": "blocked_pending_renewed_g5_and_custodian_rebinding",
+        "g7_status": "blocked_pending_g5_g6",
         "g8_status": "not_started",
         "fresh_sources_enrolled": 0,
         "raw_source_bytes_transferred_and_hashed_without_decode": true,
@@ -314,7 +314,7 @@
         "policy_decisions": 0,
         "evaluation_runs": 0,
         "r2_holdout_reuse_permitted": false,
-        "next_gate": "renewed_g5_review_package"
+        "next_gate": "renewed_g5_release_review"
       }
     }
   },

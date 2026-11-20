@@ -1,9 +1,9 @@
 {
   "schema_version": "pre_week08_r3_validation_v1",
   "cycle_id": "week08-r3-confirmatory-20261116",
-  "generated_utc": "2026-11-20T00:56:46Z",
-  "status": "PASS_TECHNICAL_REMEDIATION_RENEWED_G5_REVIEW_REQUIRED",
-  "implementation_checkpoint": "98b56dac785aa455aad2c4d964b8e88869241402",
+  "generated_utc": "2026-11-20T00:57:54Z",
+  "status": "PASS_TECHNICAL_REVIEW_READY",
+  "implementation_checkpoint": "4e5d09e98581a27040b5a0129c60356898814ddf",
   "g3_checkpoint": {
     "commit": "1208c7d93da3646eb9a02c30ff59f21f530325d2",
     "report_path": "reports/week08_r3_g3_remediation.json",
@@ -27,28 +27,32 @@
     "g7_one_run_authorization_required": true,
     "final_gate_is_read_only_before_first_decode": true,
     "missing_malformed_stale_or_tampered_metadata_blocks": true,
-    "r2_source_reuse_machine_rejected": true
+    "r2_source_reuse_machine_rejected": true,
+    "pending_validation_privacy_contract_machine_enforced": true
   },
   "validation": {
+    "targeted_privacy_contract_tests_passed": 7,
+    "targeted_privacy_contract_tests_failed": 0,
     "focused_command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider tests\\test_week08_r3_preflight.py tests\\test_week08_r3_reporting.py tests\\test_week08_final_evaluation.py tests\\test_week08_phase3_cli.py",
-    "focused_tests_passed": 98,
+    "focused_tests_passed": 99,
     "focused_tests_skipped": 0,
     "focused_tests_failed": 0,
     "full_temp_setup": [
-      "$r3Temp = 'E:\\project\\image-registration-pipeline\\r3_full_20261119.tmp'",
+      "$r3Temp = 'E:\\project\\image-registration-pipeline\\r3r4_full_checkpoint_20261120.tmp'",
       "New-Item -ItemType Directory -Path $r3Temp",
       "$env:TEMP = $r3Temp; $env:TMP = $r3Temp"
     ],
-    "full_command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider --basetemp E:\\project\\image-registration-pipeline\\r3_full_20261119.tmp\\basetemp",
-    "tests_collected": 783,
-    "tests_passed": 780,
+    "full_command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider --basetemp E:\\project\\image-registration-pipeline\\r3r4_full_checkpoint_20261120.tmp\\basetemp",
+    "tests_collected": 784,
+    "tests_passed": 781,
     "tests_skipped": 3,
     "tests_failed": 0,
     "git_diff_check": "PASS",
     "candidate_preflight": "PASS",
     "historical_phase9_scientific_audit": "PASS",
     "temp_strategy": "The counted rerun used a fresh Git-ignored repository-scoped E: temp root and disabled pytest cache writes.",
-    "discarded_infrastructure_run": "An earlier run using the ACL-problematic C: pytest temp root exhausted that volume and was discarded; its partial results are not release evidence."
+    "discarded_c_temp_run": "An earlier run using the ACL-problematic C: pytest temp root exhausted that volume and is not release evidence.",
+    "rejected_r3r3_post_tag_run": "The r3r3 post-tag focused run produced 97 passed and 1 failed; the full suite was not started. It is incident evidence, not passing validation evidence."
   },
   "stage_b": {
     "base_validation_path": "reports/pre_week08_stage_b_validation.json",
@@ -57,7 +61,7 @@
     "rebinding_path": "reports/pre_week08_r3_stage_b_rebinding.json",
     "ui_runtime_or_ui_test_paths_changed": false,
     "manual_evidence_inherited": "5/5 scenarios and 5/5 supplemental checks; not rerun",
-    "human_rebinding_decision": "APPROVED"
+    "human_rebinding_decision": "PENDING"
   },
   "privacy_boundary": {
     "r3_private_intake_git_ignored": true,
@@ -108,24 +112,7 @@
     "scientific_execution_occurred": false,
     "remediation_complete": true
   },
-  "human_g5_decision": "INVALIDATED_REVIEW_REQUIRED",
-  "historical_human_g5_approval": {
-    "reviewer": "Md Moshiur Rahman",
-    "role": "release reviewer",
-    "attested_utc": "2026-11-19T18:20:10Z",
-    "implementation_checkpoint": "98b56dac785aa455aad2c4d964b8e88869241402",
-    "reviewed_package_commit": "ef6968b86beeca9d9f658a9e06f696c4edc77711",
-    "authorized_tag": "pre-week08-g5r3r3-20261119",
-    "g5_incident_disposition_approved": true,
-    "g6_incident_disposition_approved": true,
-    "historical_tags_acknowledged_immutable_and_ineligible": true,
-    "restored_tracked_pre_enrollment_boundary_approved": true,
-    "g6_source_rebinding_authorized": false,
-    "synthetic_ground_truth_generation_authorized": false,
-    "g7_authorized": false,
-    "benchmark_execution_authorized": false,
-    "statement": "Approve the renewed R3 G5 release freeze and Stage B rebinding for implementation checkpoint 98b56dac785aa455aad2c4d964b8e88869241402, reviewed through package commit ef6968b86beeca9d9f658a9e06f696c4edc77711, including disposition of incidents r3-g5-post-tag-phase-state-test-20261117 and r3-g6-post-enrollment-phase-state-test-20261118, under proposed tag pre-week08-g5r3r3-20261119 as release reviewer Md Moshiur Rahman. I approve the restored tracked pre-enrollment boundary with zero currently enrolled sources, zero pixel preview or decode, zero label or outcome access, and zero prepare, decide, or evaluate activity. I acknowledge that pre-week08-g5r3-20261117 and pre-week08-g5r3r2-20261117 remain immutable historical evidence and their respective chains are ineligible for further authorization as documented. This approval does not authorize G6 source rebinding, synthetic ground-truth generation, G7, or benchmark execution."
-  },
-  "next": "Prepare a new committed G5 review package under proposed tag pre-week08-g5r3r4-20261120. G6 and G7 remain blocked.",
-  "report_payload_sha256": "bbf9800b493a84b99c4927d80080b5a12db2e14c3f75c0eb0adc5744ea1dafa7"
+  "human_g5_decision": "PENDING",
+  "next": "Obtain release-reviewer approval of the final committed r3r4 package before creating a new G5 tag. G6 and G7 remain blocked.",
+  "report_payload_sha256": "b6942866eba22cc89304f08eab25b3c4cba67d3224cce7f49d749f81327c44fa"
 }

@@ -1,34 +1,34 @@
 {
   "schema_version": "pre_week08_r3_release_manifest_v1",
   "cycle_id": "week08-r3-confirmatory-20261116",
-  "release_id": "pre-week08-g5r3r3-20261119",
+  "release_id": "pre-week08-g5r3r4-20261120",
   "gate": "G5",
-  "status": "INVALIDATED_POST_TAG_VALIDATION_SCHEMA_FAILURE",
-  "generated_utc": "2026-11-20T00:45:21Z",
-  "implementation_checkpoint": "98b56dac785aa455aad2c4d964b8e88869241402",
-  "release_commit": "f0368b7571db2d078504027ae611b0a9aee527d8",
-  "release_tag": "pre-week08-g5r3r3-20261119",
-  "proposed_release_tag": "pre-week08-g5r3r3-20261119",
+  "status": "R3_REVIEW_PENDING",
+  "generated_utc": "2026-11-20T00:57:54Z",
+  "implementation_checkpoint": "4e5d09e98581a27040b5a0129c60356898814ddf",
+  "release_commit": null,
+  "release_tag": null,
+  "proposed_release_tag": "pre-week08-g5r3r4-20261120",
   "clean_worktree": true,
   "required_signoffs_complete": false,
   "reviewer": {
     "requested_reviewer": "Md Moshiur Rahman",
-    "name": "Md Moshiur Rahman",
+    "name": null,
     "role": "release reviewer",
-    "decision": "APPROVED",
-    "attested_utc": "2026-11-19T18:20:10Z"
+    "decision": "PENDING",
+    "attested_utc": null
   },
   "stage_b_binding": {
     "base_validation_path": "reports/pre_week08_stage_b_validation.json",
     "base_validation_sha256": "1d807cb94b1e93be6113b8b9b2ce967d932a45d5bdc836089ca56e846c433398",
     "base_tested_commit": "2cb75adef4e616b34f70d7697c781b23ab861174",
     "rebinding_path": "reports/pre_week08_r3_stage_b_rebinding.json",
-    "rebinding_sha256": "112c3026da23f7fdf1e78dba1bbcb1d80d5d7c8e22ddb0f81c051112f4ca16ad",
-    "implementation_checkpoint": "98b56dac785aa455aad2c4d964b8e88869241402",
+    "rebinding_sha256": "2f7c725763e3a93653798875cd7a3abd9151514e379b02c5e55090b63116ddb8",
+    "implementation_checkpoint": "4e5d09e98581a27040b5a0129c60356898814ddf",
     "frozen_ui_version": "v0.2",
     "manual_evidence": "5/5 scenarios and 5/5 supplemental checks inherited unchanged, not rerun",
     "ui_runtime_or_ui_test_paths_changed": false,
-    "review_status": "APPROVED"
+    "review_status": "PENDING"
   },
   "dependency_environment": {
     "lock_path": "reports/pre_week08_dependency_lock.txt",
@@ -40,23 +40,24 @@
     "configs/week07_day01_frozen_methods.yaml": "fa251674b5d7b2c078645e92c3662161ecbeef8dcab7c059d7ecdc4a46f45ec5",
     "configs/week08_frozen_baseline.json": "03306f1b71453865944f611eb2da934be35f817d0bca78b11e4a36eb9989da01",
     "configs/week08_r3_final_evaluation.yaml": "198a3f35d23a0f351ba9fe7c08e24932b8a8efc9364f08b313ec291200fe55ea",
-    "docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md": "17e108b0f4a114a39a4c3f28b58d21567608b238e1d8b85522a23641d22d20f1",
+    "docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md": "98d0e5011183ac8ceef84160da3db5af133f458f0ae378ee1b275341ecf2aa25",
     "outputs/week07_day04_calibration/tentative_policy_not_for_ui.json": "408bd3d8c68ede75c92bdc8b9a615c9d66cffe8162d3e4e2a105b0af00e45a93",
     "reports/pre_week08_r3_g5_incident.json": "b3b11bed827f763c3a83040253482dcba89e20847a025cf875df6d255d7382a9",
+    "reports/pre_week08_r3_g5r3_incident.json": "c806798044eab3981af3f0b92e7473c62f1238536be1acc8f19d3c5e32c8ac88",
     "reports/pre_week08_r3_g6_incident.json": "78a83353e37f3b2498c57ec36df607a24b90b0ffabb38b4f09ac32ac2ebc7f04",
-    "reports/pre_week08_r3_stage_b_rebinding.json": "112c3026da23f7fdf1e78dba1bbcb1d80d5d7c8e22ddb0f81c051112f4ca16ad",
-    "reports/pre_week08_r3_validation.json": "99c4d0aee8e1f889c6ddb3c4928b3f7cc3e2272e02634b416cf36a6b4efec66a",
+    "reports/pre_week08_r3_stage_b_rebinding.json": "2f7c725763e3a93653798875cd7a3abd9151514e379b02c5e55090b63116ddb8",
+    "reports/pre_week08_r3_validation.json": "7dbafffeefddd35a3fa5f1ab3058637b67daf7fb3b7c7df085510d0112ac5c6a",
     "reports/pre_week08_stage_b_validation.json": "1d807cb94b1e93be6113b8b9b2ce967d932a45d5bdc836089ca56e846c433398",
     "reports/week08_r3_g3_remediation.json": "27ae317ef5781b9a74caa111835ad4829fe02d8637d0fc9e8cc0f139df92b138",
     "scripts/week08_final_evaluation.py": "e6f9f95cbbab65fd2622975f77d783c9810c95e6f7b1760030b7743536d67aa0",
     "scripts/week08_prepare_holdout.py": "dbf83c2188a1889fbc77444427f863c7113d906616cbdedb2978d323b143dff2",
-    "scripts/week08_r3_preflight.py": "7dde9f9e6c01eb44fb924646421006b340260b90062961f139525238c79f0599",
+    "scripts/week08_r3_preflight.py": "e9278be927848593efdce354fa9a0897ada62d842d3711a9465122f57e545c95",
     "scripts/week08_r3_reporting.py": "16df2feca0697139a4cad72193370148d9f361cf208edd3c69af0fcab4c96937",
     "src/image_registration/week7_calibration.py": "44fec86c2acde61c0f908871fe532440d67a364cc524a76782d576a19218ee5c",
     "src/image_registration/week8_evaluation.py": "c29151916c8128e623e742e8c6c91e93fc043cd0da28df7d7e0dd6200129a722",
     "tests/test_week08_final_evaluation.py": "172f5413aa2519817f1d3deb96e102291d29b19aca5396237fd1c94683351429",
     "tests/test_week08_phase3_cli.py": "e521af7e0d7330763b6a238fdd9b862d31e535751c6aeeec33fbbd5252377b7f",
-    "tests/test_week08_r3_preflight.py": "06a6a712f96aad6703da780f88f97be7a32e4572e4c783d89a075dcff67b7c37"
+    "tests/test_week08_r3_preflight.py": "24cee61f91d5e55eff358abfb3a1fc70857a75c431c848fa69b2d63cc9a0032a"
   },
   "post_release_metadata_allowlist": [
     "configs/week08_r3_source_use_ledger.json",
@@ -66,7 +67,7 @@
     "reports/pre_week08_r3_source_registration.json"
   ],
   "g6_enrollment": {
-    "status": "BLOCKED_INVALID_G5",
+    "status": "BLOCKED_PENDING_G5_AND_FRESH_SOURCE",
     "reviewed_commit": null,
     "source_ids": [],
     "source_ledger_sha256": null,
@@ -74,7 +75,7 @@
     "source_registration_sha256": null
   },
   "g7_authorization": {
-    "status": "BLOCKED_INVALID_G5_G6",
+    "status": "BLOCKED_PENDING_G5_G6",
     "authorization_id": null,
     "authorization_sha256": null
   },
@@ -99,12 +100,11 @@
     "evaluation_runs": 0
   },
   "limitations": [
-    "Post-tag verification failed before G6: 97 focused tests passed and 1 failed because the approved validation report renamed the established privacy field source_bytes_decoded to source_pixels_decoded. The complete suite was not started, and tag pre-week08-g5r3r3-20261119 is immutable historical evidence but ineligible for G6.",
-    "Release reviewer Md Moshiur Rahman approved the checkpoint, reviewed package, both incident dispositions, restored pre-enrollment boundary, and Stage B rebinding; annotated tag pre-week08-g5r3r3-20261119 is bound to release commit f0368b7571db2d078504027ae611b0a9aee527d8.",
-    "The historical tags pre-week08-g5r3-20261117 and pre-week08-g5r3r2-20261117 remain immutable; their respective G5 and G5/G6 chains are ineligible for further authorization.",
-    "The post-G6 regression failure was caused by a phase-state-coupled test fixture. The production evaluator and registration runtime did not require correction; the test fixture and governance inventory were remediated, the tracked pre-enrollment boundary was restored, and the disposition is reviewer-approved.",
+    "This remains a human-unapproved G5 review package until a release reviewer explicitly approves implementation checkpoint 4e5d09e98581a27040b5a0129c60356898814ddf, the final package commit, all three incident dispositions, Stage B rebinding, and proposed tag pre-week08-g5r3r4-20261120.",
+    "Historical tags pre-week08-g5r3-20261117, pre-week08-g5r3r2-20261117, and pre-week08-g5r3r3-20261119 remain immutable and are ineligible for their respective next gates.",
+    "The r3r3 tag failed post-tag verification because the approved validation report renamed source_bytes_decoded. The canonical field is restored, and the review-package validator now machine-enforces every typed zero-decode privacy field before approval.",
     "The NGA source raw bytes were transferred and hashed under the historical G6 approval but were never previewed or decoded; no label, outcome, preparation, decision, registration attempt, or evaluation occurred.",
-    "The NGA source is not currently enrolled. Rebinding it for renewed G6 requires the new G5 freeze and separate renewed data-custodian approval.",
+    "The NGA source is not currently enrolled. Rebinding it for renewed G6 requires a valid new G5 freeze and separate renewed data-custodian approval.",
     "A single independent artwork source can support only source-specific software evidence and cannot establish cross-source, anatomical, clinical, population, modality-wide, or external validity."
   ]
 }
