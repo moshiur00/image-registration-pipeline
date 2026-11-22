@@ -4,7 +4,7 @@
   "release_id": "pre-week08-g5r3r4-20261120",
   "gate": "G5",
   "status": "G5_PASS",
-  "generated_utc": "2026-11-22T22:55:26Z",
+  "generated_utc": "2026-11-22T22:59:40Z",
   "implementation_checkpoint": "4e5d09e98581a27040b5a0129c60356898814ddf",
   "release_commit": "fb267f7f33e1619743992200295ad9392c2548ca",
   "release_tag": "pre-week08-g5r3r4-20261120",
@@ -77,16 +77,14 @@
     "source_registration_sha256": "23a5d0a8e0e0fd74990a71619171f6ae6ffb6470894af1186d4e8e8e7f5c41ab"
   },
   "g7_authorization": {
-    "status": "BLOCKED_PENDING_REVIEWER_AUTHORIZATION",
-    "authorization_id": null,
-    "authorization_sha256": null
+    "status": "PASS",
+    "authorization_id": "g7-r3r4-nga106382-20261122",
+    "authorization_sha256": "139f265eb85b65b5dc95540545f91b05be5eac3e6809dafdaf9c155493d035a6"
   },
   "final_readiness": {
-    "authorized": false,
-    "release_reviewer_approval_pending": true,
-    "expected_remaining_blocks": [
-      "G7"
-    ],
+    "authorized": true,
+    "release_reviewer_approval_pending": false,
+    "expected_remaining_blocks": [],
     "week08_benchmark_executed": false,
     "real_week08_pixels_accessed": false,
     "real_week08_labels_accessed": false
@@ -100,6 +98,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "Release reviewer Md Moshiur Rahman approved G7 authorization g7-r3r4-nga106382-20261122 for exactly one prepare, decide, evaluate sequence, with resumes limited to infrastructure failures. Claims remain restricted to source-specific software evidence; publication, redistribution, NGA endorsement, and execution beyond the authorized sequence remain prohibited.",
     "Post-G6 binding verification passed on manifest binding commit a4a41340a64601b3a9f93579fa1e1ede434d3795: technical readiness passed with G7 deferred, final readiness blocked only on the absent G7 authorization, all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed.",
     "Post-tag verification passed on the exact bound live state: 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Every G5 technical-readiness check passes; readiness stops only at the intentionally absent G6 enrollment, with G7 deferred.",
     "Release reviewer Md Moshiur Rahman approved implementation checkpoint 4e5d09e98581a27040b5a0129c60356898814ddf, final package commit a02c1e325ec2d390eba255cd2bb1c41bdf1c0763, all three incident dispositions, the typed privacy-boundary contract, restored pre-enrollment boundary, and Stage B rebinding. Pre-tag verification passed with 99 focused tests and the complete 784-test suite (781 passed, 3 skipped, 0 failed), and annotated tag pre-week08-g5r3r4-20261120 is bound to release commit fb267f7f33e1619743992200295ad9392c2548ca.",
