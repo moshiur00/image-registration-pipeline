@@ -4,7 +4,7 @@
   "release_id": "pre-week08-g5r3r4-20261120",
   "gate": "G5",
   "status": "G5_PASS",
-  "generated_utc": "2026-11-22T22:47:41Z",
+  "generated_utc": "2026-11-22T22:52:07Z",
   "implementation_checkpoint": "4e5d09e98581a27040b5a0129c60356898814ddf",
   "release_commit": "fb267f7f33e1619743992200295ad9392c2548ca",
   "release_tag": "pre-week08-g5r3r4-20261120",
@@ -67,8 +67,8 @@
     "reports/pre_week08_r3_source_registration.json"
   ],
   "g6_enrollment": {
-    "status": "ENROLLED_PENDING_REVIEW_COMMIT",
-    "reviewed_commit": null,
+    "status": "PASS",
+    "reviewed_commit": "1720481d8327a2701a57e5022ffda794fb30ec1f",
     "source_ids": [
       "nga_106382_self_portrait_1889"
     ],
@@ -77,7 +77,7 @@
     "source_registration_sha256": "23a5d0a8e0e0fd74990a71619171f6ae6ffb6470894af1186d4e8e8e7f5c41ab"
   },
   "g7_authorization": {
-    "status": "BLOCKED_PENDING_G6",
+    "status": "BLOCKED_PENDING_REVIEWER_AUTHORIZATION",
     "authorization_id": null,
     "authorization_sha256": null
   },
@@ -85,7 +85,6 @@
     "authorized": false,
     "release_reviewer_approval_pending": true,
     "expected_remaining_blocks": [
-      "G6",
       "G7"
     ],
     "week08_benchmark_executed": false,
@@ -106,7 +105,7 @@
     "Historical tags pre-week08-g5r3-20261117, pre-week08-g5r3r2-20261117, and pre-week08-g5r3r3-20261119 remain immutable and are ineligible for their respective next gates.",
     "The r3r3 tag failed post-tag verification because the approved validation report renamed source_bytes_decoded. The canonical field is restored, and the review-package validator now machine-enforces every typed zero-decode privacy field before approval.",
     "The NGA source raw bytes were transferred and hashed under the historical G6 approval but were never previewed or decoded; no label, outcome, preparation, decision, registration attempt, or evaluation occurred.",
-    "The scientifically unexposed NGA source and renewed data-custodian approval are enrolled against pre-week08-g5r3r4-20261120; G6 remains pending until this package is bound to its reviewed enrollment commit.",
+    "G6 passed with the scientifically unexposed NGA source, renewed data-custodian approval, raw-byte identity validation without pixel decode, and binding to reviewed enrollment commit 1720481d8327a2701a57e5022ffda794fb30ec1f. The exact enrollment commit passed all 99 focused tests.",
     "The historical private intake and ground-truth sidecars remain immutable. New Git-ignored R3r4 rebinding sidecars hash-bind the same raw source, stable lineage, and preregistered ground-truth route to the current freeze without redownload, image decode, label access, ground-truth generation, or benchmark execution.",
     "A single independent artwork source can support only source-specific software evidence and cannot establish cross-source, anatomical, clinical, population, modality-wide, or external validity."
   ]
