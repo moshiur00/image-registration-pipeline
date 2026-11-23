@@ -3,14 +3,14 @@
   "cycle_id": "week08-r3-confirmatory-20261116",
   "release_id": "pre-week08-g5r3r4-20261120",
   "gate": "G5",
-  "status": "G5_PASS",
-  "generated_utc": "2026-11-22T22:59:40Z",
+  "status": "INVALIDATED_POST_G7_REGRESSION",
+  "generated_utc": "2026-11-23T17:21:52Z",
   "implementation_checkpoint": "4e5d09e98581a27040b5a0129c60356898814ddf",
   "release_commit": "fb267f7f33e1619743992200295ad9392c2548ca",
   "release_tag": "pre-week08-g5r3r4-20261120",
   "proposed_release_tag": "pre-week08-g5r3r4-20261120",
   "clean_worktree": true,
-  "required_signoffs_complete": true,
+  "required_signoffs_complete": false,
   "reviewer": {
     "requested_reviewer": "Md Moshiur Rahman",
     "name": "Md Moshiur Rahman",
@@ -67,7 +67,7 @@
     "reports/pre_week08_r3_source_registration.json"
   ],
   "g6_enrollment": {
-    "status": "PASS",
+    "status": "INVALIDATED_POST_G7_REGRESSION",
     "reviewed_commit": "1720481d8327a2701a57e5022ffda794fb30ec1f",
     "source_ids": [
       "nga_106382_self_portrait_1889"
@@ -77,14 +77,18 @@
     "source_registration_sha256": "23a5d0a8e0e0fd74990a71619171f6ae6ffb6470894af1186d4e8e8e7f5c41ab"
   },
   "g7_authorization": {
-    "status": "PASS",
+    "status": "INVALIDATED_POST_AUTHORIZATION_TEST_FAILURE",
     "authorization_id": "g7-r3r4-nga106382-20261122",
     "authorization_sha256": "139f265eb85b65b5dc95540545f91b05be5eac3e6809dafdaf9c155493d035a6"
   },
   "final_readiness": {
-    "authorized": true,
-    "release_reviewer_approval_pending": false,
-    "expected_remaining_blocks": [],
+    "authorized": false,
+    "release_reviewer_approval_pending": true,
+    "expected_remaining_blocks": [
+      "G5",
+      "G6",
+      "G7"
+    ],
     "week08_benchmark_executed": false,
     "real_week08_pixels_accessed": false,
     "real_week08_labels_accessed": false
@@ -98,6 +102,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "The R3r4 G5/G6/G7 chain is invalid for execution because post-authorization focused verification exposed a module-alias test-isolation defect: final readiness passed, but the required focused suite finished with 98 passed and 1 failed. Authorization g7-r3r4-nga106382-20261122 was not consumed; no prepare, source decode, synthetic generation, label or outcome access, decision, registration attempt, evaluation, or canonical output occurred.",
     "Release reviewer Md Moshiur Rahman approved G7 authorization g7-r3r4-nga106382-20261122 for exactly one prepare, decide, evaluate sequence, with resumes limited to infrastructure failures. Claims remain restricted to source-specific software evidence; publication, redistribution, NGA endorsement, and execution beyond the authorized sequence remain prohibited.",
     "Post-G6 binding verification passed on manifest binding commit a4a41340a64601b3a9f93579fa1e1ede434d3795: technical readiness passed with G7 deferred, final readiness blocked only on the absent G7 authorization, all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed.",
     "Post-tag verification passed on the exact bound live state: 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Every G5 technical-readiness check passes; readiness stops only at the intentionally absent G6 enrollment, with G7 deferred.",
