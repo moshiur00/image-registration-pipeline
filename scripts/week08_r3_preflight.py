@@ -52,6 +52,7 @@ VALIDATION_REL = "reports/pre_week08_r3_validation.json"
 G5_INCIDENT_REL = "reports/pre_week08_r3_g5_incident.json"
 G6_INCIDENT_REL = "reports/pre_week08_r3_g6_incident.json"
 G5R3_INCIDENT_REL = "reports/pre_week08_r3_g5r3_incident.json"
+G7_INCIDENT_REL = "reports/pre_week08_r3_g7_incident.json"
 SOURCE_REGISTRATION_REL = "reports/pre_week08_r3_source_registration.json"
 AUTHORIZATION_REL = "reports/pre_week08_r3_phase7_authorization.json"
 
@@ -95,6 +96,7 @@ CRITICAL_ARTIFACTS = frozenset({
     G5_INCIDENT_REL,
     G6_INCIDENT_REL,
     G5R3_INCIDENT_REL,
+    G7_INCIDENT_REL,
     CHECKLIST_REL,
 })
 REVIEW_PACKAGE_ARTIFACTS = frozenset({
@@ -103,6 +105,7 @@ REVIEW_PACKAGE_ARTIFACTS = frozenset({
     G5_INCIDENT_REL,
     G6_INCIDENT_REL,
     G5R3_INCIDENT_REL,
+    G7_INCIDENT_REL,
     CHECKLIST_REL,
 })
 RUNTIME_BINDINGS = {

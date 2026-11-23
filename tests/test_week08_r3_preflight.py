@@ -192,7 +192,7 @@ def test_pending_validation_requires_typed_zero_decode_privacy_contract() -> Non
 
 def test_strict_readiness_bridge_propagates_named_blockers(monkeypatch) -> None:
     from scripts import week08_prepare_holdout as prepare
-    import scripts.week08_r3_preflight as preflight
+    import week08_r3_preflight as preflight
 
     monkeypatch.setattr(preflight, "run_preflight", lambda *_a, **_k: {
         "readiness": "BLOCK",

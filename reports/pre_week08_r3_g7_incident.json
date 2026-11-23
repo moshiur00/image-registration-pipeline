@@ -1,0 +1,103 @@
+{
+  "schema_version": "pre_week08_r3_g7_incident_v1",
+  "incident_id": "r3-g7-post-authorization-module-alias-test-20261123",
+  "recorded_utc": "2026-11-23T17:26:02Z",
+  "status": "REMEDIATED_PENDING_RENEWED_G5_G6_G7_REVIEW",
+  "historical_chain": {
+    "g5_release_commit": "fb267f7f33e1619743992200295ad9392c2548ca",
+    "g5_release_tag": "pre-week08-g5r3r4-20261120",
+    "g5_manifest_binding_commit": "8b6afde9ae598c16c49645c46ae6cf0d2613fdd4",
+    "g5_post_tag_verification_commit": "58fb2afad5a260130005c02ef381c1021f2ec209",
+    "g6_enrollment_commit": "1720481d8327a2701a57e5022ffda794fb30ec1f",
+    "g6_binding_commit": "a4a41340a64601b3a9f93579fa1e1ede434d3795",
+    "g6_verification_commit": "d7ae1517b04588dae11d58fe75469b4028a8f6d6",
+    "g7_authorization_commit": "2ea261edfb42c6d236389d8d52406d6fd36f8969",
+    "g7_authorization_id": "g7-r3r4-nga106382-20261122",
+    "invalidation_commit": "86dbbc33091d2b29431761870b279f940f947513",
+    "disposition": "immutable_historical_nonconforming_g5_g6_g7_chain_not_eligible_for_execution"
+  },
+  "trigger": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider tests\\test_week08_r3_preflight.py tests\\test_week08_r3_reporting.py tests\\test_week08_final_evaluation.py tests\\test_week08_phase3_cli.py",
+    "failed_test": "tests/test_week08_r3_preflight.py::test_strict_readiness_bridge_propagates_named_blockers",
+    "observed": "The test monkeypatched scripts.week08_r3_preflight while the strict preparation bridge imports the distinct top-level module week08_r3_preflight. Before G7, the real gate independently returned BLOCK and masked the ineffective monkeypatch; after G7, the real gate correctly returned PASS and exposed the test-isolation defect.",
+    "failure": "Failed: DID NOT RAISE ValueError",
+    "final_readiness_before_test": "PASS",
+    "result": {
+      "focused_tests_passed": 98,
+      "focused_tests_failed": 1,
+      "full_suite_started": false
+    }
+  },
+  "root_cause": {
+    "category": "python_module_alias_test_isolation_defect",
+    "description": "The safety test patched a different module object from the one imported by the runtime bridge and therefore depended on mutable live gate state. The strict runtime gate, evaluator, registration methods, and enrolled source were not defective.",
+    "runtime_gate_failure": false,
+    "scientific_evaluator_failure": false,
+    "registration_algorithm_failure": false,
+    "source_content_failure": false,
+    "data_or_label_exposure": false
+  },
+  "impact": {
+    "g5_freeze_valid_for_execution": false,
+    "g6_enrollment_valid_for_execution": false,
+    "g7_authorization_valid_for_execution": false,
+    "g7_authorization_consumed": false,
+    "source_pixels_previewed": false,
+    "source_pixels_decoded": false,
+    "synthetic_ground_truth_generated": false,
+    "labels_accessed": false,
+    "scientific_outcomes_accessed": false,
+    "prepare_executed": false,
+    "registration_attempts": 0,
+    "policy_decisions": 0,
+    "evaluation_runs": 0,
+    "r3_output_roots_created": false
+  },
+  "source_disposition": {
+    "source_id": "nga_106382_self_portrait_1889",
+    "sha256": "d0892e50daa20d8a3d9168b9e6e86d2884fca81ad78d4ee2ff25b809cfe74e32",
+    "metadata_only_authorization_changes_scientific_prior_use_status": false,
+    "scientific_freshness_preserved": true,
+    "same_source_may_be_rebound_after_renewed_g5": true,
+    "renewed_g6_custodian_approval_required": true,
+    "new_holdout_required": false,
+    "basis": "The authorization was never consumed: no source pixel, label, outcome, synthetic-ground-truth generation, prepare, decide, evaluate, or benchmark action occurred."
+  },
+  "remediation": {
+    "production_runtime_files_changed": [],
+    "test_files_changed": [
+      "tests/test_week08_r3_preflight.py"
+    ],
+    "preflight_governance_files_changed": [
+      "scripts/week08_r3_preflight.py"
+    ],
+    "strict_bridge_import_unchanged": "week08_r3_preflight",
+    "test_now_patches_actual_runtime_module": true,
+    "live_phase_state_no_longer_masks_the_test": true,
+    "targeted_tests": {
+      "passed": 1,
+      "failed": 0
+    },
+    "focused_tests": {
+      "passed": 99,
+      "failed": 0
+    },
+    "full_suite": {
+      "collected": 784,
+      "passed": 781,
+      "skipped": 3,
+      "failed": 0
+    }
+  },
+  "renewal_requirements": {
+    "new_implementation_checkpoint": true,
+    "renewed_stage_b_rebinding": true,
+    "renewed_g5_release_review": true,
+    "new_immutable_g5_tag": true,
+    "renewed_g6_custodian_rebinding": true,
+    "new_g7_one_run_authorization": true,
+    "historical_tags_and_authorizations_must_not_move_or_be_deleted": true
+  },
+  "next": "Commit the test-isolation remediation and incident evidence, restore the tracked pre-enrollment boundary, prepare a renewed G5 review package under proposed tag pre-week08-g5r3r5-20261123, and stop for release-reviewer approval before tagging or source rebinding.",
+  "incident_payload_sha256": "f1d4d8477e42fea3c4c3b192cd71d1ba50500df170666e64566b69d056b0a608"
+}
