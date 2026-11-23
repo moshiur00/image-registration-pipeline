@@ -4,7 +4,7 @@
   "release_id": "pre-week08-g5r3r5-20261123",
   "gate": "G5",
   "status": "G5_PASS",
-  "generated_utc": "2026-11-23T18:12:05Z",
+  "generated_utc": "2026-11-23T18:30:05Z",
   "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
   "release_commit": "f692e3fff8d69794304aa56a99214873d79db6ac",
   "release_tag": "pre-week08-g5r3r5-20261123",
@@ -68,12 +68,14 @@
     "reports/pre_week08_r3_source_registration.json"
   ],
   "g6_enrollment": {
-    "status": "BLOCKED_PENDING_FRESH_SOURCE",
+    "status": "ENROLLED_PENDING_REVIEW_COMMIT",
     "reviewed_commit": null,
-    "source_ids": [],
-    "source_ledger_sha256": null,
-    "holdout_manifest_sha256": null,
-    "source_registration_sha256": null
+    "source_ids": [
+      "nga_106382_self_portrait_1889"
+    ],
+    "source_ledger_sha256": "0e7a3e9dd5b1095506cfa033133f80e0a9b9ef4734f009d5ad079ab05fc9902e",
+    "holdout_manifest_sha256": "beda4f668cf5d961fc30dabb4ad10705d939f36fdf9d16954da2c480c4216b08",
+    "source_registration_sha256": "3db5c15342cc8f5b9b2a1b1562bb6c62900ef7dedf6b193382292567ff723c0f"
   },
   "g7_authorization": {
     "status": "BLOCKED_PENDING_G6",
@@ -92,7 +94,7 @@
     "real_week08_labels_accessed": false
   },
   "activity_counters": {
-    "fresh_sources_enrolled": 0,
+    "fresh_sources_enrolled": 1,
     "source_bytes_decoded": 0,
     "labels_accessed": 0,
     "registration_attempts": 0,
@@ -100,6 +102,8 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "The scientifically unexposed NGA source and renewed data-custodian approval are enrolled against pre-week08-g5r3r5-20261123; G6 remains pending until this package is bound to its reviewed enrollment commit.",
+    "The historical private intake and R3r4 ground-truth sidecars remain immutable. New Git-ignored R3r5 rebinding sidecars hash-bind the same raw source, stable lineage, and preregistered ground-truth route to the current freeze without redownload, image decode, label access, ground-truth generation, or benchmark execution.",
     "Post-tag verification passed on the exact bound live state: all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Every G5 and Stage B check passes; readiness stops only at the intentionally absent G6 enrollment, with G7 deferred.",
     "Pre-tag verification passed on release commit f692e3fff8d69794304aa56a99214873d79db6ac: candidate readiness passed, all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Annotated tag pre-week08-g5r3r5-20261123 is bound to that exact commit.",
     "Release reviewer Md Moshiur Rahman approved implementation checkpoint f52d05b567a4f273a6ce04f9cd7b84cb681bc26e, reviewed package commit 403cf4c67a424db4c582944e390cffaabd413b6e, all four incident dispositions, the phase-independent blocker-test remediation, restored pre-enrollment boundary, Stage B rebinding, and proposed tag pre-week08-g5r3r5-20261123; pre-tag verification is pending.",
