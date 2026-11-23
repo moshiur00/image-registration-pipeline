@@ -4,7 +4,7 @@
   "release_id": "pre-week08-g5r3r5-20261123",
   "gate": "G5",
   "status": "G5_PASS",
-  "generated_utc": "2026-11-23T18:06:04Z",
+  "generated_utc": "2026-11-23T18:12:05Z",
   "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
   "release_commit": "f692e3fff8d69794304aa56a99214873d79db6ac",
   "release_tag": "pre-week08-g5r3r5-20261123",
@@ -100,6 +100,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "Post-tag verification passed on the exact bound live state: all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Every G5 and Stage B check passes; readiness stops only at the intentionally absent G6 enrollment, with G7 deferred.",
     "Pre-tag verification passed on release commit f692e3fff8d69794304aa56a99214873d79db6ac: candidate readiness passed, all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Annotated tag pre-week08-g5r3r5-20261123 is bound to that exact commit.",
     "Release reviewer Md Moshiur Rahman approved implementation checkpoint f52d05b567a4f273a6ce04f9cd7b84cb681bc26e, reviewed package commit 403cf4c67a424db4c582944e390cffaabd413b6e, all four incident dispositions, the phase-independent blocker-test remediation, restored pre-enrollment boundary, Stage B rebinding, and proposed tag pre-week08-g5r3r5-20261123; pre-tag verification is pending.",
     "The R3r4 G5/G6/G7 chain is immutable historical evidence but ineligible for execution because post-authorization focused verification exposed a module-alias test-isolation defect. Authorization g7-r3r4-nga106382-20261122 was not consumed and cannot transfer to the renewed freeze.",
