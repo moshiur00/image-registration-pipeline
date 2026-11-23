@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_week08_r3_validation_v1",
   "cycle_id": "week08-r3-confirmatory-20261116",
-  "generated_utc": "2026-11-23T17:43:52Z",
-  "status": "PASS_TECHNICAL_REVIEW_READY",
+  "generated_utc": "2026-11-23T17:59:40Z",
+  "status": "PASS_RENEWED_G5_APPROVED",
   "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
   "g3_checkpoint": {
     "commit": "1208c7d93da3646eb9a02c30ff59f21f530325d2",
@@ -55,7 +55,7 @@
     "rebinding_path": "reports/pre_week08_r3_stage_b_rebinding.json",
     "ui_runtime_or_ui_test_paths_changed": false,
     "manual_evidence_inherited": "5/5 scenarios and 5/5 supplemental checks; not rerun",
-    "human_rebinding_decision": "PENDING"
+    "human_rebinding_decision": "APPROVED"
   },
   "privacy_boundary": {
     "r3_private_intake_git_ignored": true,
@@ -86,18 +86,29 @@
     "all_remediated": true,
     "all_historical_chains_immutable": true
   },
-  "human_g5_decision": "PENDING",
-  "human_g5_review": {
-    "requested_reviewer": "Md Moshiur Rahman",
+  "human_g5_decision": "APPROVED",
+  "human_g5_approval": {
+    "reviewer": "Md Moshiur Rahman",
     "role": "release reviewer",
-    "candidate_tag": "pre-week08-g5r3r5-20261123",
-    "stage_b_rebinding_pending": true,
-    "four_incident_dispositions_pending": true,
+    "attested_utc": "2026-11-23T17:59:40Z",
+    "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
+    "reviewed_package_commit": "403cf4c67a424db4c582944e390cffaabd413b6e",
+    "authorized_tag": "pre-week08-g5r3r5-20261123",
+    "g5_incident_disposition_approved": true,
+    "g6_incident_disposition_approved": true,
+    "g5r3_incident_disposition_approved": true,
+    "g7_incident_disposition_approved": true,
+    "phase_independent_blocker_test_approved": true,
+    "stage_b_rebinding_approved": true,
+    "historical_tags_acknowledged_immutable_and_ineligible": true,
+    "r3r4_g7_authorization_acknowledged_unconsumed_and_nontransferable": true,
+    "restored_tracked_pre_enrollment_boundary_approved": true,
     "g6_source_rebinding_authorized": false,
     "synthetic_ground_truth_generation_authorized": false,
     "g7_authorized": false,
-    "benchmark_execution_authorized": false
+    "benchmark_execution_authorized": false,
+    "statement": "Approve the renewed R3 G5 release freeze and Stage B rebinding for implementation checkpoint f52d05b567a4f273a6ce04f9cd7b84cb681bc26e, reviewed through package commit 403cf4c67a424db4c582944e390cffaabd413b6e, including disposition of incidents r3-g5-post-tag-phase-state-test-20261117, r3-g6-post-enrollment-phase-state-test-20261118, r3-g5r3-post-tag-validation-schema-test-20261119, and r3-g7-post-authorization-module-alias-test-20261123, under proposed tag pre-week08-g5r3r5-20261123 as release reviewer Md Moshiur Rahman. I approve the phase-independent blocker-test remediation, inherited Stage B evidence, and restored pre-enrollment boundary with zero enrolled sources, source-byte decoding, label or outcome access, synthetic-ground-truth generation, registration attempts, policy decisions, or evaluations. I acknowledge that pre-week08-g5r3-20261117, pre-week08-g5r3r2-20261117, pre-week08-g5r3r3-20261119, and pre-week08-g5r3r4-20261120 remain immutable historical evidence and are ineligible for their respective next gates or execution. I acknowledge that G7 authorization g7-r3r4-nga106382-20261122 was not consumed but cannot transfer to the renewed freeze. This approval does not authorize G6 source rebinding, synthetic-ground-truth generation, G7, or benchmark execution."
   },
-  "next": "Commit the technical review package, validate it as a clean pending package, and stop for renewed human G5 and Stage B approval before tag creation, source rebinding, or execution.",
-  "report_payload_sha256": "fe9c0eb4d32a085d42d10c3d472c0d27ef333a85458145c63b3d5031882ae078"
+  "next": "Commit and test the approved renewed G5 state before creating its annotated tag. G6 and G7 remain blocked.",
+  "report_payload_sha256": "6ffdee1d31b2294c1d622e7522cb7cc5b7a6408f74e7a935e899df84b451e84e"
 }

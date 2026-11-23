@@ -2,7 +2,7 @@
 
 **Prepared:** 23 November 2026
 
-**Status:** G5 REVIEW PENDING
+**Status:** RENEWED G5 APPROVED - TAG CREATION AUTHORIZED
 
 **Cycle:** `week08-r3-confirmatory-20261116`
 
@@ -80,7 +80,8 @@ execution.
 - [x] No UI runtime or UI test path changed.
 - [x] The original 5/5 scenarios and 5/5 supplemental checks are unchanged
   inherited observations, not a new manual run.
-- [ ] Renewed Stage B rebinding approval is pending from Md Moshiur Rahman.
+- [x] Release reviewer Md Moshiur Rahman approved renewed Stage B inheritance
+  and all four incident dispositions at `2026-11-23T17:59:40Z`.
 
 ## Pre-enrollment and source boundary
 
@@ -99,17 +100,34 @@ execution.
 
 - **Requested reviewer:** Md Moshiur Rahman
 - **Role:** release reviewer
-- **Decision: PENDING**
+- **Decision: APPROVED**
+- **Attested UTC:** `2026-11-23T17:59:40Z`
 - **Reviewed implementation:** `f52d05b567a4f273a6ce04f9cd7b84cb681bc26e`
-- **Candidate tag:** `pre-week08-g5r3r5-20261123`
+- **Reviewed package:** `403cf4c67a424db4c582944e390cffaabd413b6e`
+- **Candidate tag:** `pre-week08-g5r3r5-20261123` authorized for creation
 
-Required approval scope:
+Recorded approval statement:
 
-- the phase-independent blocker-test remediation;
-- all four incident dispositions;
-- the restored zero-access pre-enrollment boundary;
-- renewed Stage B inheritance; and
-- acknowledgement that R3r4 is immutable but ineligible for execution.
+> Approve the renewed R3 G5 release freeze and Stage B rebinding for
+> implementation checkpoint f52d05b567a4f273a6ce04f9cd7b84cb681bc26e,
+> reviewed through package commit 403cf4c67a424db4c582944e390cffaabd413b6e,
+> including disposition of incidents r3-g5-post-tag-phase-state-test-20261117,
+> r3-g6-post-enrollment-phase-state-test-20261118,
+> r3-g5r3-post-tag-validation-schema-test-20261119, and
+> r3-g7-post-authorization-module-alias-test-20261123, under proposed tag
+> pre-week08-g5r3r5-20261123 as release reviewer Md Moshiur Rahman. I approve
+> the phase-independent blocker-test remediation, inherited Stage B evidence,
+> and restored pre-enrollment boundary with zero enrolled sources, source-byte
+> decoding, label or outcome access, synthetic-ground-truth generation,
+> registration attempts, policy decisions, or evaluations. I acknowledge that
+> pre-week08-g5r3-20261117, pre-week08-g5r3r2-20261117,
+> pre-week08-g5r3r3-20261119, and pre-week08-g5r3r4-20261120 remain immutable
+> historical evidence and are ineligible for their respective next gates or
+> execution. I acknowledge that G7 authorization
+> g7-r3r4-nga106382-20261122 was not consumed but cannot transfer to the
+> renewed freeze. This approval does not authorize G6 source rebinding,
+> synthetic-ground-truth generation, G7, or benchmark execution.
 
-This pending package does not authorize tag creation, G6 source rebinding,
-synthetic ground-truth generation, G7, or benchmark execution.
+This approval is limited to renewed G5, the four incident dispositions, and
+Stage B rebinding. G6 enrollment and G7 one-run authorization remain separate
+gates.
