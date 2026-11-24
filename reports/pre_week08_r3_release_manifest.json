@@ -4,7 +4,7 @@
   "release_id": "pre-week08-g5r3r5-20261123",
   "gate": "G5",
   "status": "G5_PASS",
-  "generated_utc": "2026-11-24T15:17:16Z",
+  "generated_utc": "2026-11-24T15:35:18Z",
   "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
   "release_commit": "f692e3fff8d69794304aa56a99214873d79db6ac",
   "release_tag": "pre-week08-g5r3r5-20261123",
@@ -78,16 +78,14 @@
     "source_registration_sha256": "3db5c15342cc8f5b9b2a1b1562bb6c62900ef7dedf6b193382292567ff723c0f"
   },
   "g7_authorization": {
-    "status": "BLOCKED_PENDING_REVIEWER_AUTHORIZATION",
-    "authorization_id": null,
-    "authorization_sha256": null
+    "status": "PASS",
+    "authorization_id": "g7-r3r5-nga106382-20261124",
+    "authorization_sha256": "46b475be935f767cd88a7963961c569daf0564be7b6711f9cf01cb79aef19748"
   },
   "final_readiness": {
-    "authorized": false,
-    "release_reviewer_approval_pending": true,
-    "expected_remaining_blocks": [
-      "G7"
-    ],
+    "authorized": true,
+    "release_reviewer_approval_pending": false,
+    "expected_remaining_blocks": [],
     "week08_benchmark_executed": false,
     "real_week08_pixels_accessed": false,
     "real_week08_labels_accessed": false
@@ -101,6 +99,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "Release reviewer Md Moshiur Rahman approved G7 authorization g7-r3r5-nga106382-20261124 for exactly one prepare, decide, evaluate sequence, with resumes limited to infrastructure failures. The current R3r5 chain is machine-recorded as NO_R3_INCIDENT; all four historical incident dispositions are accepted, and the unconsumed R3r4 authorization remains nontransferable. Claims remain restricted to source-specific software evidence; publication, redistribution, NGA endorsement, prohibited generalizations, and execution beyond the authorized sequence remain prohibited.",
     "Post-G6 binding verification passed on manifest binding commit 19c26346e59955ef0c245db614e5416aaadf5db1: technical readiness passed with G7 deferred, final readiness blocked only on the absent G7 authorization, all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed.",
     "G6 passed with the scientifically unexposed NGA source, renewed data-custodian approval, reused raw-byte identity validation without pixel decode, and binding to reviewed enrollment commit b0c9f701c8bca12889fdad63bbe449d84d18dffa. The exact enrollment commit passed all 99 focused tests.",
     "The historical private intake and R3r4 ground-truth sidecars remain immutable. New Git-ignored R3r5 rebinding sidecars hash-bind the same raw source, stable lineage, and preregistered ground-truth route to the current freeze without redownload, image decode, label access, ground-truth generation, or benchmark execution.",
