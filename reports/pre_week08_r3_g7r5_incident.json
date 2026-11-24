@@ -1,0 +1,134 @@
+{
+  "schema_version": "pre_week08_r3_g7r5_incident_v1",
+  "incident_id": "r3-g7r5-predecode-receipt-check-name-mismatch-20261124",
+  "recorded_utc": "2026-11-24T16:05:15Z",
+  "status": "REMEDIATED_PENDING_RENEWED_G5_G6_G7_REVIEW",
+  "historical_chain": {
+    "g5_release_commit": "f692e3fff8d69794304aa56a99214873d79db6ac",
+    "g5_release_tag": "pre-week08-g5r3r5-20261123",
+    "g5_manifest_binding_commit": "d7f2c58c1ef14653dce85ed82477e02531b6f5d0",
+    "g5_post_tag_verification_commit": "720715104cb719a4b1d698a8f68760138d71c072",
+    "g6_enrollment_commit": "b0c9f701c8bca12889fdad63bbe449d84d18dffa",
+    "g6_binding_commit": "19c26346e59955ef0c245db614e5416aaadf5db1",
+    "g6_verification_commit": "3300108e89614942ea10a1d965cc212417c6e33b",
+    "g7_authorization_commit": "c5edb2b6d08840e5589ab036b09e441df9979c4d",
+    "g7_authorization_id": "g7-r3r5-nga106382-20261124",
+    "invalidation_commit": "cb13868e12253ae8002c52b8154667ab94de2851",
+    "disposition": "immutable_historical_nonconforming_g5_g6_g7_chain_not_eligible_for_execution"
+  },
+  "trigger": {
+    "command": ".venv\\Scripts\\python.exe scripts\\week08_prepare_holdout.py --config configs\\week08_r3_final_evaluation.yaml",
+    "error": "ERROR: Final readiness receipt lacks a passing Phase 7 authorization check.",
+    "observed": "The strict R3 preflight passed and the prepare bridge persisted a valid metadata-only receipt containing a PASS check named r3_g7_one_run_authorization. The production receipt verifier then rejected it because it searched only for the legacy R2 name strict_phase7_authorization.",
+    "final_readiness_before_prepare": "PASS",
+    "post_authorization_validation": {
+      "focused_tests": {
+        "passed": 99,
+        "failed": 0
+      },
+      "full_suite_initial_attempt": {
+        "passed": 700,
+        "skipped": 1,
+        "failed": 5,
+        "errors": 78,
+        "classification": "infrastructure_disk_exhaustion"
+      },
+      "full_suite_infrastructure_retry": {
+        "collected": 784,
+        "passed": 781,
+        "skipped": 3,
+        "failed": 0
+      }
+    },
+    "prepare_result": {
+      "prepare_command_invocations": 1,
+      "prepare_completed": false,
+      "first_source_decode_reached": false,
+      "pairs_prepared": 0,
+      "receipt_path": "outputs/week08_r3_final/final_readiness_receipt.json",
+      "receipt_file_sha256": "e11e2df30b683daa09c123392a2117699ab4a855d54072099a3169bb4bedd260",
+      "receipt_payload_sha256": "490e0951f4cabe3695944221b09225873987884b8ba909af5eccbe9a9a1eb2e9",
+      "preflight_report_sha256": "bc322590c1a1e6bbca3f92199726046f400d67c3c7b3c53c488114d270259961"
+    }
+  },
+  "root_cause": {
+    "category": "production_receipt_authorization_check_name_mismatch",
+    "description": "The R3 preflight and receipt generator used the authoritative check name r3_g7_one_run_authorization, but verify_final_readiness_receipt retained the legacy R2-only name strict_phase7_authorization. Existing tests handcrafted the legacy name or mocked verification, so they did not exercise the live R3 generator-to-verifier contract.",
+    "runtime_gate_failure": true,
+    "scientific_evaluator_failure": false,
+    "registration_algorithm_failure": false,
+    "source_content_failure": false,
+    "data_or_label_exposure": false
+  },
+  "impact": {
+    "g5_freeze_valid_for_execution": false,
+    "g6_enrollment_valid_for_execution": false,
+    "g7_authorization_valid_for_execution": false,
+    "g7_authorization_consumed": true,
+    "source_pixels_previewed": false,
+    "source_pixels_decoded": false,
+    "synthetic_ground_truth_generated": false,
+    "labels_accessed": false,
+    "scientific_outcomes_accessed": false,
+    "prepare_command_invocations": 1,
+    "prepare_completed": false,
+    "registration_attempts": 0,
+    "policy_decisions": 0,
+    "evaluation_runs": 0,
+    "r3_output_roots_created": true,
+    "metadata_receipt_only": true,
+    "canonical_scientific_outputs_created": false
+  },
+  "source_disposition": {
+    "source_id": "nga_106382_self_portrait_1889",
+    "sha256": "d0892e50daa20d8a3d9168b9e6e86d2884fca81ad78d4ee2ff25b809cfe74e32",
+    "metadata_only_receipt_changes_scientific_prior_use_status": false,
+    "scientific_freshness_preserved": true,
+    "same_source_may_be_rebound_after_renewed_g5": true,
+    "renewed_g6_custodian_approval_required": true,
+    "new_holdout_required": false,
+    "basis": "The failed-closed prepare attempt wrote only the strict readiness receipt and stopped before the first image decoder call, pair generation, label access, registration attempt, decision, or evaluation."
+  },
+  "remediation": {
+    "production_runtime_files_changed": [
+      "scripts/week08_final_evaluation.py"
+    ],
+    "test_files_changed": [
+      "tests/test_week08_phase3_cli.py"
+    ],
+    "preflight_governance_files_changed": [
+      "scripts/week08_r3_preflight.py"
+    ],
+    "cycle_specific_check_name_required": true,
+    "r3_expected_check": "r3_g7_one_run_authorization",
+    "legacy_expected_check": "strict_phase7_authorization",
+    "permissive_either_name_acceptance_prohibited": true,
+    "live_generator_to_verifier_test_added": true,
+    "r3_legacy_name_rejection_test_added": true,
+    "targeted_tests": {
+      "passed": 2,
+      "failed": 0
+    },
+    "focused_tests": {
+      "passed": 100,
+      "failed": 0
+    },
+    "full_suite": {
+      "collected": 785,
+      "passed": 782,
+      "skipped": 3,
+      "failed": 0
+    }
+  },
+  "renewal_requirements": {
+    "new_implementation_checkpoint": true,
+    "renewed_stage_b_rebinding": true,
+    "renewed_g5_release_review": true,
+    "new_immutable_g5_tag": true,
+    "renewed_g6_custodian_rebinding": true,
+    "new_g7_one_run_authorization": true,
+    "historical_tags_and_authorizations_must_not_move_or_be_deleted": true
+  },
+  "next": "Commit the receipt-verifier remediation and incident evidence, remove the active metadata-only receipt after its hashes are recorded, restore the tracked pre-enrollment boundary, prepare a renewed G5 review package under proposed tag pre-week08-g5r3r6-20261124, and stop for release-reviewer approval before tagging or source rebinding.",
+  "incident_payload_sha256": "30b8394ab421b7bf21755a7ca9efb846b15f62d5f3382f2687a21f165133cb9d"
+}

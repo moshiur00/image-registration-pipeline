@@ -473,6 +473,75 @@ def test_final_readiness_receipt_binds_release_manifest_and_authorization(
         final_cli.verify_final_readiness_receipt(config, receipt_path)
 
 
+def test_r3_generated_readiness_receipt_requires_r3_g7_check(
+    tmp_path: Path, monkeypatch,
+) -> None:
+    config_path = tmp_path / "week08_r3.yaml"
+    config_path.write_text("schema_version: test\n", encoding="utf-8")
+    release_path = tmp_path / "release.json"
+    authorization_path = tmp_path / "authorization.json"
+    ledger_path = tmp_path / "ledger.json"
+    enrollment_path = tmp_path / "enrollment.json"
+    registration_path = tmp_path / "registration.json"
+    release_path.write_text(json.dumps({"release_id": "r3"}), encoding="utf-8")
+    authorization = {
+        "authorization_id": "g7-r3-test",
+        "release": {"release_commit": "a" * 40, "release_tag": "r3-tag"},
+    }
+    authorization_path.write_text(json.dumps(authorization), encoding="utf-8")
+    ledger_path.write_text(json.dumps({"week08_sources": []}), encoding="utf-8")
+    enrollment_path.write_text(json.dumps({"source_ids": []}), encoding="utf-8")
+    registration_path.write_text(json.dumps({"status": "test"}), encoding="utf-8")
+    config = {
+        "cycle_id": final_cli.R3_CYCLE_ID,
+        "safety": {
+            "phase7_authorization": {
+                "release_manifest_path": str(release_path),
+                "authorization_path": str(authorization_path),
+                "source_registration_path": str(registration_path),
+            },
+        },
+        "sources": {
+            "ledger_path": str(ledger_path),
+            "enrollment_manifest_path": str(enrollment_path),
+        },
+        "frozen_assets": {
+            "method_catalog": {"sha256": "1" * 64},
+            "policy": {"sha256": "2" * 64},
+        },
+    }
+    report = {
+        "readiness": "PASS",
+        "mode": "final_readiness",
+        "phase7_authorization_required": True,
+        "checks": [{"check": "r3_g7_one_run_authorization", "status": "PASS"}],
+    }
+
+    monkeypatch.setattr(final_cli, "ROOT", tmp_path)
+    monkeypatch.setattr(final_cli, "R3_CONFIG", config_path)
+    monkeypatch.setattr(final_cli, "runner_code_sha256", lambda _config: "3" * 64)
+    monkeypatch.setattr(prepare_cli, "canonical_config_path", lambda _config: config_path)
+    monkeypatch.setattr(prepare_cli, "runner_code_sha256", lambda _config: "3" * 64)
+
+    receipt_path = tmp_path / "r3-receipt.json"
+    receipt_path.write_text(
+        json.dumps(prepare_cli._final_readiness_receipt(config, report)),
+        encoding="utf-8",
+    )
+    assert final_cli.verify_final_readiness_receipt(config, receipt_path)[
+        "phase7_authorization_id"
+    ] == "g7-r3-test"
+
+    legacy_report = deepcopy(report)
+    legacy_report["checks"][0]["check"] = "strict_phase7_authorization"
+    receipt_path.write_text(
+        json.dumps(prepare_cli._final_readiness_receipt(config, legacy_report)),
+        encoding="utf-8",
+    )
+    with pytest.raises(ValueError, match="r3_g7_one_run_authorization"):
+        final_cli.verify_final_readiness_receipt(config, receipt_path)
+
+
 def test_recommendation_criteria_are_loaded_from_preregistration() -> None:
     config = final_cli.load_yaml(final_cli.DEFAULT_CONFIG)
     criteria = final_cli.recommendation_criteria(config)

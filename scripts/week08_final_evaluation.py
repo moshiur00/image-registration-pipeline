@@ -41,6 +41,7 @@ from image_registration.overlap import overlap_fraction, transformed_support_mas
 DEFAULT_CONFIG = ROOT / "configs/week08_final_evaluation.yaml"
 R3_CONFIG = ROOT / "configs/week08_r3_final_evaluation.yaml"
 FINAL_READINESS_RECEIPT_VERSION = "week08_final_readiness_receipt_v3"
+R3_CYCLE_ID = "week08-r3-confirmatory-20261116"
 
 
 class _UniqueSafeLoader(yaml.SafeLoader):
@@ -159,7 +160,7 @@ def load_protocol(
 
 
 def canonical_config_path(config: Mapping[str, Any]) -> Path:
-    return R3_CONFIG if config.get("cycle_id") == "week08-r3-confirmatory-20261116" else DEFAULT_CONFIG
+    return R3_CONFIG if config.get("cycle_id") == R3_CYCLE_ID else DEFAULT_CONFIG
 
 
 def prior_experiment_ids(config: Mapping[str, Any]) -> set[str]:
@@ -453,12 +454,20 @@ def verify_final_readiness_receipt(
     if report.get("phase7_authorization_required") is not True:
         raise ValueError("Final readiness receipt was not produced by authorization-required mode.")
     checks = report.get("checks") if isinstance(report.get("checks"), list) else []
+    expected_authorization_check = (
+        "r3_g7_one_run_authorization"
+        if config.get("cycle_id") == R3_CYCLE_ID
+        else "strict_phase7_authorization"
+    )
     authorization_checks = [
         item for item in checks
-        if isinstance(item, dict) and item.get("check") == "strict_phase7_authorization"
+        if isinstance(item, dict) and item.get("check") == expected_authorization_check
     ]
     if len(authorization_checks) != 1 or authorization_checks[0].get("status") != "PASS":
-        raise ValueError("Final readiness receipt lacks a passing Phase 7 authorization check.")
+        raise ValueError(
+            "Final readiness receipt lacks a passing Phase 7 authorization check "
+            f"({expected_authorization_check})."
+        )
     if receipt.get("preflight_report_sha256") != canonical_sha256(report):
         raise ValueError("Final readiness receipt preflight report hash mismatch.")
     receipt["receipt_sha256"] = received_hash
