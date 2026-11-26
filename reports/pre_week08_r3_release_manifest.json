@@ -4,7 +4,7 @@
   "release_id": "pre-week08-g5r3r6-20261124",
   "gate": "G5",
   "status": "G5_PASS",
-  "generated_utc": "2026-11-26T15:16:47Z",
+  "generated_utc": "2026-11-26T15:31:55Z",
   "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
   "release_commit": "e32dfbd48c7cc9133a84fdf25c870cc203b751c7",
   "release_tag": "pre-week08-g5r3r6-20261124",
@@ -102,6 +102,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "Post-G6 binding verification passed on manifest binding commit 8feb6393c6ba8b11467d4ffc4d641891bd0c931a: technical readiness passed with G7 deferred, final readiness blocked only on the absent G7 authorization, all 100 focused tests passed, and the complete 785-test suite finished with 782 passed, 3 skipped, and 0 failed.",
     "G6 passed with the scientifically unexposed NGA source, renewed data-custodian approval, reused raw-byte identity validation without pixel decode, and binding to reviewed enrollment commit fb48cf9f713bc0bdcb83db48a1c9859e315e7f41. The exact enrollment commit passed all 100 focused tests.",
     "The historical private intake and R3r5 ground-truth sidecars remain immutable. New Git-ignored R3r6 rebinding sidecars hash-bind the same raw source, stable lineage, and preregistered ground-truth route to the current freeze without redownload, image decode, pair preparation, label or outcome access, ground-truth generation, registration attempt, policy decision, or evaluation.",
     "Post-tag verification passed on the exact bound live state: all 100 focused tests passed, and the complete 785-test suite finished with 782 passed, 3 skipped, and 0 failed. Every G5 and Stage B check passes; readiness stops only at the intentionally absent G6 enrollment, with G7 deferred.",
