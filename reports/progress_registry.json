@@ -280,31 +280,33 @@
       "human_scientific_attestation": "not_recorded",
       "release_review": "blocked_by_scientific_review",
       "fresh_holdout_required": true,
-      "next_work_package": "r3r5_pre_tag_verification",
+      "next_work_package": "r3r6_g5_review",
       "r3_cycle": {
         "cycle_id": "week08-r3-confirmatory-20261116",
-        "status": "r3r5_g5_approved_pre_tag_verification_pending",
+        "status": "r3r6_g5_review_pending",
         "protocol": "docs/WEEK08_R3_CONFIRMATORY_CYCLE.md",
         "config": "configs/week08_r3_final_evaluation.yaml",
         "cycle_start": "reports/week08_r3_cycle_start.json",
         "g3_remediation": "reports/week08_r3_g3_remediation.json",
         "g3_status": "pass_technical_remediation",
-        "g5_candidate_commit": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
+        "g5_candidate_commit": "2721133ff337c3924dc55a581a832270ae2b6e6d",
         "g5_release_manifest": "reports/pre_week08_r3_release_manifest.json",
         "g5_validation": "reports/pre_week08_r3_validation.json",
         "g5_stage_b_rebinding": "reports/pre_week08_r3_stage_b_rebinding.json",
-        "g5_proposed_tag": "pre-week08-g5r3r5-20261123",
+        "g5_proposed_tag": "pre-week08-g5r3r6-20261124",
         "g5_historical_invalid_tags": [
           "pre-week08-g5r3-20261117",
           "pre-week08-g5r3r2-20261117",
           "pre-week08-g5r3r3-20261119",
-          "pre-week08-g5r3r4-20261120"
+          "pre-week08-g5r3r4-20261120",
+          "pre-week08-g5r3r5-20261123"
         ],
         "g5_incident": "reports/pre_week08_r3_g5_incident.json",
         "g6_incident": "reports/pre_week08_r3_g6_incident.json",
         "g5r3_incident": "reports/pre_week08_r3_g5r3_incident.json",
         "g7_incident": "reports/pre_week08_r3_g7_incident.json",
-        "g5_status": "renewed_approved_tag_creation_authorized_pending_pre_tag_tests",
+        "g7r5_incident": "reports/pre_week08_r3_g7r5_incident.json",
+        "g5_status": "pending_human_review",
         "g6_status": "blocked_pending_g5_tag_and_renewed_custodian_rebinding",
         "g7_status": "blocked_pending_new_g5_and_g6",
         "g8_status": "not_started",
@@ -316,7 +318,7 @@
         "policy_decisions": 0,
         "evaluation_runs": 0,
         "r2_holdout_reuse_permitted": false,
-        "next_gate": "approved_state_pre_tag_verification"
+        "next_gate": "renewed_human_g5_and_stage_b_approval"
       }
     }
   },

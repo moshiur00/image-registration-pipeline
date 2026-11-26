@@ -1,9 +1,9 @@
 {
   "schema_version": "pre_week08_r3_validation_v1",
   "cycle_id": "week08-r3-confirmatory-20261116",
-  "generated_utc": "2026-11-23T17:59:40Z",
-  "status": "PASS_RENEWED_G5_APPROVED",
-  "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
+  "generated_utc": "2026-11-26T12:55:00Z",
+  "status": "PASS_TECHNICAL_REVIEW_READY",
+  "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
   "g3_checkpoint": {
     "commit": "1208c7d93da3646eb9a02c30ff59f21f530325d2",
     "report_path": "reports/week08_r3_g3_remediation.json",
@@ -29,24 +29,30 @@
     "missing_malformed_stale_or_tampered_metadata_blocks": true,
     "r2_source_reuse_machine_rejected": true,
     "pending_validation_privacy_contract_machine_enforced": true,
-    "g7_blocker_test_patches_actual_runtime_module": true
+    "g7_blocker_test_patches_actual_runtime_module": true,
+    "receipt_check_selected_by_cycle": true,
+    "r3_receipt_check": "r3_g7_one_run_authorization",
+    "legacy_receipt_check": "strict_phase7_authorization",
+    "permissive_either_name_acceptance_prohibited": true,
+    "live_r3_generator_to_verifier_tested": true,
+    "r3_legacy_name_rejection_tested": true
   },
   "validation": {
-    "targeted_module_alias_regression_tests_passed": 1,
-    "targeted_module_alias_regression_tests_failed": 0,
-    "focused_command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider tests\\test_week08_r3_preflight.py tests\\test_week08_r3_reporting.py tests\\test_week08_final_evaluation.py tests\\test_week08_phase3_cli.py",
-    "focused_tests_passed": 99,
+    "targeted_receipt_bridge_regression_tests_passed": 2,
+    "targeted_receipt_bridge_regression_tests_failed": 0,
+    "focused_command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider --basetemp ui\\runtime\\pytest\\r3r6-review-focused tests\\test_week08_r3_preflight.py tests\\test_week08_r3_reporting.py tests\\test_week08_final_evaluation.py tests\\test_week08_phase3_cli.py",
+    "focused_tests_passed": 100,
     "focused_tests_skipped": 0,
     "focused_tests_failed": 0,
-    "full_command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider --basetemp ui\\runtime\\pytest\\g7-remediation-full-86dbbc3",
-    "tests_collected": 784,
-    "tests_passed": 781,
+    "full_command": ".venv\\Scripts\\python.exe -m pytest -q -o addopts='' -p no:cacheprovider --basetemp ui\\runtime\\pytest\\r3r6-review-full",
+    "tests_collected": 785,
+    "tests_passed": 782,
     "tests_skipped": 3,
     "tests_failed": 0,
     "git_diff_check": "PASS",
     "candidate_preflight": "PASS",
     "temp_strategy": "The counted runs used fresh Git-ignored repository-scoped E: temp roots with pytest cache writes disabled.",
-    "rejected_r3r4_post_g7_run": "The R3r4 post-authorization focused run produced 98 passed and 1 failed; the full suite was not started. It is incident evidence, not passing validation evidence."
+    "rejected_r3r5_prepare_attempt": "The authorized R3r5 prepare command wrote only a metadata readiness receipt and failed closed before first source decode because the production verifier required the legacy receipt check name. It is incident evidence, not a resumable run or scientific output."
   },
   "stage_b": {
     "base_validation_path": "reports/pre_week08_stage_b_validation.json",
@@ -55,7 +61,7 @@
     "rebinding_path": "reports/pre_week08_r3_stage_b_rebinding.json",
     "ui_runtime_or_ui_test_paths_changed": false,
     "manual_evidence_inherited": "5/5 scenarios and 5/5 supplemental checks; not rerun",
-    "human_rebinding_decision": "APPROVED"
+    "human_rebinding_decision": "PENDING"
   },
   "privacy_boundary": {
     "r3_private_intake_git_ignored": true,
@@ -74,8 +80,18 @@
   "historical_integrity": {
     "r2_evidence_mutated": false,
     "r2_holdout_rerun_permitted": false,
-    "r3r4_tag_moved_or_deleted": false,
-    "r3r4_g7_authorization_consumed": false,
+    "r3r5_tag_moved_or_deleted": false,
+    "r3r5_prepare_command_invocations": 1,
+    "r3r5_g7_authorization_consumed": true,
+    "r3r5_first_source_decode_reached": false,
+    "r3r5_pairs_prepared": 0,
+    "r3r5_labels_or_outcomes_accessed": false,
+    "r3r5_registration_attempts": 0,
+    "r3r5_policy_decisions": 0,
+    "r3r5_evaluation_runs": 0,
+    "r3r5_metadata_receipt_evidence_hash_bound": true,
+    "active_r3_output_roots_removed_after_evidence_capture": true,
+    "scientific_freshness_preserved": true,
     "phase9_finding_status": "CONFIRMATORY_RUN_INVALID_IMPLEMENTATION_NONCONFORMANCE"
   },
   "incidents": {
@@ -83,32 +99,22 @@
     "r3_g6": "reports/pre_week08_r3_g6_incident.json",
     "r3_g5r3": "reports/pre_week08_r3_g5r3_incident.json",
     "r3_g7": "reports/pre_week08_r3_g7_incident.json",
+    "r3_g7r5": "reports/pre_week08_r3_g7r5_incident.json",
     "all_remediated": true,
     "all_historical_chains_immutable": true
   },
-  "human_g5_decision": "APPROVED",
-  "human_g5_approval": {
-    "reviewer": "Md Moshiur Rahman",
+  "human_g5_decision": "PENDING",
+  "human_g5_review": {
+    "requested_reviewer": "Md Moshiur Rahman",
     "role": "release reviewer",
-    "attested_utc": "2026-11-23T17:59:40Z",
-    "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
-    "reviewed_package_commit": "403cf4c67a424db4c582944e390cffaabd413b6e",
-    "authorized_tag": "pre-week08-g5r3r5-20261123",
-    "g5_incident_disposition_approved": true,
-    "g6_incident_disposition_approved": true,
-    "g5r3_incident_disposition_approved": true,
-    "g7_incident_disposition_approved": true,
-    "phase_independent_blocker_test_approved": true,
-    "stage_b_rebinding_approved": true,
-    "historical_tags_acknowledged_immutable_and_ineligible": true,
-    "r3r4_g7_authorization_acknowledged_unconsumed_and_nontransferable": true,
-    "restored_tracked_pre_enrollment_boundary_approved": true,
+    "candidate_tag": "pre-week08-g5r3r6-20261124",
+    "stage_b_rebinding_pending": true,
+    "five_incident_dispositions_pending": true,
     "g6_source_rebinding_authorized": false,
     "synthetic_ground_truth_generation_authorized": false,
     "g7_authorized": false,
-    "benchmark_execution_authorized": false,
-    "statement": "Approve the renewed R3 G5 release freeze and Stage B rebinding for implementation checkpoint f52d05b567a4f273a6ce04f9cd7b84cb681bc26e, reviewed through package commit 403cf4c67a424db4c582944e390cffaabd413b6e, including disposition of incidents r3-g5-post-tag-phase-state-test-20261117, r3-g6-post-enrollment-phase-state-test-20261118, r3-g5r3-post-tag-validation-schema-test-20261119, and r3-g7-post-authorization-module-alias-test-20261123, under proposed tag pre-week08-g5r3r5-20261123 as release reviewer Md Moshiur Rahman. I approve the phase-independent blocker-test remediation, inherited Stage B evidence, and restored pre-enrollment boundary with zero enrolled sources, source-byte decoding, label or outcome access, synthetic-ground-truth generation, registration attempts, policy decisions, or evaluations. I acknowledge that pre-week08-g5r3-20261117, pre-week08-g5r3r2-20261117, pre-week08-g5r3r3-20261119, and pre-week08-g5r3r4-20261120 remain immutable historical evidence and are ineligible for their respective next gates or execution. I acknowledge that G7 authorization g7-r3r4-nga106382-20261122 was not consumed but cannot transfer to the renewed freeze. This approval does not authorize G6 source rebinding, synthetic-ground-truth generation, G7, or benchmark execution."
+    "benchmark_execution_authorized": false
   },
-  "next": "Commit and test the approved renewed G5 state before creating its annotated tag. G6 and G7 remain blocked.",
-  "report_payload_sha256": "6ffdee1d31b2294c1d622e7522cb7cc5b7a6408f74e7a935e899df84b451e84e"
+  "next": "Commit the technical review package, validate it as a clean pending package, and stop for renewed human G5 and Stage B approval before tag creation, source rebinding, or execution.",
+  "report_payload_sha256": "b37386e8c54dc4d11c9f85f75bf1ed7559e6f09377443517537c3373fd175378"
 }

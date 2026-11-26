@@ -1,34 +1,34 @@
 {
   "schema_version": "pre_week08_r3_release_manifest_v1",
   "cycle_id": "week08-r3-confirmatory-20261116",
-  "release_id": "pre-week08-g5r3r5-20261123",
+  "release_id": "pre-week08-g5r3r6-20261124",
   "gate": "G5",
-  "status": "INVALIDATED_POST_G7_PREPARE_BRIDGE_FAILURE",
-  "generated_utc": "2026-11-24T15:48:58Z",
-  "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
-  "release_commit": "f692e3fff8d69794304aa56a99214873d79db6ac",
-  "release_tag": "pre-week08-g5r3r5-20261123",
-  "proposed_release_tag": "pre-week08-g5r3r5-20261123",
+  "status": "R3_REVIEW_PENDING",
+  "generated_utc": "2026-11-26T12:55:00Z",
+  "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
+  "release_commit": null,
+  "release_tag": null,
+  "proposed_release_tag": "pre-week08-g5r3r6-20261124",
   "clean_worktree": true,
   "required_signoffs_complete": false,
   "reviewer": {
     "requested_reviewer": "Md Moshiur Rahman",
-    "name": "Md Moshiur Rahman",
+    "name": null,
     "role": "release reviewer",
-    "decision": "APPROVED",
-    "attested_utc": "2026-11-23T17:59:40Z"
+    "decision": "PENDING",
+    "attested_utc": null
   },
   "stage_b_binding": {
     "base_validation_path": "reports/pre_week08_stage_b_validation.json",
     "base_validation_sha256": "1d807cb94b1e93be6113b8b9b2ce967d932a45d5bdc836089ca56e846c433398",
     "base_tested_commit": "2cb75adef4e616b34f70d7697c781b23ab861174",
     "rebinding_path": "reports/pre_week08_r3_stage_b_rebinding.json",
-    "rebinding_sha256": "2adc166e81070b7264488bc8659c6a9d2d14df59d7c1a80a8764a97b49326506",
-    "implementation_checkpoint": "f52d05b567a4f273a6ce04f9cd7b84cb681bc26e",
+    "rebinding_sha256": "c9b53861d0ddbf21334b3a3f5c3d93c3afac4af40cf1a53f70665e054178a37d",
+    "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
     "frozen_ui_version": "v0.2",
     "manual_evidence": "5/5 scenarios and 5/5 supplemental checks inherited unchanged, not rerun",
     "ui_runtime_or_ui_test_paths_changed": false,
-    "review_status": "APPROVED"
+    "review_status": "PENDING"
   },
   "dependency_environment": {
     "lock_path": "reports/pre_week08_dependency_lock.txt",
@@ -40,24 +40,25 @@
     "configs/week07_day01_frozen_methods.yaml": "fa251674b5d7b2c078645e92c3662161ecbeef8dcab7c059d7ecdc4a46f45ec5",
     "configs/week08_frozen_baseline.json": "03306f1b71453865944f611eb2da934be35f817d0bca78b11e4a36eb9989da01",
     "configs/week08_r3_final_evaluation.yaml": "198a3f35d23a0f351ba9fe7c08e24932b8a8efc9364f08b313ec291200fe55ea",
-    "docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md": "ff0368a9adcbaacd11db51b13ee6952ad953b056c432561bcc46517e688f5ce5",
+    "docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md": "5106b9b52c920023bae3f10dd7a76a5d71de141fa3c31f370dd252b800c113e0",
     "outputs/week07_day04_calibration/tentative_policy_not_for_ui.json": "408bd3d8c68ede75c92bdc8b9a615c9d66cffe8162d3e4e2a105b0af00e45a93",
     "reports/pre_week08_r3_g5_incident.json": "b3b11bed827f763c3a83040253482dcba89e20847a025cf875df6d255d7382a9",
     "reports/pre_week08_r3_g5r3_incident.json": "c806798044eab3981af3f0b92e7473c62f1238536be1acc8f19d3c5e32c8ac88",
     "reports/pre_week08_r3_g6_incident.json": "78a83353e37f3b2498c57ec36df607a24b90b0ffabb38b4f09ac32ac2ebc7f04",
     "reports/pre_week08_r3_g7_incident.json": "fc02536fe08a6d29176fd4534069361dbbb2da3473bc9515ef010297bbb9565d",
-    "reports/pre_week08_r3_stage_b_rebinding.json": "2adc166e81070b7264488bc8659c6a9d2d14df59d7c1a80a8764a97b49326506",
-    "reports/pre_week08_r3_validation.json": "f9866457b78174b9d2b563e668c06c1808efad685a584b695095a07567b6c09f",
+    "reports/pre_week08_r3_g7r5_incident.json": "e418d9a6a6313b83de5ad369d97f3286088655c621d56db6a35a819fd26c6b2f",
+    "reports/pre_week08_r3_stage_b_rebinding.json": "c9b53861d0ddbf21334b3a3f5c3d93c3afac4af40cf1a53f70665e054178a37d",
+    "reports/pre_week08_r3_validation.json": "de1aae46b0a984880b78addabf9b4f3183387f218f6a231e9d1ca0cdf77cd43f",
     "reports/pre_week08_stage_b_validation.json": "1d807cb94b1e93be6113b8b9b2ce967d932a45d5bdc836089ca56e846c433398",
     "reports/week08_r3_g3_remediation.json": "27ae317ef5781b9a74caa111835ad4829fe02d8637d0fc9e8cc0f139df92b138",
-    "scripts/week08_final_evaluation.py": "e6f9f95cbbab65fd2622975f77d783c9810c95e6f7b1760030b7743536d67aa0",
+    "scripts/week08_final_evaluation.py": "b2c6e135fbe39f37ffb6f9b5f43ae165ee63c2d987cfb00f2a4e279f48e15e2d",
     "scripts/week08_prepare_holdout.py": "dbf83c2188a1889fbc77444427f863c7113d906616cbdedb2978d323b143dff2",
-    "scripts/week08_r3_preflight.py": "1869502c5cd14f00072e3c00fcd3eeaa59df2167574de370cb6048958dd46cb2",
+    "scripts/week08_r3_preflight.py": "64b64d86dadcdd0f3ebf8ea483d3d5ad51231834c42c18fcfdd8b5310b45cfd2",
     "scripts/week08_r3_reporting.py": "16df2feca0697139a4cad72193370148d9f361cf208edd3c69af0fcab4c96937",
     "src/image_registration/week7_calibration.py": "44fec86c2acde61c0f908871fe532440d67a364cc524a76782d576a19218ee5c",
     "src/image_registration/week8_evaluation.py": "c29151916c8128e623e742e8c6c91e93fc043cd0da28df7d7e0dd6200129a722",
     "tests/test_week08_final_evaluation.py": "172f5413aa2519817f1d3deb96e102291d29b19aca5396237fd1c94683351429",
-    "tests/test_week08_phase3_cli.py": "e521af7e0d7330763b6a238fdd9b862d31e535751c6aeeec33fbbd5252377b7f",
+    "tests/test_week08_phase3_cli.py": "32f7036eb6a030cf91534ad126e7ac17d339bf7762ebfcead01b9ab84fca9031",
     "tests/test_week08_r3_preflight.py": "1587c42ce79b4a06b65ea808b674fe837c4610f85ff1596b75bd2c170c967302"
   },
   "post_release_metadata_allowlist": [
@@ -68,19 +69,17 @@
     "reports/pre_week08_r3_source_registration.json"
   ],
   "g6_enrollment": {
-    "status": "INVALIDATED_POST_G7_PREPARE_BRIDGE_FAILURE",
-    "reviewed_commit": "b0c9f701c8bca12889fdad63bbe449d84d18dffa",
-    "source_ids": [
-      "nga_106382_self_portrait_1889"
-    ],
-    "source_ledger_sha256": "0e7a3e9dd5b1095506cfa033133f80e0a9b9ef4734f009d5ad079ab05fc9902e",
-    "holdout_manifest_sha256": "beda4f668cf5d961fc30dabb4ad10705d939f36fdf9d16954da2c480c4216b08",
-    "source_registration_sha256": "3db5c15342cc8f5b9b2a1b1562bb6c62900ef7dedf6b193382292567ff723c0f"
+    "status": "BLOCKED_PENDING_G5_AND_FRESH_SOURCE",
+    "reviewed_commit": null,
+    "source_ids": [],
+    "source_ledger_sha256": null,
+    "holdout_manifest_sha256": null,
+    "source_registration_sha256": null
   },
   "g7_authorization": {
-    "status": "INVALIDATED_POST_AUTHORIZATION_PREPARE_BRIDGE_FAILURE",
-    "authorization_id": "g7-r3r5-nga106382-20261124",
-    "authorization_sha256": "46b475be935f767cd88a7963961c569daf0564be7b6711f9cf01cb79aef19748"
+    "status": "BLOCKED_PENDING_G5_G6",
+    "authorization_id": null,
+    "authorization_sha256": null
   },
   "final_readiness": {
     "authorized": false,
@@ -95,7 +94,7 @@
     "real_week08_labels_accessed": false
   },
   "activity_counters": {
-    "fresh_sources_enrolled": 1,
+    "fresh_sources_enrolled": 0,
     "source_bytes_decoded": 0,
     "labels_accessed": 0,
     "registration_attempts": 0,
@@ -103,16 +102,9 @@
     "evaluation_runs": 0
   },
   "limitations": [
-    "The R3r5 G5/G6/G7 chain is invalid for execution because the authorized prepare command failed closed while verifying its persisted final-readiness receipt: the production verifier required the legacy check name strict_phase7_authorization, while the authoritative R3 preflight emitted the passing check r3_g7_one_run_authorization. Authorization g7-r3r5-nga106382-20261124 is treated as consumed by this failed-closed prepare attempt and cannot resume because the cause is a code-integration defect, not infrastructure. Only metadata receipt outputs/week08_r3_final/final_readiness_receipt.json was written (file SHA-256 e11e2df30b683daa09c123392a2117699ab4a855d54072099a3169bb4bedd260); no source decode, synthetic generation, label or outcome access, registration attempt, policy decision, or evaluation occurred.",
-    "Release reviewer Md Moshiur Rahman approved G7 authorization g7-r3r5-nga106382-20261124 for exactly one prepare, decide, evaluate sequence, with resumes limited to infrastructure failures. The current R3r5 chain is machine-recorded as NO_R3_INCIDENT; all four historical incident dispositions are accepted, and the unconsumed R3r4 authorization remains nontransferable. Claims remain restricted to source-specific software evidence; publication, redistribution, NGA endorsement, prohibited generalizations, and execution beyond the authorized sequence remain prohibited.",
-    "Post-G6 binding verification passed on manifest binding commit 19c26346e59955ef0c245db614e5416aaadf5db1: technical readiness passed with G7 deferred, final readiness blocked only on the absent G7 authorization, all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed.",
-    "G6 passed with the scientifically unexposed NGA source, renewed data-custodian approval, reused raw-byte identity validation without pixel decode, and binding to reviewed enrollment commit b0c9f701c8bca12889fdad63bbe449d84d18dffa. The exact enrollment commit passed all 99 focused tests.",
-    "The historical private intake and R3r4 ground-truth sidecars remain immutable. New Git-ignored R3r5 rebinding sidecars hash-bind the same raw source, stable lineage, and preregistered ground-truth route to the current freeze without redownload, image decode, label access, ground-truth generation, or benchmark execution.",
-    "Post-tag verification passed on the exact bound live state: all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Every G5 and Stage B check passes; readiness stops only at the intentionally absent G6 enrollment, with G7 deferred.",
-    "Pre-tag verification passed on release commit f692e3fff8d69794304aa56a99214873d79db6ac: candidate readiness passed, all 99 focused tests passed, and the complete 784-test suite finished with 781 passed, 3 skipped, and 0 failed. Annotated tag pre-week08-g5r3r5-20261123 is bound to that exact commit.",
-    "Release reviewer Md Moshiur Rahman approved implementation checkpoint f52d05b567a4f273a6ce04f9cd7b84cb681bc26e, reviewed package commit 403cf4c67a424db4c582944e390cffaabd413b6e, all four incident dispositions, the phase-independent blocker-test remediation, restored pre-enrollment boundary, Stage B rebinding, and proposed tag pre-week08-g5r3r5-20261123; pre-tag verification is pending.",
-    "The R3r4 G5/G6/G7 chain is immutable historical evidence but ineligible for execution because post-authorization focused verification exposed a module-alias test-isolation defect. Authorization g7-r3r4-nga106382-20261122 was not consumed and cannot transfer to the renewed freeze.",
-    "The blocker-test remediation changes only the test target and governance inventory; the production registration runtime, strict preparation bridge, evaluator, method catalog, policy, and frozen evaluation config are unchanged.",
+    "The R3r5 G5/G6/G7 chain is immutable historical evidence but ineligible for execution because its authorized prepare invocation failed closed while verifying the persisted readiness receipt. Authorization g7-r3r5-nga106382-20261124 is treated as consumed and cannot resume or transfer because the failure was a production integration defect, not infrastructure.",
+    "The R3r5 prepare attempt wrote only a metadata readiness receipt before first source decode. The incident binds its file, payload, and preflight hashes; no pair, synthetic ground truth, label or outcome, registration attempt, policy decision, evaluation, or canonical scientific output was produced.",
+    "The remediation makes the receipt verifier require the exact authorization-check name for the configured cycle and adds live R3 generator-to-verifier and negative legacy-name coverage. It does not alter registration algorithms, method catalog, policy, or frozen evaluation configuration.",
     "The tracked pre-enrollment boundary is restored with zero enrolled sources, decoded bytes, accessed labels or outcomes, attempts, decisions, and evaluations. G5 human approval and Stage B rebinding are pending.",
     "The NGA source and private metadata remain Git-ignored and scientifically unexposed. Reuse requires a new valid G5 freeze, renewed G6 custodian approval and metadata binding, and a new G7 authorization.",
     "One independent artwork source can support only source-specific software evidence and cannot establish cross-source, anatomical, clinical, population, modality-wide, or external validity."
