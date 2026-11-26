@@ -1,0 +1,68 @@
+{
+  "schema_version": "pre_week08_r3_phase7_authorization_v1",
+  "authorization_id": "g7-r3r6-nga106382-20261126",
+  "cycle_id": "week08-r3-confirmatory-20261116",
+  "gate": "G7",
+  "decision": "APPROVED",
+  "reviewer": {
+    "name": "Md Moshiur Rahman",
+    "role": "release reviewer",
+    "attested_utc": "2026-11-26T15:44:14Z"
+  },
+  "release": {
+    "release_id": "pre-week08-g5r3r6-20261124",
+    "release_commit": "e32dfbd48c7cc9133a84fdf25c870cc203b751c7",
+    "release_tag": "pre-week08-g5r3r6-20261124"
+  },
+  "enrollment": {
+    "reviewed_commit": "fb48cf9f713bc0bdcb83db48a1c9859e315e7f41",
+    "source_ids": [
+      "nga_106382_self_portrait_1889"
+    ],
+    "source_ledger_sha256": "2b330c69d4fe22651c4ca0e3718a6c1635d16673d67487d6b743bcd6d259f2e6",
+    "holdout_manifest_sha256": "5fb55c43434c1357da620827fb6a6953a1a85f14f7c66601ddca1ef5a223578c",
+    "source_registration_sha256": "0104e7f64b251cfe123aa7e1ef84ab1a8bf920a1fbc4113f5b1615517a91e935"
+  },
+  "runtime_bindings": {
+    "config_sha256": "198a3f35d23a0f351ba9fe7c08e24932b8a8efc9364f08b313ec291200fe55ea",
+    "preflight_sha256": "64b64d86dadcdd0f3ebf8ea483d3d5ad51231834c42c18fcfdd8b5310b45cfd2",
+    "prepare_sha256": "dbf83c2188a1889fbc77444427f863c7113d906616cbdedb2978d323b143dff2",
+    "final_evaluation_sha256": "b2c6e135fbe39f37ffb6f9b5f43ae165ee63c2d987cfb00f2a4e279f48e15e2d",
+    "runner_sha256": "c29151916c8128e623e742e8c6c91e93fc043cd0da28df7d7e0dd6200129a722",
+    "reporting_sha256": "16df2feca0697139a4cad72193370148d9f361cf208edd3c69af0fcab4c96937"
+  },
+  "incident_disposition": {
+    "status": "NO_R3_INCIDENT",
+    "report_path": null,
+    "report_sha256": null,
+    "source_pixels_decoded": false,
+    "source_labels_accessed": false,
+    "scientific_attempts_executed": 0
+  },
+  "source_freshness": {
+    "fresh_source_required": true,
+    "r2_source_reuse_permitted": false,
+    "source_reuse_approved": false
+  },
+  "deviation_approval": {
+    "independent_real_verified_gt_absent": true,
+    "approved": true,
+    "claim_scope": "source_specific_software_evidence_only",
+    "prohibited_claims": [
+      "anatomical_generalization",
+      "clinical_recommendation",
+      "external_validity",
+      "modality_wide_generalization",
+      "population_generalization"
+    ]
+  },
+  "authorization": {
+    "authorizes_phase8_one_run": true,
+    "sequence": [
+      "prepare",
+      "decide",
+      "evaluate"
+    ],
+    "infrastructure_resume_only": true
+  }
+}
