@@ -37,12 +37,15 @@ authorized restricted evidence attached at its canonical ignored paths, run:
 .venv\Scripts\python.exe -B scripts\week08_r3_phase9_final_analysis.py --check
 .venv\Scripts\python.exe -B scripts\week08_r3_phase9_scientific_review.py --check
 .venv\Scripts\python.exe -B scripts\week08_r3_public_release.py check
+.venv\Scripts\python.exe -B scripts\week08_r3_g8_closure.py --check
 ```
 
 These commands verify the deterministic restricted archive, reconcile all
 sealed metadata, rebuild seven sanitized tables and seven SVG figures, and
 reproduce the automated scientific review. They do not open source images,
 prepared arrays, or label payloads, and they do not execute registration.
+The final command verifies the separate named-review G8 closure without
+rewriting the approved public evidence package.
 
 The first private R3 reporting bundle is preserved with a reporting-only
 status-key defect. It displayed zero CHECK rows because it queried uppercase
@@ -53,16 +56,20 @@ outcomes and non-deployment decision do not change.
 A lightweight checkout can validate the tracked public layer with:
 
 ```powershell
-.venv\Scripts\python.exe -B -m pytest tests\test_week08_r3_phase9_final_analysis.py tests\test_week08_r3_phase9_scientific_review.py -q -p no:cacheprovider
+.venv\Scripts\python.exe -B -m pytest tests\test_week08_r3_phase9_final_analysis.py tests\test_week08_r3_phase9_scientific_review.py tests\test_week08_r3_g8_closure.py -q -p no:cacheprovider
 ```
 
 Private rebuild tests skip when the restricted evidence is absent; public
 self-hashes, artifact hashes, denominators, privacy checks, and claim-boundary
 tests still run. See [WEEK08_R3_FINAL_ANALYSIS.md](WEEK08_R3_FINAL_ANALYSIS.md).
 
-Automated review passes only within the pre-authorized source-specific
-software-evidence scope. The recommendation policy is non-deployed, and G8
-remains pending named human scientific and release approval.
+Named scientific and release review passed only within the pre-authorized
+source-specific software-evidence scope. The recommendation policy remains
+non-deployed because only 18 pairs were selected against the required minimum
+of 20 and repeated-pattern coverage was 0/3. The closure is recorded in
+[WEEK08_R3_G8_CLOSURE.md](WEEK08_R3_G8_CLOSURE.md), and the authorized final
+tag is `week08-r3-g8-20261127`. These checks do not authorize another run,
+deployment, source redistribution, or broader claims.
 
 ## Historical R2 archived-run and scientific-review verification
 

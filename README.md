@@ -8,10 +8,10 @@ The central question is not which registration method is universally best. It is
 
 **Current R3 status:** The single authorized R3r6 Phase 8 sequence completed and
 is archived. Phase 9.1 data-quality closure and the corrected Phase 9.2 bundle
-rebuild byte-for-byte. Automated scientific review passes within the
-pre-authorized **source-specific software-evidence** scope. G8 is
-`PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF`; the recommendation policy remains
-non-deployed.
+rebuild byte-for-byte. Named scientific and release review passed against
+commit `1ac6cd314723c0f2605ff346b2a27c9496b86c1f`. G8 is
+`G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED`; Week 8 is complete and
+the recommendation policy remains non-deployed.
 
 The sealed R3 evidence contains 294 preregistered Track A attempts: 280
 completed, 1 CHECK, and 13 failed. Geometric success was 272/294 (92.52%), and
@@ -38,7 +38,8 @@ closure](reports/week08_r3_phase8_execution_closure.json), [Phase 9.1
 closure](reports/week08_r3_phase9_data_quality_closure.json), and [Phase 9.2
 manifest](reports/week08_r3_phase9_final_analysis.json), plus the
 [machine-readable review](reports/week08_r3_phase9_scientific_review.json).
-The earlier R2 run and
+The final [G8 closure](reports/week08_r3_g8_closure.json) preserves both named
+approvals and binds the annotated tag `week08-r3-g8-20261127`. The earlier R2 run and
 its blocking scientific finding remain immutable historical evidence.
 
 ## Week 7: robustness study and validation handoff
@@ -61,7 +62,7 @@ The Day 35 controlled combined-stress suite has 61/88 geometric successes, with 
 | Data | Controlled synthetic pairs, visible-image samples, simulated multimodal pairs, RIRE CT/MR-T1 |
 | Evaluation | TRE, transform-parameter error, overlap-aware similarity, runtime, success/failure status, diagnostic evidence |
 | Reproducibility | YAML configurations, fixed seeds, structured reports, deterministic dataset fingerprints, automated tests |
-| Current status | Weeks 1-7 complete; corrected R3 Phase 8 archived; Phase 9 automated review passes for source-specific software evidence; G8 awaits named human signoff; policy non-deployed |
+| Current status | Weeks 1-8 complete; R3 Phase 8 archived; Phase 9 and named G8 review passed for source-specific software evidence; policy non-deployed |
 | Day 35 closure validation | Windows: 552 backend passed, 3 expected skips; 149 UI passed. Combined stress: 88 attempts / 40 pairs, 61 geometric successes, 11 failed registrations, resume 88 / rerun 0 |
 
 ## Research objectives
@@ -274,15 +275,15 @@ The most useful entry points are:
 | 5 | Multimodal Mutual Information and RIRE validation | Complete |
 | 6 | Unified evaluation and reproducible benchmarking | Complete and target-validated |
 | 7 | Robustness, runtime analysis, and failure diagnosis | Complete and Windows validated through Day 35 |
-| 8 | Final benchmark, analysis, documentation, and demonstration | Corrected R3 run archived and automated scientific review passed within source-specific scope; G8 human signoff pending; policy non-deployed |
+| 8 | Final benchmark, analysis, documentation, and demonstration | Complete; R3 G8 passed within source-specific scope; final release tag recorded; policy non-deployed |
 
 The earlier R2 run remains immutable non-confirmatory evidence after its
 scientific-review finding. The corrected R3 cycle then passed renewed
 G5/G6/G7 controls and executed exactly once on a fresh source. Automated R3
 review supports only source-specific software evidence. The recommendation
 policy remains non-deployed because it selected 18 pairs rather than the
-required 20 and selected none of the three repeated-pattern pairs. G8 still
-requires named human scientific and release approval.
+required 20 and selected none of the three repeated-pattern pairs. Named
+scientific and release approval is recorded in the final G8 closure.
 
 ## License
 

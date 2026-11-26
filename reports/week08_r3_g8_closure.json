@@ -1,0 +1,171 @@
+{
+  "approvals": {
+    "release_closure": {
+      "attested_utc": "2026-11-26T23:22:30Z",
+      "decision": "APPROVED",
+      "name": "Md Moshiur Rahman",
+      "reviewed_commit": "1ac6cd314723c0f2605ff346b2a27c9496b86c1f",
+      "role": "release reviewer",
+      "statement": "Approve the R3 G8 release closure at review-package commit 1ac6cd314723c0f2605ff346b2a27c9496b86c1f as release reviewer Md Moshiur Rahman. I confirm the verified restricted archive, sanitized 22-file public evidence package, reproducibility checks, public/private boundary, 831 passed and 3 expected skipped tests, zero unauthorized reruns, and zero post-label tuning. I authorize final G8 closure and creation of the final release snapshot and tag. This does not authorize source publication or redistribution, NGA endorsement, policy deployment, another evaluation run, or claims beyond the approved source-specific scope.",
+      "statement_sha256": "25cc77280b93fbcffa2ab9ee53a02d85a0f254c57325dcb72b24528be0b993e7"
+    },
+    "scientific_review": {
+      "attested_utc": "2026-11-26T23:22:30Z",
+      "decision": "APPROVED",
+      "name": "Md Moshiur Rahman",
+      "reviewed_commit": "1ac6cd314723c0f2605ff346b2a27c9496b86c1f",
+      "role": "scientific reviewer",
+      "statement": "Approve the R3 G8 scientific review at review-package commit 1ac6cd314723c0f2605ff346b2a27c9496b86c1f as scientific reviewer Md Moshiur Rahman. I accept the versioned reporting-only correction, confirm that it changes no scientific outcome, rate, decision, or recommendation, and accept the evidence as valid only within the source-specific software-evidence scope. I approve the non-deployment disposition because only 18 pairs were selected against the required minimum of 20 and repeated-pattern coverage was 0/3. I prohibit anatomical, clinical, external-validity, modality-wide, population, cross-source, calibrated-confidence, and source-provider-endorsement claims.",
+      "statement_sha256": "252d0bd026cd66556def5a5b100588748c3d1bab4f085a3fe071f4f307c115ee"
+    }
+  },
+  "archive_bindings": {
+    "restricted_private_evidence": {
+      "archive_sha256": "e0cf64720eb9e1a10269e552297e2d274eab5dc41dd94a4501e8f808f9477770",
+      "file_count": 322,
+      "file_set_sha256": "770a6fb5dc5df61807124f4c5bba913f561b092e234b9647f6b4a2af90bd463a",
+      "verified": true
+    },
+    "sanitized_public_evidence": {
+      "approved_package_preserved_unchanged": true,
+      "archive_sha256": "dce21cb183a03494f5be97e5e69c76e2cf88f562f1a212e3c03c7851902aa29d",
+      "file_count": 22,
+      "file_set_sha256": "b9e71551ad830d3be1fbbc13841d5968f08d810e58c8ec66fc1e13f20a24ca25",
+      "manifest_payload_sha256": "39e05776ebcb3eaa51684bb667b3827e5297e32beed0d78146c691a904f744fa"
+    }
+  },
+  "artifact_bindings": {
+    "phase8_execution_closure": {
+      "path": "reports/week08_r3_phase8_execution_closure.json",
+      "payload_field": "report_payload_sha256",
+      "payload_sha256": "17eb493eb4efe12a847823189687e363b9bc1822a85072177f570ff0ee484ca4",
+      "reviewed_git_blob_sha256": "7be3eb70f4eb393d6ede6fe69446176da3df55e5a515996714adae290bca406d",
+      "workspace_file_sha256": "7be3eb70f4eb393d6ede6fe69446176da3df55e5a515996714adae290bca406d"
+    },
+    "phase9_1_data_quality": {
+      "path": "reports/week08_r3_phase9_data_quality_closure.json",
+      "payload_field": "report_payload_sha256",
+      "payload_sha256": "c637eb2d864df772276eac51d43c741ba940cbd2b09179f5632b3144ce5be3bf",
+      "reviewed_git_blob_sha256": "b27e347f4a527564424545381e194ee79cd9a7d6a122ded290c071898e675e6c",
+      "workspace_file_sha256": "729cd25bee958178ec462d2d09e3199119dbfeb8145189039c7d9d8ecb5dfdc7"
+    },
+    "phase9_2_final_analysis": {
+      "path": "reports/week08_r3_phase9_final_analysis.json",
+      "payload_field": "manifest_payload_sha256",
+      "payload_sha256": "431743186580b20fbc3dbd50874f262fca73acf78d8bbed6f9d51c335b04ecaa",
+      "reviewed_git_blob_sha256": "d2d70d3bb8220bdd652829cf72f77797e0fb217de7a0954a950050d9ad8da01f",
+      "workspace_file_sha256": "d2d70d3bb8220bdd652829cf72f77797e0fb217de7a0954a950050d9ad8da01f"
+    },
+    "phase9_4_automated_scientific_review": {
+      "path": "reports/week08_r3_phase9_scientific_review.json",
+      "payload_field": "report_payload_sha256",
+      "payload_sha256": "cfa240e842fecb9b40e4858087d105cb461d47894cbe89fe364a2926f6fa224c",
+      "reviewed_git_blob_sha256": "e0a436fb90895af885ba818ae08e17d5013acf938c065ea6e3f313722a754a00",
+      "workspace_file_sha256": "e0a436fb90895af885ba818ae08e17d5013acf938c065ea6e3f313722a754a00"
+    },
+    "public_release_manifest": {
+      "path": "reports/week08_r3_public_release_manifest.json",
+      "payload_field": "manifest_payload_sha256",
+      "payload_sha256": "39e05776ebcb3eaa51684bb667b3827e5297e32beed0d78146c691a904f744fa",
+      "reviewed_git_blob_sha256": "5ebf6092825b475fd67e1976407b906f3c53d860967fea2a99610257003d1899",
+      "workspace_file_sha256": "5ebf6092825b475fd67e1976407b906f3c53d860967fea2a99610257003d1899"
+    }
+  },
+  "claim_scope": {
+    "prohibited_claims": [
+      "anatomical_generalization",
+      "clinical_recommendation",
+      "external_validity",
+      "modality_wide_generalization",
+      "population_generalization",
+      "cross_source_generalization",
+      "calibrated_confidence",
+      "source_provider_endorsement"
+    ],
+    "scope": "source_specific_software_evidence_only"
+  },
+  "closure_payload_sha256": "8d675b30db901219a2881025817e4e71bd7460613d3f36e356d945aabb797883",
+  "explicitly_not_authorized": [
+    "source_publication_or_redistribution",
+    "NGA_endorsement",
+    "policy_deployment",
+    "another_evaluation_run",
+    "post_label_tuning",
+    "claims_beyond_source_specific_scope"
+  ],
+  "final_disposition": {
+    "claim_scope": "SOURCE_SPECIFIC_SOFTWARE_EVIDENCE_ONLY",
+    "g8": "PASSED",
+    "policy": "NON_DEPLOYED",
+    "week08": "COMPLETE"
+  },
+  "git_binding": {
+    "branch_at_review": "main",
+    "protected_artifacts_unchanged": true,
+    "remote_sync_observed_before_closure": true,
+    "reviewed_commit": "1ac6cd314723c0f2605ff346b2a27c9496b86c1f",
+    "reviewed_tree": "cad480ae40fe32d7e7dfb9e128fed5c9bce77ef0"
+  },
+  "identity": {
+    "cycle_id": "week08-r3-confirmatory-20261116",
+    "gate": "G8",
+    "recorded_utc": "2026-11-26T23:22:30Z",
+    "review_package_commit": "1ac6cd314723c0f2605ff346b2a27c9496b86c1f",
+    "review_package_tree": "cad480ae40fe32d7e7dfb9e128fed5c9bce77ef0"
+  },
+  "outcome": {
+    "failed_preregistered_deployment_gates": [
+      "minimum_selected_pairs_20",
+      "consistent_direction_in_mandatory_strata"
+    ],
+    "recommendation_policy": "NON_DEPLOYED",
+    "track_a": {
+      "attempts": 294,
+      "check": 1,
+      "completed": 280,
+      "failed": 13,
+      "geometric_successes": 272
+    },
+    "track_b": {
+      "abstained_pairs": 6,
+      "correct_selected_pairs": 18,
+      "eligible_pairs": 24,
+      "repeated_pattern_eligible": 3,
+      "repeated_pattern_selected": 0,
+      "selected_pairs": 18
+    }
+  },
+  "release": {
+    "annotated_tag_authorized": true,
+    "authorized_tag_name": "week08-r3-g8-20261127",
+    "final_snapshot_authorized": true,
+    "tag_creation_requires_post_commit_git_verification": true,
+    "tag_target": "closure_commit_containing_this_record"
+  },
+  "reporting_correction": {
+    "accepted": true,
+    "classification": "reporting_only_non_outcome_affecting",
+    "corrected_terminal_status_sum": 294,
+    "original_terminal_status_sum": 293,
+    "scientific_outcomes_rates_decisions_or_recommendation_changed": false
+  },
+  "schema_version": "week08_r3_g8_closure_v1",
+  "status": "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED",
+  "validation": {
+    "all_evidence_and_package_checks": "PASS",
+    "g8_closure_suite": {
+      "tests_collected": 842,
+      "tests_failed": 0,
+      "tests_passed": 839,
+      "tests_skipped_expected": 3
+    },
+    "post_label_tuning": false,
+    "review_package_suite": {
+      "tests_collected": 834,
+      "tests_failed": 0,
+      "tests_passed": 831,
+      "tests_skipped_expected": 3
+    },
+    "unauthorized_reruns": 0
+  }
+}

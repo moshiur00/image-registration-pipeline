@@ -24,10 +24,13 @@ def test_readme_reports_current_r3_outcome_and_historical_r2_boundary():
     assert "Track B selected 18/24 eligible pairs and abstained on 6/24" in current
     assert "NOT_EVALUABLE_NO_COMMON_THRESHOLD" in current
     assert "recommendation policy remains non-deployed" in current
-    assert "PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF" in current
+    assert "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED" in current
+    assert "Week 8 is complete" in current
     assert "The earlier R2 run" in current
     assert "immutable historical evidence" in current
     assert "week08_r3_phase9_scientific_review.json" in current
+    assert "week08_r3_g8_closure.json" in current
+    assert "week08-r3-g8-20261127" in current
     assert "Phase 6 independent-source enrollment is next; Week 8 not run" not in readme
     assert "Planned; blocked pending pre-Week 8 gates" not in readme
 
@@ -40,6 +43,7 @@ def test_reproduction_guide_separates_public_and_authorized_scientific_checks():
     assert "week08_r3_phase9_data_quality_closure.py --check" in guide
     assert "week08_r3_phase9_final_analysis.py --check" in guide
     assert "week08_r3_phase9_scientific_review.py --check" in guide
+    assert "week08_r3_g8_closure.py --check" in guide
     assert "week08_r3_public_release.py check" in guide
     assert "### Public or lightweight checkout" in guide
     assert "### Authorized attached sealed evidence" in guide
@@ -52,34 +56,39 @@ def test_reproduction_guide_separates_public_and_authorized_scientific_checks():
     assert "Never use `week08_prepare_holdout.py`" in guide
 
 
-def test_maintained_gate_register_is_current_and_g8_awaits_human_signoff():
+def test_maintained_gate_register_records_completed_g8_closure():
     plan = read_text("docs/PRE_WEEK08_INTEGRATION_PLAN.md")
-    assert "R3 PHASE 9 AUTOMATED REVIEW PASSED; NAMED HUMAN G8 SIGNOFF PENDING" in plan
+    assert "WEEK 8 R3 COMPLETE; G8 PASSED; POLICY NON-DEPLOYED" in plan
     assert "**Revision date:** 2026-11-27" in plan
     for gate in range(8):
         assert f"| G{gate} " in plan
         gate_row = next(line for line in plan.splitlines() if line.startswith(f"| G{gate} "))
         assert "| PASSED |" in gate_row
     g8_row = next(line for line in plan.splitlines() if line.startswith("| G8 "))
-    assert "| IN PROGRESS |" in g8_row
+    assert "| PASSED |" in g8_row
     assert "policy remains non-deployed" in plan
-    assert "week08_r3_phase9_scientific_review.json" in plan
-    assert "No rerun, post-label tuning, or broader claim" in plan
+    assert "week08_r3_g8_closure.json" in plan
+    assert "week08-r3-g8-20261127" in plan
+    assert "No rerun, post-label tuning" in plan
+    assert "broader claim is authorized" in plan
     assert "Complete and verify the Phase 9.3" not in plan
 
 
-def test_progress_registry_tracks_r3_phase9_and_pending_human_g8():
+def test_progress_registry_tracks_completed_r3_g8_closure():
     registry = read_json("reports/progress_registry.json")
     week8 = registry["weeks"]["week_08"]
-    assert week8["status"] == "g8_human_signoff_pending"
-    assert week8["latest_completed_phase"] == "r3_phase_9_4_automated_scientific_review"
+    assert week8["status"] == "complete"
+    assert week8["latest_completed_phase"] == "r3_g8_release_closure"
     assert week8["final_run_status"] == "r3r6_completed_archived"
     assert week8["confirmatory_status"] == "valid_within_pre_authorized_source_specific_scope"
-    assert week8["g8_status"] == "pass_pending_named_human_signoff"
+    assert week8["g8_status"] == "passed"
     assert week8["policy_status"] == "non_deployed"
     assert week8["automated_scientific_review"] == "passed_within_claim_scope"
-    assert week8["human_scientific_attestation"] == "pending"
-    assert week8["release_review"] == "pending_named_human_signoff"
+    assert week8["human_scientific_attestation"] == "approved_by_md_moshiur_rahman"
+    assert week8["release_review"] == "approved_by_md_moshiur_rahman"
+    assert week8["g8_closure"] == "reports/week08_r3_g8_closure.json"
+    assert week8["final_release_tag"] == "week08-r3-g8-20261127"
+    assert week8["next_work_package"] is None
     assert week8["fresh_holdout_required_for_any_future_evaluation"] is True
 
     integration = registry["pre_week08_integration"]
@@ -92,14 +101,14 @@ def test_progress_registry_tracks_r3_phase9_and_pending_human_g8():
     assert phase94["historical_phase8_phase9_artifacts_modified"] is False
     assert phase94["fresh_holdout_required"] is True
     r3 = integration["r3_final_cycle"]
-    assert r3["status"] == "automated_scientific_review_passed_human_g8_pending"
+    assert r3["status"] == "complete"
     assert r3["track_a_attempts"] == 294
     assert r3["track_a_check"] == 1
     assert r3["track_b_selected_pairs"] == 18
     assert r3["policy_status"] == "non_deployed"
+    assert r3["next"] is None
     assert integration["gate_summary"] == {
-        **{f"G{gate}": "passed" for gate in range(8)},
-        "G8": "pass_pending_named_human_signoff",
+        **{f"G{gate}": "passed" for gate in range(9)},
     }
 
 
@@ -114,6 +123,7 @@ def test_phase9_documentation_links_resolve_and_historical_manifests_remain_immu
         "final_analysis",
         "scientific_review",
         "scientific_review_document",
+        "g8_closure",
     ):
         assert (ROOT / week8[field]).is_file(), field
 
@@ -150,3 +160,17 @@ def test_phase9_documentation_links_resolve_and_historical_manifests_remain_immu
     assert current["scientific_disposition"]["recommendation_policy"] == "non_deployed"
     assert current["human_review"]["scientific_reviewer"]["status"] == "PENDING"
     assert current["human_review"]["release_reviewer"]["status"] == "PENDING"
+
+    closure = read_json("reports/week08_r3_g8_closure.json")
+    assert closure["status"] == "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED"
+    assert closure["identity"]["review_package_commit"] == (
+        "1ac6cd314723c0f2605ff346b2a27c9496b86c1f"
+    )
+    assert closure["approvals"]["scientific_review"]["decision"] == "APPROVED"
+    assert closure["approvals"]["release_closure"]["decision"] == "APPROVED"
+    assert closure["final_disposition"] == {
+        "claim_scope": "SOURCE_SPECIFIC_SOFTWARE_EVIDENCE_ONLY",
+        "g8": "PASSED",
+        "policy": "NON_DEPLOYED",
+        "week08": "COMPLETE",
+    }

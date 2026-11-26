@@ -20,16 +20,18 @@ def test_readme_reports_current_r3_outcome_without_deployment_claim() -> None:
     assert "280 completed, 1 CHECK, and 13 failed" in compact
     assert "272/294" in current
     assert "18/24" in current
-    assert "PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF" in current
+    assert "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED" in current
+    assert "Week 8 is complete" in current
     assert "recommendation policy remains non-deployed" in compact
-    assert "source-specific software-evidence" in current
+    assert "one independently enrolled artwork source" in compact
+    assert "does not support anatomical, clinical" in compact
 
 
 def test_progress_registry_records_current_r3_gate_state() -> None:
     registry = json.loads(read("reports/progress_registry.json"))
     week = registry["weeks"]["week_08"]
-    assert week["status"] == "g8_human_signoff_pending"
-    assert week["g8_status"] == "pass_pending_named_human_signoff"
+    assert week["status"] == "complete"
+    assert week["g8_status"] == "passed"
     assert week["track_a"] == {
         "attempted": 294,
         "completed": 280,
@@ -41,7 +43,9 @@ def test_progress_registry_records_current_r3_gate_state() -> None:
     assert week["track_b"]["abstained_pairs"] == 6
     assert week["policy_status"] == "non_deployed"
     assert week["r3_cycle"]["evaluation_runs"] == 1
-    assert registry["pre_week08_integration"]["gate_summary"]["G8"] == "pass_pending_named_human_signoff"
+    assert week["g8_closure"] == "reports/week08_r3_g8_closure.json"
+    assert week["final_release_tag"] == "week08-r3-g8-20261127"
+    assert registry["pre_week08_integration"]["gate_summary"]["G8"] == "passed"
 
 
 def test_final_analysis_and_scientific_review_state_exact_limitations() -> None:
@@ -64,6 +68,7 @@ def test_reproduction_guide_uses_read_only_r3_commands() -> None:
     assert "week08_r3_phase9_data_quality_closure.py --check" in section
     assert "week08_r3_phase9_final_analysis.py --check" in section
     assert "week08_r3_phase9_scientific_review.py --check" in section
+    assert "week08_r3_g8_closure.py --check" in section
     assert "week08_r3_public_release.py check" in section
     assert "prepare, decide, or evaluate again" in section
 

@@ -1,7 +1,7 @@
 # Image Registration Pipeline
 ## Week 8 Execution, Validation, and Release Plan
 
-**Status:** R3 PHASE 9 AUTOMATED REVIEW PASSED; NAMED HUMAN G8 SIGNOFF PENDING
+**Status:** WEEK 8 R3 COMPLETE; G8 PASSED; POLICY NON-DEPLOYED
 **Revision date:** 2026-11-27
 **Authority:** This revision supersedes the earlier planning-only version at this path. It is the single maintained plan for pre-Week 8 integration, final evaluation, and release.
 
@@ -213,9 +213,13 @@ synthetic-after-freeze ground truth does not support external, anatomical,
 clinical, population, cross-source, modality-wide, calibrated-confidence, or
 provider-endorsement claims.
 
-G8 is `PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF`. The remaining gate action is
-named human scientific and release review of the exact tracked package; the
-evaluation must not be rerun.
+Named human scientific and release review passed against review-package commit
+`1ac6cd314723c0f2605ff346b2a27c9496b86c1f`. The final closure is recorded in
+`reports/week08_r3_g8_closure.json` and `docs/WEEK08_R3_G8_CLOSURE.md`, with the
+authorized final tag `week08-r3-g8-20261127`. G8 is
+`G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED`: Week 8 is complete,
+the recommendation policy is not deployed, and the evaluation must not be
+rerun.
 
 ### 4. Non-negotiable scientific and engineering invariants
 
@@ -995,7 +999,7 @@ Use only NOT STARTED, IN PROGRESS, PASSED, BLOCKED, or DEFERRED.
 | G5 Release-candidate freeze | PASSED | `docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md`, immutable tag `pre-week08-g5r3r6-20261124`, and frozen authority `reports/pre_week08_r3_release_manifest.json` |
 | G6 Source enrollment | PASSED | `reports/pre_week08_r3_source_registration.json`, tracked R3 ledger/enrollment manifest, and renewed custodian approval |
 | G7 Final readiness/execution | PASSED | `reports/pre_week08_r3_phase7_authorization.json`; the authorized one-run sequence completed without resume and the restricted archive verified |
-| G8 Analysis/release closure | IN PROGRESS | `reports/week08_r3_phase9_scientific_review.json` passes automated review within source-specific scope; named human scientific and release signoff remains pending; policy non-deployed |
+| G8 Analysis/release closure | PASSED | `reports/week08_r3_g8_closure.json` records named scientific and release approval of review-package commit `1ac6cd314723c0f2605ff346b2a27c9496b86c1f`; final tag `week08-r3-g8-20261127`; source-specific evidence only; policy non-deployed |
 
 Update this table and link the tracked evidence whenever a gate changes.
 
@@ -1034,14 +1038,15 @@ reproduction steps.
 Current R3 Phase 9 reporting verification commands:
 
 ~~~powershell
-python -m pytest tests/test_week08_r3_phase8_closure.py tests/test_week08_r3_phase9_data_quality_closure.py tests/test_week08_r3_phase9_final_analysis.py tests/test_week08_r3_phase9_scientific_review.py -q -p no:cacheprovider
+python -m pytest tests/test_week08_r3_phase8_closure.py tests/test_week08_r3_phase9_data_quality_closure.py tests/test_week08_r3_phase9_final_analysis.py tests/test_week08_r3_phase9_scientific_review.py tests/test_week08_r3_g8_closure.py -q -p no:cacheprovider
 python scripts/week08_r3_phase8_closure.py --check
 python scripts/week08_r3_phase9_data_quality_closure.py --check
 python scripts/week08_r3_phase9_final_analysis.py --check
 python scripts/week08_r3_phase9_scientific_review.py --check
+python scripts/week08_r3_g8_closure.py --check
 ~~~
 
-The four reporting commands require the authorized private final evidence at its
+The reporting and closure commands require the authorized private final evidence at its
 canonical ignored locations. They rebuild or verify sanitized reporting only;
 they do not rerun preparation, registration, decision, or evaluation. After
 label reveal, the Phase 8 prepare/decide/evaluate commands above are historical
@@ -1049,16 +1054,19 @@ records and must not be used as reproduction commands.
 
 ### 23. Immediate next actions
 
-1. Preserve the immutable R3 Phase 8 archive and versioned Phase 9 artifacts.
-2. Have a named scientific reviewer inspect the exact hashes, denominators,
-   uncertainty, reporting correction, limitations, and claim scope.
-3. Have a named release reviewer confirm the public/private evidence boundary,
-   reproduction checks, non-deployed policy, and release package.
-4. Record the G8 decision. If approved, create the final release snapshot/tag;
-   if rejected, preserve the finding without rerunning the exposed holdout.
+1. Preserve the immutable R3 Phase 8 archive, versioned Phase 9 artifacts, and
+   approved 22-file public evidence package without rebuilding them.
+2. Preserve and verify the separate G8 closure record and its binding to the
+   reviewed package commit.
+3. Create and verify the authorized final annotated tag
+   `week08-r3-g8-20261127`, then publish the closure commit and tag through the
+   normal repository workflow.
+4. Retain the non-deployment decision and approved claim prohibitions; do not
+   rerun the exposed holdout or use it for post-label tuning.
 
-**Current boundary:** R3 Phase 8 is complete and archived. Phase 9.1/9.2 and
-automated scientific review pass within the source-specific software-evidence
-scope. The policy remains non-deployed, and G8 awaits named human scientific
-and release approval. No rerun, post-label tuning, or broader claim is
-authorized.
+**Current boundary:** Week 8 R3 and G8 are complete. Named scientific and
+release reviewers approved the exact review package within the source-specific
+software-evidence scope. The policy remains non-deployed because only 18 pairs
+were selected against the required minimum of 20 and repeated-pattern coverage
+was 0/3. No rerun, post-label tuning, source publication or redistribution,
+NGA endorsement, deployment, or broader claim is authorized.

@@ -250,11 +250,11 @@
       "week_closure": "reports/week07_week_closure.json"
     },
     "week_08": {
-      "status": "g8_human_signoff_pending",
-      "latest_completed_phase": "r3_phase_9_4_automated_scientific_review",
+      "status": "complete",
+      "latest_completed_phase": "r3_g8_release_closure",
       "final_run_status": "r3r6_completed_archived",
       "confirmatory_status": "valid_within_pre_authorized_source_specific_scope",
-      "g8_status": "pass_pending_named_human_signoff",
+      "g8_status": "passed",
       "release_manifest": "reports/pre_week08_r3_release_manifest.json",
       "phase8_closure": "reports/week08_r3_phase8_execution_closure.json",
       "data_quality_closure": "reports/week08_r3_phase9_data_quality_closure.json",
@@ -262,6 +262,10 @@
       "final_analysis": "docs/WEEK08_R3_FINAL_ANALYSIS.md",
       "scientific_review": "reports/week08_r3_phase9_scientific_review.json",
       "scientific_review_document": "docs/WEEK08_R3_PHASE9_SCIENTIFIC_REVIEW.md",
+      "g8_closure": "reports/week08_r3_g8_closure.json",
+      "g8_closure_document": "docs/WEEK08_R3_G8_CLOSURE.md",
+      "reviewed_package_commit": "1ac6cd314723c0f2605ff346b2a27c9496b86c1f",
+      "final_release_tag": "week08-r3-g8-20261127",
       "track_a": {
         "attempted": 294,
         "completed": 280,
@@ -280,13 +284,13 @@
       "claim_scope": "source_specific_software_evidence_only",
       "policy_status": "non_deployed",
       "automated_scientific_review": "passed_within_claim_scope",
-      "human_scientific_attestation": "pending",
-      "release_review": "pending_named_human_signoff",
+      "human_scientific_attestation": "approved_by_md_moshiur_rahman",
+      "release_review": "approved_by_md_moshiur_rahman",
       "fresh_holdout_required_for_any_future_evaluation": true,
-      "next_work_package": "r3_g8_named_human_scientific_and_release_review",
+      "next_work_package": null,
       "r3_cycle": {
         "cycle_id": "week08-r3-confirmatory-20261116",
-        "status": "r3r6_phase9_automated_review_passed_human_g8_pending",
+        "status": "complete",
         "protocol": "docs/WEEK08_R3_CONFIRMATORY_CYCLE.md",
         "config": "configs/week08_r3_final_evaluation.yaml",
         "cycle_start": "reports/week08_r3_cycle_start.json",
@@ -308,7 +312,10 @@
         "g5_status": "passed",
         "g6_status": "passed",
         "g7_status": "passed_consumed_completed",
-        "g8_status": "pass_pending_named_human_signoff",
+        "g8_status": "passed",
+        "g8_closure": "reports/week08_r3_g8_closure.json",
+        "g8_reviewed_package_commit": "1ac6cd314723c0f2605ff346b2a27c9496b86c1f",
+        "final_release_tag": "week08-r3-g8-20261127",
         "fresh_sources_enrolled": 1,
         "fresh_sources_decoded": 1,
         "label_access_events": 1,
@@ -318,12 +325,12 @@
         "scientific_infrastructure_incidents": 0,
         "private_archive_files": 322,
         "r2_holdout_reuse_permitted": false,
-        "next_gate": "named_human_g8_scientific_and_release_review"
+        "next_gate": null
       }
     }
   },
   "pre_week08_integration": {
-    "next_phase": "g8_scientific_release_review_and_remaining_release_deliverables",
+    "next_phase": null,
     "phase_1_checkpoint": {
       "status": "passed",
       "date": "2026-11-03",
@@ -527,13 +534,17 @@
       "next": "correct_evaluator_and_enforcement_then_start_new_g5_g6_g7_cycle_with_fresh_holdout"
     },
     "r3_final_cycle": {
-      "status": "automated_scientific_review_passed_human_g8_pending",
+      "status": "complete",
       "date": "2026-11-27",
       "phase8_closure": "reports/week08_r3_phase8_execution_closure.json",
       "phase9_1_data_quality": "reports/week08_r3_phase9_data_quality_closure.json",
       "phase9_2_analysis": "reports/week08_r3_phase9_final_analysis.json",
       "phase9_3_documentation": "docs/WEEK08_R3_FINAL_ANALYSIS.md",
       "phase9_4_scientific_review": "reports/week08_r3_phase9_scientific_review.json",
+      "g8_closure": "reports/week08_r3_g8_closure.json",
+      "g8_closure_document": "docs/WEEK08_R3_G8_CLOSURE.md",
+      "g8_reviewed_package_commit": "1ac6cd314723c0f2605ff346b2a27c9496b86c1f",
+      "final_release_tag": "week08-r3-g8-20261127",
       "public_release_manifest": "reports/week08_r3_public_release_manifest.json",
       "public_release_files": 22,
       "public_release_archive_sha256": "dce21cb183a03494f5be97e5e69c76e2cf88f562f1a212e3c03c7851902aa29d",
@@ -551,9 +562,9 @@
       "policy_status": "non_deployed",
       "claim_scope": "source_specific_software_evidence_only",
       "reporting_only_correction": "lowercase_check_status_restored_without_outcome_change",
-      "human_scientific_attestation": "pending",
-      "release_review": "pending_named_human_signoff",
-      "next": "named_human_g8_scientific_and_release_review"
+      "human_scientific_attestation": "approved_by_md_moshiur_rahman",
+      "release_review": "approved_by_md_moshiur_rahman",
+      "next": null
     },
     "gate_summary": {
       "G0": "passed",
@@ -564,7 +575,7 @@
       "G5": "passed",
       "G6": "passed",
       "G7": "passed",
-      "G8": "pass_pending_named_human_signoff"
+      "G8": "passed"
     },
     "stage_c": {
       "status": "deferred"

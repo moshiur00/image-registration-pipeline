@@ -66,9 +66,9 @@ once on 2026-11-26. The failed-closed chains remain immutable and ineligible.
 | G7 | Passed and consumed | Authorization `g7-r3r6-nga106382-20261126` permitted exactly one sequence; that sequence completed without resume. |
 | Phase 8 | Completed and archived | 294/294 attempts and 24/24 decisions are terminal; 322 restricted evidence files are archived and verified. |
 | Phase 9.1 | Passed | Counts, IDs, events, hashes, endpoints, and privacy boundaries reconcile. |
-| Phase 9.2 | Passed pending review | Seven corrected tables and seven figures rebuild byte-for-byte. |
+| Phase 9.2 | Passed | Seven corrected tables and seven figures rebuild byte-for-byte. |
 | Automated scientific review | Passed within claim scope | The corrected evaluator contract is satisfied; the policy remains non-deployed. |
-| G8 | Pending named human signoff | Scientific and release reviewers have not yet signed the exact Phase 9 package. |
+| G8 | Passed | Named scientific and release reviewers approved review-package commit `1ac6cd314723c0f2605ff346b2a27c9496b86c1f`; the policy remains non-deployed. |
 
 The final Track A outcome is 280 completed, 1 CHECK, 13 failed, and 272
 geometric successes from 294 attempts. Track B selected 18/24 pairs correctly
@@ -77,5 +77,9 @@ minimum of 20 selections was not met and repeated-pattern coverage was 0/3.
 The claim scope remains source-specific software evidence only.
 
 The cycle boundary is recorded in `reports/week08_r3_cycle_start.json`; Phase 8
-closure is `reports/week08_r3_phase8_execution_closure.json`; the current
-automated review is `reports/week08_r3_phase9_scientific_review.json`.
+closure is `reports/week08_r3_phase8_execution_closure.json`; the automated
+review is `reports/week08_r3_phase9_scientific_review.json`; and the separate
+named-review closure is `reports/week08_r3_g8_closure.json`, documented in
+`docs/WEEK08_R3_G8_CLOSURE.md`. The authorized final release tag is
+`week08-r3-g8-20261127`. Week 8 is complete within the source-specific
+software-evidence scope; no rerun or broader claim is authorized.

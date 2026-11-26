@@ -122,14 +122,14 @@ reporting-only status-key defect in the first private bundle: lowercase
 `check` had been queried as uppercase `CHECK`. The original bundle remains
 archived; outcomes, rates, decisions, and the recommendation are unchanged.
 
-`week08_r3_phase9_scientific_review.json` records automated scientific review
-status `PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF`. The R3 execution is valid within
-its pre-authorized source-specific software-evidence scope, but the policy
-remains non-deployed: 18 selections did not meet the frozen minimum of 20, and
-repeated-pattern coverage was 0/3. One independent artwork source and
-synthetic-after-freeze ground truth do not support external, modality-wide,
-anatomical, clinical, population, cross-source, or provider-endorsement
-claims.
+`week08_r3_phase9_scientific_review.json` preserves the pre-signoff automated
+status `PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF`. It is superseded for gate status,
+but not modified, by `week08_r3_g8_closure.json`. The closure records both
+verbatim named approvals and final status
+`G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED`. The R3 execution is
+valid within its pre-authorized source-specific software-evidence scope, but
+the policy remains non-deployed: 18 selections did not meet the frozen minimum
+of 20, and repeated-pattern coverage was 0/3.
 
 The narrative is `docs/WEEK08_R3_FINAL_ANALYSIS.md`; the automated review is
 `docs/WEEK08_R3_PHASE9_SCIENTIFIC_REVIEW.md`. Prepare, decide, and evaluate
@@ -139,7 +139,14 @@ must never be rerun on the exposed R3 holdout.
 evidence package. The ZIP is ignored by Git at
 `deliverables/week08_r3_public_evidence.zip`; it excludes source bytes,
 prepared arrays, labels, per-case identities, transforms, diagnostics, and the
-restricted archive. Release/tag creation remains pending named G8 signoff.
+restricted archive. Its pending status is the immutable pre-signoff package
+state that was reviewed at G8.
+
+Named G8 signoff is now recorded separately in
+`week08_r3_g8_closure.json`. The annotated final snapshot tag is
+`week08-r3-g8-20261127`. The approved 22-file ZIP and manifest were deliberately
+not rebuilt after signoff; the tag adds the closure record alongside the exact
+package that was reviewed.
 
 ### Historical R2 cycle
 
