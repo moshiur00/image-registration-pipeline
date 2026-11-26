@@ -1,0 +1,137 @@
+{
+  "schema_version": "pre_week08_r3_source_registration_v1",
+  "cycle_id": "week08-r3-confirmatory-20261116",
+  "gate": "G6",
+  "status": "PASS",
+  "registered_utc": "2026-11-26T14:21:23Z",
+  "release_binding": {
+    "g5_release_commit": "e32dfbd48c7cc9133a84fdf25c870cc203b751c7",
+    "g5_release_tag": "pre-week08-g5r3r6-20261124",
+    "release_id": "pre-week08-g5r3r6-20261124"
+  },
+  "custodian_attestation": {
+    "name": "Md Moshiur Rahman",
+    "role": "data custodian/provenance reviewer",
+    "decision": "APPROVED",
+    "attested_utc": "2026-11-26T14:21:23Z",
+    "statement": "Approve reuse of NGA object 106382, accession 1998.74.5, Vincent van Gogh Self-Portrait (1889), for renewed R3 G6 under pre-week08-g5r3r6-20261124 as data custodian Md Moshiur Rahman. I confirm that the invalid historical R3r5 chain had exactly one failed-closed prepare invocation that wrote only a metadata readiness receipt and stopped before pixel preview or decode, pair preparation, synthetic-ground-truth generation, label or outcome access, registration attempts, policy decisions, or evaluation. Its official NGA Open Access/CC0 provenance, permitted-use basis, canonical identity, complete lineage, project independence, and scientific freshness remain valid. I authorize rebinding the existing Git-ignored raw source identified by SHA-256 d0892e50daa20d8a3d9168b9e6e86d2884fca81ad78d4ee2ff25b809cfe74e32 and its hash-bound private intake, lineage, and ground-truth metadata to the new freeze without redownload or image decode. I approve the synthetic-after-freeze ground-truth route, with generation permitted only after separate G7 authorization. This approval does not authorize source publication or redistribution, NGA endorsement, G7, or benchmark execution.",
+    "intake_record": {
+      "path": "data/holdout/week08_r3/custodian_rebinding.nga_106382_self_portrait.r3r6.json",
+      "sha256": "ee89936b59f49ef1b81176d9e9f95d2f2c6873f2108fe3b9d886f3d544c0564c"
+    }
+  },
+  "sources": [
+    {
+      "source_id": "nga_106382_self_portrait_1889",
+      "path": "data/holdout/week08_r3/nga_106382_self_portrait_iiif_2710x3534.jpg",
+      "format": "jpg",
+      "mime_type": "image/jpeg",
+      "modality": "visible_color",
+      "role": "full_project_independent",
+      "size_bytes": 4812556,
+      "sha256": "d0892e50daa20d8a3d9168b9e6e86d2884fca81ad78d4ee2ff25b809cfe74e32",
+      "file_signature": {
+        "head_hex": "ffd8ffe000104a464946000101000001",
+        "tail_hex": "ffd9",
+        "validation": "PASS_JPEG_JFIF_RAW_BYTES_ONLY"
+      },
+      "official_source_page": "https://www.nga.gov/artworks/106382-self-portrait",
+      "official_download": "https://api.nga.gov/iiif/54ee6643-e0f9-4b92-a1d2-441e5108724d/full/2710,3534/0/default.jpg",
+      "official_open_access_policy": "https://www.nga.gov/terms-and-notices",
+      "media_uuid": "54ee6643-e0f9-4b92-a1d2-441e5108724d",
+      "object_id": 106382,
+      "accession_number": "1998.74.5",
+      "reference_or_license": "NGA Open Access public-domain media released under CC0; credit Courtesy National Gallery of Art, Washington; no endorsement implied.",
+      "canonical_identity": {
+        "canonical_dataset_id": "nga_open_access_collection",
+        "canonical_subject_id": "vincent_van_gogh_self_portrait_1889",
+        "canonical_case_id": "nga_object_106382",
+        "canonical_acquisition_id": "nga_media_54ee6643-e0f9-4b92-a1d2-441e5108724d_primary_sequence_0",
+        "canonical_source_id": "nga_open_access:object_106382:media_54ee6643-e0f9-4b92-a1d2-441e5108724d:iiif_2710x3534_default_jpg",
+        "lineage_ancestors": [
+          "nga:open_access_collection",
+          "nga:subject:vincent_van_gogh_self_portrait_1889",
+          "nga:object:106382",
+          "nga:accession:1998.74.5",
+          "nga:media:54ee6643-e0f9-4b92-a1d2-441e5108724d",
+          "nga:iiif:54ee6643-e0f9-4b92-a1d2-441e5108724d:primary:sequence_0"
+        ],
+        "lineage_evidence": {
+          "path": "data/holdout/week08_r3/nga_106382_self_portrait_lineage.json",
+          "sha256": "a23980305534ffe020aab6ace923debb7af25d983a18fa10f8ccc2d70978195d"
+        },
+        "lineage_status": "custodian_approved_official_nga_open_access_primary_media_rendition"
+      },
+      "independence_review": {
+        "previously_used": false,
+        "prior_usage": [],
+        "current_tree_exact_match": false,
+        "git_history_exact_match": false,
+        "path_collision": false,
+        "sha256_collision": false,
+        "canonical_identity_collision": false,
+        "lineage_collision": false,
+        "invalid_historical_chain_metadata_only": true,
+        "historical_prepare_invocations": 1,
+        "historical_prepare_completed": false,
+        "historical_receipt_only": true,
+        "historical_first_source_decode_reached": false,
+        "historical_pairs_prepared": 0,
+        "historical_synthetic_ground_truth_generated": false,
+        "historical_labels_or_outcomes_accessed": false,
+        "historical_registration_attempts": 0,
+        "historical_policy_decisions": 0,
+        "historical_evaluation_runs": 0,
+        "scientific_freshness_preserved": true,
+        "result": "PASS"
+      },
+      "ground_truth": {
+        "type": "synthetic_created_after_freeze",
+        "generator_id": "image_registration.synthetic.sample_ground_truth_transform",
+        "generator_version": "week08_frozen_synthetic_geometry_v1",
+        "seeds": [81103, 81117, 81131],
+        "config_path": "data/holdout/week08_r3/nga_106382_self_portrait_synthetic_gt_config.r3r6.json",
+        "config_sha256": "57e51cccca62e0b59babf0c95a081c68fb43f6c375172ce63a1e0396209278cd",
+        "case_spec_path": "data/holdout/week08_r3/nga_106382_self_portrait_case_specification.json",
+        "case_spec_sha256": "6f964d25b9d65d550aeced45b00600448e8b5f4e2eebce7cc230d87eb5844c86",
+        "manifest_path": "data/holdout/week08_r3/nga_106382_self_portrait_synthetic_gt_manifest.r3r6.json",
+        "manifest_sha256": "b983213132ee5ad40fa794e72acfe6a0aaa806328df65b766d8b3cb963ad361e",
+        "synthetic_pairs_generated": false,
+        "labels_generated": false
+      }
+    }
+  ],
+  "tracked_enrollment": {
+    "source_ledger_path": "configs/week08_r3_source_use_ledger.json",
+    "source_ledger_sha256": "2b330c69d4fe22651c4ca0e3718a6c1635d16673d67487d6b743bcd6d259f2e6",
+    "holdout_manifest_path": "data/manifests/week08_r3_holdout_sources.json",
+    "holdout_manifest_sha256": "5fb55c43434c1357da620827fb6a6953a1a85f14f7c66601ddca1ef5a223578c",
+    "source_ids": [
+      "nga_106382_self_portrait_1889"
+    ],
+    "explicit_pair_rows": 0,
+    "synthetic_matrix_expansion": true
+  },
+  "access_boundary": {
+    "raw_bytes_hashed_without_decode": true,
+    "source_pixels_decoded": false,
+    "labels_accessed": false,
+    "scientific_outcomes_accessed": false,
+    "synthetic_ground_truth_generated": false,
+    "prepare_executed": false,
+    "decide_executed": false,
+    "evaluate_executed": false,
+    "week08_benchmark_executed": false,
+    "source_path_git_ignored": true,
+    "execution_authorized": false,
+    "next_permitted_action": "Bind this renewed G6 enrollment to its reviewed commit, then request a separate G7 one-run authorization."
+  },
+  "limitations": [
+    "G6 records provenance, permitted use, independence, raw-byte identity, and ground-truth route; it does not authorize image decoding or evaluation.",
+    "The official source file and private R3r6 rebinding sidecars are Git-ignored; only hash-bound enrollment metadata is tracked.",
+    "The invalid historical R3r5 chain had exactly one failed-closed prepare invocation that wrote a metadata readiness receipt and stopped before pixel preview or decode, pair preparation, synthetic generation, label or outcome access, registration attempts, decisions, or evaluation; scientific freshness is therefore preserved for this renewed binding.",
+    "One independent artwork source supports only source-specific software evidence and cannot establish cross-source, anatomical, clinical, population, modality-wide, or external validity.",
+    "The absence of an independent real verified-ground-truth pair remains a preregistered deviation requiring explicit G7 approval.",
+    "No NGA endorsement is implied, and no source-image publication or redistribution is authorized by this project approval."
+  ]
+}
