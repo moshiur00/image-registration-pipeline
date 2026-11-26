@@ -1,8 +1,8 @@
 {
   "schema_version": "pre_week08_r3_validation_v1",
   "cycle_id": "week08-r3-confirmatory-20261116",
-  "generated_utc": "2026-11-26T12:55:00Z",
-  "status": "PASS_TECHNICAL_REVIEW_READY",
+  "generated_utc": "2026-11-26T13:07:18Z",
+  "status": "PASS_RENEWED_G5_APPROVED",
   "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
   "g3_checkpoint": {
     "commit": "1208c7d93da3646eb9a02c30ff59f21f530325d2",
@@ -61,7 +61,7 @@
     "rebinding_path": "reports/pre_week08_r3_stage_b_rebinding.json",
     "ui_runtime_or_ui_test_paths_changed": false,
     "manual_evidence_inherited": "5/5 scenarios and 5/5 supplemental checks; not rerun",
-    "human_rebinding_decision": "PENDING"
+    "human_rebinding_decision": "APPROVED"
   },
   "privacy_boundary": {
     "r3_private_intake_git_ignored": true,
@@ -103,18 +103,30 @@
     "all_remediated": true,
     "all_historical_chains_immutable": true
   },
-  "human_g5_decision": "PENDING",
-  "human_g5_review": {
-    "requested_reviewer": "Md Moshiur Rahman",
+  "human_g5_decision": "APPROVED",
+  "human_g5_approval": {
+    "reviewer": "Md Moshiur Rahman",
     "role": "release reviewer",
-    "candidate_tag": "pre-week08-g5r3r6-20261124",
-    "stage_b_rebinding_pending": true,
-    "five_incident_dispositions_pending": true,
+    "attested_utc": "2026-11-26T13:07:18Z",
+    "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
+    "reviewed_package_commit": "8f0c300a258845647faef2434e1c1ce02001789a",
+    "authorized_tag": "pre-week08-g5r3r6-20261124",
+    "g5_incident_disposition_approved": true,
+    "g6_incident_disposition_approved": true,
+    "g5r3_incident_disposition_approved": true,
+    "g7_incident_disposition_approved": true,
+    "g7r5_incident_disposition_approved": true,
+    "cycle_specific_readiness_receipt_bridge_approved": true,
+    "stage_b_rebinding_approved": true,
+    "historical_tags_acknowledged_immutable_and_ineligible": true,
+    "r3r5_g7_authorization_acknowledged_consumed_and_nontransferable": true,
+    "restored_tracked_pre_enrollment_boundary_approved": true,
     "g6_source_rebinding_authorized": false,
     "synthetic_ground_truth_generation_authorized": false,
     "g7_authorized": false,
-    "benchmark_execution_authorized": false
+    "benchmark_execution_authorized": false,
+    "statement": "Approve the renewed R3 G5 release freeze and Stage B rebinding for implementation checkpoint 2721133ff337c3924dc55a581a832270ae2b6e6d, reviewed through package commit 8f0c300a258845647faef2434e1c1ce02001789a, including disposition of incidents r3-g5-post-tag-phase-state-test-20261117, r3-g6-post-enrollment-phase-state-test-20261118, r3-g5r3-post-tag-validation-schema-test-20261119, r3-g7-post-authorization-module-alias-test-20261123, and r3-g7r5-predecode-receipt-check-name-mismatch-20261124, under proposed tag pre-week08-g5r3r6-20261124 as release reviewer Md Moshiur Rahman. I approve the cycle-specific readiness-receipt bridge remediation, inherited Stage B evidence, and restored pre-enrollment boundary with zero enrolled sources, source-byte decoding, label or outcome access, synthetic-ground-truth generation, registration attempts, policy decisions, or evaluations. I acknowledge that all historical tags through pre-week08-g5r3r5-20261123 remain immutable and ineligible for their respective next gates or execution, and that G7 authorization g7-r3r5-nga106382-20261124 was consumed by a failed-closed predecode prepare attempt and cannot transfer. This approval does not authorize G6 source rebinding, synthetic-ground-truth generation, G7, or benchmark execution."
   },
-  "next": "Commit the technical review package, validate it as a clean pending package, and stop for renewed human G5 and Stage B approval before tag creation, source rebinding, or execution.",
-  "report_payload_sha256": "b37386e8c54dc4d11c9f85f75bf1ed7559e6f09377443517537c3373fd175378"
+  "next": "Commit and test the approved renewed G5 state before creating its annotated tag. G6 and G7 remain blocked.",
+  "report_payload_sha256": "13550f3ffae1a1de4a0bf17c3b11f5b00c2f46b081baa3f05656818ced4d823e"
 }

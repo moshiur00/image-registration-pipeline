@@ -2,7 +2,7 @@
 
 **Prepared:** 26 November 2026
 
-**Status:** G5 REVIEW PENDING
+**Status:** RENEWED G5 APPROVED - TAG CREATION AUTHORIZED
 
 **Cycle:** `week08-r3-confirmatory-20261116`
 
@@ -87,7 +87,8 @@ their respective next gates or execution.
 - [x] No UI runtime or UI test path changed.
 - [x] The original 5/5 scenarios and 5/5 supplemental checks are unchanged
   inherited observations, not a new manual run.
-- [ ] Renewed Stage B rebinding approval is pending from Md Moshiur Rahman.
+- [x] Release reviewer Md Moshiur Rahman approved renewed Stage B inheritance
+  and all five incident dispositions at `2026-11-26T13:07:18Z`.
 
 ## Pre-enrollment and source boundary
 
@@ -108,18 +109,34 @@ their respective next gates or execution.
 
 - **Requested reviewer:** Md Moshiur Rahman
 - **Role:** release reviewer
-- **Decision: PENDING**
+- **Decision: APPROVED**
+- **Attested UTC:** `2026-11-26T13:07:18Z`
 - **Reviewed implementation:** `2721133ff337c3924dc55a581a832270ae2b6e6d`
-- **Candidate tag:** `pre-week08-g5r3r6-20261124`
+- **Reviewed package:** `8f0c300a258845647faef2434e1c1ce02001789a`
+- **Candidate tag:** `pre-week08-g5r3r6-20261124` authorized for creation
 
-Required approval scope:
+Recorded approval statement:
 
-- the cycle-specific readiness-receipt bridge remediation;
-- all five incident dispositions;
-- the restored zero-access pre-enrollment boundary;
-- renewed Stage B inheritance; and
-- acknowledgement that all prior R3 tags are immutable but ineligible for
-  their respective next gates or execution.
+> Approve the renewed R3 G5 release freeze and Stage B rebinding for
+> implementation checkpoint 2721133ff337c3924dc55a581a832270ae2b6e6d,
+> reviewed through package commit 8f0c300a258845647faef2434e1c1ce02001789a,
+> including disposition of incidents r3-g5-post-tag-phase-state-test-20261117,
+> r3-g6-post-enrollment-phase-state-test-20261118,
+> r3-g5r3-post-tag-validation-schema-test-20261119,
+> r3-g7-post-authorization-module-alias-test-20261123, and
+> r3-g7r5-predecode-receipt-check-name-mismatch-20261124, under proposed tag
+> pre-week08-g5r3r6-20261124 as release reviewer Md Moshiur Rahman. I approve
+> the cycle-specific readiness-receipt bridge remediation, inherited Stage B
+> evidence, and restored pre-enrollment boundary with zero enrolled sources,
+> source-byte decoding, label or outcome access, synthetic-ground-truth
+> generation, registration attempts, policy decisions, or evaluations. I
+> acknowledge that all historical tags through pre-week08-g5r3r5-20261123
+> remain immutable and ineligible for their respective next gates or
+> execution, and that G7 authorization g7-r3r5-nga106382-20261124 was consumed
+> by a failed-closed predecode prepare attempt and cannot transfer. This
+> approval does not authorize G6 source rebinding, synthetic-ground-truth
+> generation, G7, or benchmark execution.
 
-This pending package does not authorize tag creation, G6 source rebinding,
-synthetic ground-truth generation, G7, or benchmark execution.
+This approval is limited to renewed G5, the five incident dispositions, and
+Stage B rebinding. G6 enrollment and G7 one-run authorization remain separate
+gates.

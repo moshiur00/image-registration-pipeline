@@ -3,32 +3,32 @@
   "cycle_id": "week08-r3-confirmatory-20261116",
   "release_id": "pre-week08-g5r3r6-20261124",
   "gate": "G5",
-  "status": "R3_REVIEW_PENDING",
-  "generated_utc": "2026-11-26T12:55:00Z",
+  "status": "G5_APPROVED_TAG_PENDING",
+  "generated_utc": "2026-11-26T13:07:18Z",
   "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
   "release_commit": null,
   "release_tag": null,
   "proposed_release_tag": "pre-week08-g5r3r6-20261124",
   "clean_worktree": true,
-  "required_signoffs_complete": false,
+  "required_signoffs_complete": true,
   "reviewer": {
     "requested_reviewer": "Md Moshiur Rahman",
-    "name": null,
+    "name": "Md Moshiur Rahman",
     "role": "release reviewer",
-    "decision": "PENDING",
-    "attested_utc": null
+    "decision": "APPROVED",
+    "attested_utc": "2026-11-26T13:07:18Z"
   },
   "stage_b_binding": {
     "base_validation_path": "reports/pre_week08_stage_b_validation.json",
     "base_validation_sha256": "1d807cb94b1e93be6113b8b9b2ce967d932a45d5bdc836089ca56e846c433398",
     "base_tested_commit": "2cb75adef4e616b34f70d7697c781b23ab861174",
     "rebinding_path": "reports/pre_week08_r3_stage_b_rebinding.json",
-    "rebinding_sha256": "c9b53861d0ddbf21334b3a3f5c3d93c3afac4af40cf1a53f70665e054178a37d",
+    "rebinding_sha256": "13103e9ffb9cebe49cb396a356b4b9e0fad6c18fa200d838c476bf682fcf8c70",
     "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
     "frozen_ui_version": "v0.2",
     "manual_evidence": "5/5 scenarios and 5/5 supplemental checks inherited unchanged, not rerun",
     "ui_runtime_or_ui_test_paths_changed": false,
-    "review_status": "PENDING"
+    "review_status": "APPROVED"
   },
   "dependency_environment": {
     "lock_path": "reports/pre_week08_dependency_lock.txt",
@@ -40,15 +40,15 @@
     "configs/week07_day01_frozen_methods.yaml": "fa251674b5d7b2c078645e92c3662161ecbeef8dcab7c059d7ecdc4a46f45ec5",
     "configs/week08_frozen_baseline.json": "03306f1b71453865944f611eb2da934be35f817d0bca78b11e4a36eb9989da01",
     "configs/week08_r3_final_evaluation.yaml": "198a3f35d23a0f351ba9fe7c08e24932b8a8efc9364f08b313ec291200fe55ea",
-    "docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md": "5106b9b52c920023bae3f10dd7a76a5d71de141fa3c31f370dd252b800c113e0",
+    "docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md": "01906b03296e6337d8fa9c11098ac0387782eda05f4903145896962bbe6eaba8",
     "outputs/week07_day04_calibration/tentative_policy_not_for_ui.json": "408bd3d8c68ede75c92bdc8b9a615c9d66cffe8162d3e4e2a105b0af00e45a93",
     "reports/pre_week08_r3_g5_incident.json": "b3b11bed827f763c3a83040253482dcba89e20847a025cf875df6d255d7382a9",
     "reports/pre_week08_r3_g5r3_incident.json": "c806798044eab3981af3f0b92e7473c62f1238536be1acc8f19d3c5e32c8ac88",
     "reports/pre_week08_r3_g6_incident.json": "78a83353e37f3b2498c57ec36df607a24b90b0ffabb38b4f09ac32ac2ebc7f04",
     "reports/pre_week08_r3_g7_incident.json": "fc02536fe08a6d29176fd4534069361dbbb2da3473bc9515ef010297bbb9565d",
     "reports/pre_week08_r3_g7r5_incident.json": "e418d9a6a6313b83de5ad369d97f3286088655c621d56db6a35a819fd26c6b2f",
-    "reports/pre_week08_r3_stage_b_rebinding.json": "c9b53861d0ddbf21334b3a3f5c3d93c3afac4af40cf1a53f70665e054178a37d",
-    "reports/pre_week08_r3_validation.json": "de1aae46b0a984880b78addabf9b4f3183387f218f6a231e9d1ca0cdf77cd43f",
+    "reports/pre_week08_r3_stage_b_rebinding.json": "13103e9ffb9cebe49cb396a356b4b9e0fad6c18fa200d838c476bf682fcf8c70",
+    "reports/pre_week08_r3_validation.json": "7ba3a760d160cb2266aef7de01d9ba4c18edfa7cb9e3f99895528be8c198795e",
     "reports/pre_week08_stage_b_validation.json": "1d807cb94b1e93be6113b8b9b2ce967d932a45d5bdc836089ca56e846c433398",
     "reports/week08_r3_g3_remediation.json": "27ae317ef5781b9a74caa111835ad4829fe02d8637d0fc9e8cc0f139df92b138",
     "scripts/week08_final_evaluation.py": "b2c6e135fbe39f37ffb6f9b5f43ae165ee63c2d987cfb00f2a4e279f48e15e2d",
@@ -69,7 +69,7 @@
     "reports/pre_week08_r3_source_registration.json"
   ],
   "g6_enrollment": {
-    "status": "BLOCKED_PENDING_G5_AND_FRESH_SOURCE",
+    "status": "BLOCKED_PENDING_G5_TAG_AND_FRESH_SOURCE",
     "reviewed_commit": null,
     "source_ids": [],
     "source_ledger_sha256": null,
@@ -77,7 +77,7 @@
     "source_registration_sha256": null
   },
   "g7_authorization": {
-    "status": "BLOCKED_PENDING_G5_G6",
+    "status": "BLOCKED_PENDING_G5_TAG_G6",
     "authorization_id": null,
     "authorization_sha256": null
   },
@@ -102,10 +102,11 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "Release reviewer Md Moshiur Rahman approved implementation checkpoint 2721133ff337c3924dc55a581a832270ae2b6e6d, reviewed package commit 8f0c300a258845647faef2434e1c1ce02001789a, all five incident dispositions, the cycle-specific readiness-receipt bridge remediation, restored pre-enrollment boundary, Stage B rebinding, and proposed tag pre-week08-g5r3r6-20261124; pre-tag verification is pending.",
     "The R3r5 G5/G6/G7 chain is immutable historical evidence but ineligible for execution because its authorized prepare invocation failed closed while verifying the persisted readiness receipt. Authorization g7-r3r5-nga106382-20261124 is treated as consumed and cannot resume or transfer because the failure was a production integration defect, not infrastructure.",
     "The R3r5 prepare attempt wrote only a metadata readiness receipt before first source decode. The incident binds its file, payload, and preflight hashes; no pair, synthetic ground truth, label or outcome, registration attempt, policy decision, evaluation, or canonical scientific output was produced.",
     "The remediation makes the receipt verifier require the exact authorization-check name for the configured cycle and adds live R3 generator-to-verifier and negative legacy-name coverage. It does not alter registration algorithms, method catalog, policy, or frozen evaluation configuration.",
-    "The tracked pre-enrollment boundary is restored with zero enrolled sources, decoded bytes, accessed labels or outcomes, attempts, decisions, and evaluations. G5 human approval and Stage B rebinding are pending.",
+    "The tracked pre-enrollment boundary is restored with zero enrolled sources, decoded bytes, accessed labels or outcomes, attempts, decisions, and evaluations. G5 human approval and Stage B rebinding have passed; annotated tag creation remains contingent on pre-tag verification.",
     "The NGA source and private metadata remain Git-ignored and scientifically unexposed. Reuse requires a new valid G5 freeze, renewed G6 custodian approval and metadata binding, and a new G7 authorization.",
     "One independent artwork source can support only source-specific software evidence and cannot establish cross-source, anatomical, clinical, population, modality-wide, or external validity."
   ]
