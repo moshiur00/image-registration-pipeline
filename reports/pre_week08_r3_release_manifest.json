@@ -4,7 +4,7 @@
   "release_id": "pre-week08-g5r3r6-20261124",
   "gate": "G5",
   "status": "G5_PASS",
-  "generated_utc": "2026-11-26T13:41:09Z",
+  "generated_utc": "2026-11-26T13:55:26Z",
   "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
   "release_commit": "e32dfbd48c7cc9133a84fdf25c870cc203b751c7",
   "release_tag": "pre-week08-g5r3r6-20261124",
@@ -101,6 +101,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "Post-tag verification passed on the exact bound live state: all 100 focused tests passed, and the complete 785-test suite finished with 782 passed, 3 skipped, and 0 failed. Every G5 and Stage B check passes; readiness stops only at the intentionally absent G6 enrollment, with G7 deferred.",
     "Pre-tag verification passed on release commit e32dfbd48c7cc9133a84fdf25c870cc203b751c7: candidate readiness passed, all 100 focused tests passed, and the complete 785-test suite finished with 782 passed, 3 skipped, and 0 failed. Annotated tag pre-week08-g5r3r6-20261124 is bound to that exact commit.",
     "Release reviewer Md Moshiur Rahman approved implementation checkpoint 2721133ff337c3924dc55a581a832270ae2b6e6d, reviewed package commit 8f0c300a258845647faef2434e1c1ce02001789a, all five incident dispositions, the cycle-specific readiness-receipt bridge remediation, restored pre-enrollment boundary, Stage B rebinding, and proposed tag pre-week08-g5r3r6-20261124; pre-tag verification is pending.",
     "The R3r5 G5/G6/G7 chain is immutable historical evidence but ineligible for execution because its authorized prepare invocation failed closed while verifying the persisted readiness receipt. Authorization g7-r3r5-nga106382-20261124 is treated as consumed and cannot resume or transfer because the failure was a production integration defect, not infrastructure.",
