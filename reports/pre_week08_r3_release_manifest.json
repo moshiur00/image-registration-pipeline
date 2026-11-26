@@ -3,11 +3,11 @@
   "cycle_id": "week08-r3-confirmatory-20261116",
   "release_id": "pre-week08-g5r3r6-20261124",
   "gate": "G5",
-  "status": "G5_APPROVED_TAG_PENDING",
-  "generated_utc": "2026-11-26T13:07:18Z",
+  "status": "G5_PASS",
+  "generated_utc": "2026-11-26T13:41:09Z",
   "implementation_checkpoint": "2721133ff337c3924dc55a581a832270ae2b6e6d",
-  "release_commit": null,
-  "release_tag": null,
+  "release_commit": "e32dfbd48c7cc9133a84fdf25c870cc203b751c7",
+  "release_tag": "pre-week08-g5r3r6-20261124",
   "proposed_release_tag": "pre-week08-g5r3r6-20261124",
   "clean_worktree": true,
   "required_signoffs_complete": true,
@@ -69,7 +69,7 @@
     "reports/pre_week08_r3_source_registration.json"
   ],
   "g6_enrollment": {
-    "status": "BLOCKED_PENDING_G5_TAG_AND_FRESH_SOURCE",
+    "status": "BLOCKED_PENDING_FRESH_SOURCE",
     "reviewed_commit": null,
     "source_ids": [],
     "source_ledger_sha256": null,
@@ -77,7 +77,7 @@
     "source_registration_sha256": null
   },
   "g7_authorization": {
-    "status": "BLOCKED_PENDING_G5_TAG_G6",
+    "status": "BLOCKED_PENDING_G6",
     "authorization_id": null,
     "authorization_sha256": null
   },
@@ -85,7 +85,6 @@
     "authorized": false,
     "release_reviewer_approval_pending": true,
     "expected_remaining_blocks": [
-      "G5",
       "G6",
       "G7"
     ],
@@ -102,6 +101,7 @@
     "evaluation_runs": 0
   },
   "limitations": [
+    "Pre-tag verification passed on release commit e32dfbd48c7cc9133a84fdf25c870cc203b751c7: candidate readiness passed, all 100 focused tests passed, and the complete 785-test suite finished with 782 passed, 3 skipped, and 0 failed. Annotated tag pre-week08-g5r3r6-20261124 is bound to that exact commit.",
     "Release reviewer Md Moshiur Rahman approved implementation checkpoint 2721133ff337c3924dc55a581a832270ae2b6e6d, reviewed package commit 8f0c300a258845647faef2434e1c1ce02001789a, all five incident dispositions, the cycle-specific readiness-receipt bridge remediation, restored pre-enrollment boundary, Stage B rebinding, and proposed tag pre-week08-g5r3r6-20261124; pre-tag verification is pending.",
     "The R3r5 G5/G6/G7 chain is immutable historical evidence but ineligible for execution because its authorized prepare invocation failed closed while verifying the persisted readiness receipt. Authorization g7-r3r5-nga106382-20261124 is treated as consumed and cannot resume or transfer because the failure was a production integration defect, not infrastructure.",
     "The R3r5 prepare attempt wrote only a metadata readiness receipt before first source decode. The incident binds its file, payload, and preflight hashes; no pair, synthetic ground truth, label or outcome, registration attempt, policy decision, evaluation, or canonical scientific output was produced.",
