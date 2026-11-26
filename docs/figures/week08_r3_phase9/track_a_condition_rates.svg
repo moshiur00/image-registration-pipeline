@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
+<title>R3 geometric success by condition</title>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="31" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#14213d">R3 geometric success by condition</text>
+<line x1="85" y1="395.00" x2="932" y2="395.00" stroke="#d8dee9"/>
+<text x="76" y="399.00" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">0.00</text>
+<line x1="85" y1="330.40" x2="932" y2="330.40" stroke="#d8dee9"/>
+<text x="76" y="334.40" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">0.20</text>
+<line x1="85" y1="265.80" x2="932" y2="265.80" stroke="#d8dee9"/>
+<text x="76" y="269.80" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">0.40</text>
+<line x1="85" y1="201.20" x2="932" y2="201.20" stroke="#d8dee9"/>
+<text x="76" y="205.20" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">0.60</text>
+<line x1="85" y1="136.60" x2="932" y2="136.60" stroke="#d8dee9"/>
+<text x="76" y="140.60" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">0.80</text>
+<line x1="85" y1="72.00" x2="932" y2="72.00" stroke="#d8dee9"/>
+<text x="76" y="76.00" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">1.00</text>
+<line x1="85" y1="72" x2="85" y2="395" stroke="#14213d"/>
+<line x1="85" y1="395" x2="932" y2="395" stroke="#14213d"/>
+<text x="18" y="233.50" transform="rotate(-90 18 233.50)" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#14213d">Proportion</text>
+<rect x="117.06" y="72.00" width="28.00" height="323.00" fill="#2a9d8f"/>
+<text x="132.06" y="411" transform="rotate(38 132.06 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">gaussian_blur</text>
+<rect x="211.17" y="72.00" width="28.00" height="323.00" fill="#2a9d8f"/>
+<text x="226.17" y="411" transform="rotate(38 226.17 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">gaussian_noise</text>
+<rect x="305.28" y="72.00" width="28.00" height="323.00" fill="#2a9d8f"/>
+<text x="320.28" y="411" transform="rotate(38 320.28 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">illumination</text>
+<rect x="399.39" y="80.97" width="28.00" height="314.03" fill="#2a9d8f"/>
+<text x="414.39" y="411" transform="rotate(38 414.39 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">low_texture</text>
+<rect x="493.50" y="72.00" width="28.00" height="323.00" fill="#2a9d8f"/>
+<text x="508.50" y="411" transform="rotate(38 508.50 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">multimodal_mapping</text>
+<rect x="587.61" y="72.00" width="28.00" height="323.00" fill="#2a9d8f"/>
+<text x="602.61" y="411" transform="rotate(38 602.61 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">none</text>
+<rect x="681.72" y="116.86" width="28.00" height="278.14" fill="#2a9d8f"/>
+<text x="696.72" y="411" transform="rotate(38 696.72 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">occlusion</text>
+<rect x="775.83" y="89.94" width="28.00" height="305.06" fill="#2a9d8f"/>
+<text x="790.83" y="411" transform="rotate(38 790.83 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">partial_overlap</text>
+<rect x="869.94" y="197.61" width="28.00" height="197.39" fill="#2a9d8f"/>
+<text x="884.94" y="411" transform="rotate(38 884.94 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">repeated_pattern</text>
+<rect x="85" y="47" width="12" height="12" fill="#2a9d8f"/>
+<text x="102" y="57" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#263238">geometric success</text>
+<text x="85" y="520" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">Repeated patterns are the weakest condition; exact counts and uncertainty remain tabulated.</text>
+</svg>

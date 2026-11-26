@@ -32,7 +32,10 @@ The R2 source `nasa_pia18033_earth` is exposed and permanently ineligible for co
 - a rename, copy, crop, transcode, or other derivative of a prior source; or
 - incomplete or ambiguous provenance and lineage.
 
-The R3 ledger and holdout manifest intentionally contain no fresh source. A custodian must supply and attest a genuinely new source after G5. Until then, G6 and G7 remain blocked.
+At cycle start, the R3 ledger and holdout manifest intentionally contained no
+fresh source. After the final R3r6 G5 freeze, the custodian approved and bound
+one previously unexposed source through G6. That source was decoded only after
+the separate G7 one-run authorization.
 
 ## Namespaces
 
@@ -51,15 +54,28 @@ The historical R2 paths remain unchanged.
 ## Current gate state
 
 Technical remediation completed on 2026-11-17 and is recorded in
-`reports/week08_r3_g3_remediation.json`. This is a machine-validated G3 result,
-not a G5 release-review approval.
+`reports/week08_r3_g3_remediation.json`. Following five historical failed-closed
+chains, R3r6 completed renewed G5, G6, and G7 controls and executed exactly
+once on 2026-11-26. The failed-closed chains remain immutable and ineligible.
 
 | Gate | State | Reason |
 |---|---|---|
 | Corrected G3 | Passed technical remediation | Evaluator, endpoints, integrity gates, reporting enforcement, and full regression tests passed. |
-| G5 | Blocked | A distinct release reviewer has not approved a new R3 freeze. |
-| G6 | Blocked | G5 has not passed and no fresh source is enrolled. |
-| G7 | Blocked | New G5 and G6 evidence do not exist. |
-| G8 | Not started | No R3 evaluation exists. |
+| G5 | Passed | Release commit `e32dfbd48c7cc9133a84fdf25c870cc203b751c7` is frozen by tag `pre-week08-g5r3r6-20261124`. |
+| G6 | Passed | The fresh-source enrollment is bound to reviewed commit `fb48cf9f713bc0bdcb83db48a1c9859e315e7f41`. |
+| G7 | Passed and consumed | Authorization `g7-r3r6-nga106382-20261126` permitted exactly one sequence; that sequence completed without resume. |
+| Phase 8 | Completed and archived | 294/294 attempts and 24/24 decisions are terminal; 322 restricted evidence files are archived and verified. |
+| Phase 9.1 | Passed | Counts, IDs, events, hashes, endpoints, and privacy boundaries reconcile. |
+| Phase 9.2 | Passed pending review | Seven corrected tables and seven figures rebuild byte-for-byte. |
+| Automated scientific review | Passed within claim scope | The corrected evaluator contract is satisfied; the policy remains non-deployed. |
+| G8 | Pending named human signoff | Scientific and release reviewers have not yet signed the exact Phase 9 package. |
 
-R3 has accessed zero source bytes and labels and has executed zero registration attempts, policy decisions, or evaluations. The cycle boundary is recorded in `reports/week08_r3_cycle_start.json`; the current technical state is recorded in `reports/week08_r3_g3_remediation.json`.
+The final Track A outcome is 280 completed, 1 CHECK, 13 failed, and 272
+geometric successes from 294 attempts. Track B selected 18/24 pairs correctly
+and abstained on 6/24. Deployment remains prohibited because the frozen
+minimum of 20 selections was not met and repeated-pattern coverage was 0/3.
+The claim scope remains source-specific software evidence only.
+
+The cycle boundary is recorded in `reports/week08_r3_cycle_start.json`; Phase 8
+closure is `reports/week08_r3_phase8_execution_closure.json`; the current
+automated review is `reports/week08_r3_phase9_scientific_review.json`.

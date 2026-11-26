@@ -25,7 +25,46 @@ pytest -v
 
 Test counts grow with the project. Use the current suite result rather than the historical Week 5 count as the environment check.
 
-## Week 8 archived-run and scientific-review verification
+## Week 8 R3 archived-run and scientific-review verification
+
+The corrected R3r6 evaluation has already executed exactly once and labels
+have been revealed. Do not run prepare, decide, or evaluate again. With the
+authorized restricted evidence attached at its canonical ignored paths, run:
+
+```powershell
+.venv\Scripts\python.exe -B scripts\week08_r3_phase8_closure.py --check
+.venv\Scripts\python.exe -B scripts\week08_r3_phase9_data_quality_closure.py --check
+.venv\Scripts\python.exe -B scripts\week08_r3_phase9_final_analysis.py --check
+.venv\Scripts\python.exe -B scripts\week08_r3_phase9_scientific_review.py --check
+.venv\Scripts\python.exe -B scripts\week08_r3_public_release.py check
+```
+
+These commands verify the deterministic restricted archive, reconcile all
+sealed metadata, rebuild seven sanitized tables and seven SVG figures, and
+reproduce the automated scientific review. They do not open source images,
+prepared arrays, or label payloads, and they do not execute registration.
+
+The first private R3 reporting bundle is preserved with a reporting-only
+status-key defect. It displayed zero CHECK rows because it queried uppercase
+`CHECK` while v2 evidence records lowercase `check`. The versioned public R3
+tables restore the one CHECK and enforce all denominators. The scientific
+outcomes and non-deployment decision do not change.
+
+A lightweight checkout can validate the tracked public layer with:
+
+```powershell
+.venv\Scripts\python.exe -B -m pytest tests\test_week08_r3_phase9_final_analysis.py tests\test_week08_r3_phase9_scientific_review.py -q -p no:cacheprovider
+```
+
+Private rebuild tests skip when the restricted evidence is absent; public
+self-hashes, artifact hashes, denominators, privacy checks, and claim-boundary
+tests still run. See [WEEK08_R3_FINAL_ANALYSIS.md](WEEK08_R3_FINAL_ANALYSIS.md).
+
+Automated review passes only within the pre-authorized source-specific
+software-evidence scope. The recommendation policy is non-deployed, and G8
+remains pending named human scientific and release approval.
+
+## Historical R2 archived-run and scientific-review verification
 
 The Week 8 evaluation has already run and labels have been revealed under the signed one-run authorization. A post-label scientific audit found that the evaluator used `z=1.96` rather than the frozen Wilson quantile `1.959963984540054`, two frozen secondary endpoints were not captured, two recommendation-integrity checks were not evidence-derived, and required reporting was incomplete. The run is archived but invalid for preregistration-conformant confirmatory claims; G8 is blocked and the policy remains non-deployed. The commands in this section verify sanitized historical evidence and the versioned corrective supplement; they do **not** rerun registration, preparation, decision, or evaluation.
 

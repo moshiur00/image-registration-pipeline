@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
+<title>R3 similarity and geometry evidence availability</title>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="31" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#14213d">R3 similarity and geometry evidence availability</text>
+<line x1="85" y1="395.00" x2="932" y2="395.00" stroke="#d8dee9"/>
+<text x="76" y="399.00" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">0.00</text>
+<line x1="85" y1="330.40" x2="932" y2="330.40" stroke="#d8dee9"/>
+<text x="76" y="334.40" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">10.20</text>
+<line x1="85" y1="265.80" x2="932" y2="265.80" stroke="#d8dee9"/>
+<text x="76" y="269.80" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">20.40</text>
+<line x1="85" y1="201.20" x2="932" y2="201.20" stroke="#d8dee9"/>
+<text x="76" y="205.20" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">30.60</text>
+<line x1="85" y1="136.60" x2="932" y2="136.60" stroke="#d8dee9"/>
+<text x="76" y="140.60" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">40.80</text>
+<line x1="85" y1="72.00" x2="932" y2="72.00" stroke="#d8dee9"/>
+<text x="76" y="76.00" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">51.00</text>
+<line x1="85" y1="72" x2="85" y2="395" stroke="#14213d"/>
+<line x1="85" y1="395" x2="932" y2="395" stroke="#14213d"/>
+<text x="18" y="233.50" transform="rotate(-90 18 233.50)" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#14213d">Attempts</text>
+<rect x="97.35" y="243.00" width="28.00" height="152.00" fill="#457b9d"/>
+<rect x="127.35" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="127.35" y="411" transform="rotate(38 127.35 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">ecc_affine</text>
+<rect x="182.05" y="249.33" width="28.00" height="145.67" fill="#457b9d"/>
+<rect x="212.05" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="212.05" y="411" transform="rotate(38 212.05 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">ecc_rigid</text>
+<rect x="266.75" y="249.33" width="28.00" height="145.67" fill="#457b9d"/>
+<rect x="296.75" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="296.75" y="411" transform="rotate(38 296.75 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">ecc_translation</text>
+<rect x="351.45" y="72.00" width="28.00" height="323.00" fill="#457b9d"/>
+<rect x="381.45" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="381.45" y="411" transform="rotate(38 381.45 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">mi_affine_2d</text>
+<rect x="436.15" y="72.00" width="28.00" height="323.00" fill="#457b9d"/>
+<rect x="466.15" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="466.15" y="411" transform="rotate(38 466.15 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">mi_rigid_2d</text>
+<rect x="520.85" y="262.00" width="28.00" height="133.00" fill="#457b9d"/>
+<rect x="550.85" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="550.85" y="411" transform="rotate(38 550.85 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">orb_affine</text>
+<rect x="605.55" y="262.00" width="28.00" height="133.00" fill="#457b9d"/>
+<rect x="635.55" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="635.55" y="411" transform="rotate(38 635.55 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">orb_similarity</text>
+<rect x="690.25" y="243.00" width="28.00" height="152.00" fill="#457b9d"/>
+<rect x="720.25" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="720.25" y="411" transform="rotate(38 720.25 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">phase_translation</text>
+<rect x="774.95" y="262.00" width="28.00" height="133.00" fill="#457b9d"/>
+<rect x="804.95" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="804.95" y="411" transform="rotate(38 804.95 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">sift_affine</text>
+<rect x="859.65" y="255.67" width="28.00" height="139.33" fill="#457b9d"/>
+<rect x="889.65" y="395.00" width="28.00" height="0.00" fill="#f4a261"/>
+<text x="889.65" y="411" transform="rotate(38 889.65 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">sift_similarity</text>
+<rect x="85" y="47" width="12" height="12" fill="#457b9d"/>
+<text x="102" y="57" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#263238">similarity available</text>
+<rect x="253" y="47" width="12" height="12" fill="#f4a261"/>
+<text x="270" y="57" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#263238">threshold-comparable</text>
+<text x="85" y="520" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">No common similarity threshold was frozen; similarity-versus-geometry disagreement is not evaluable.</text>
+</svg>

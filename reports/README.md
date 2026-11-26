@@ -103,6 +103,46 @@ Target Windows validation is complete. Week 6 is formally closed and frozen. The
 
 ## Week 8 final evidence
 
+### Corrected R3 cycle
+
+`week08_r3_phase8_execution_closure.json` records the completed R3r6 one-run
+sequence and the verified restricted archive without rewriting the frozen
+pre-execution authority manifest. The archive contains 322 files; only its
+aggregate inventory and hashes are tracked publicly.
+
+`week08_r3_phase9_data_quality_closure.json` reconciles all 294 attempts, 588
+journal events, 24 policy decisions, and the single post-seal label-open event.
+It records 280 completed, 1 CHECK, 13 failed, 272 geometric successes, and zero
+scientific infrastructure incidents.
+
+`week08_r3_phase9_final_analysis.json` binds seven sanitized CSV tables under
+`week08_r3_phase9_tables/` and seven deterministic SVG figures under
+`docs/figures/week08_r3_phase9/`. The versioned tables correct a preserved
+reporting-only status-key defect in the first private bundle: lowercase
+`check` had been queried as uppercase `CHECK`. The original bundle remains
+archived; outcomes, rates, decisions, and the recommendation are unchanged.
+
+`week08_r3_phase9_scientific_review.json` records automated scientific review
+status `PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF`. The R3 execution is valid within
+its pre-authorized source-specific software-evidence scope, but the policy
+remains non-deployed: 18 selections did not meet the frozen minimum of 20, and
+repeated-pattern coverage was 0/3. One independent artwork source and
+synthetic-after-freeze ground truth do not support external, modality-wide,
+anatomical, clinical, population, cross-source, or provider-endorsement
+claims.
+
+The narrative is `docs/WEEK08_R3_FINAL_ANALYSIS.md`; the automated review is
+`docs/WEEK08_R3_PHASE9_SCIENTIFIC_REVIEW.md`. Prepare, decide, and evaluate
+must never be rerun on the exposed R3 holdout.
+
+`week08_r3_public_release_manifest.json` binds the 22-file sanitized public
+evidence package. The ZIP is ignored by Git at
+`deliverables/week08_r3_public_evidence.zip`; it excludes source bytes,
+prepared arrays, labels, per-case identities, transforms, diagnostics, and the
+restricted archive. Release/tag creation remains pending named G8 signoff.
+
+### Historical R2 cycle
+
 `pre_week08_release_manifest.json` is the tracked release/run authority. Its `PHASE8_COMPLETED_ARCHIVED` status records the authorized one-run sequence, verified decision-to-label linkage, exact output inventory, final aggregate outcome, and restricted private evidence archive. The raw final evidence under `outputs/week08_final/`, prepared holdout artifacts, and private archive are controlled evidence and are not public report snapshots.
 
 `week08_phase9_data_quality_closure.json` is the sanitized Phase 9.1 reconciliation. It accounts for all 294 Track A attempts and all 24 Track B policy decisions, records the one authorized pre-decode infrastructure resume and zero scientific infrastructure incidents, verifies evidence hashes and denominators, and contains no pair- or attempt-level identifiers.

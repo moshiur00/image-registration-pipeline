@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
+<title>R3 method runtime by method</title>
+<rect width="960" height="540" fill="#ffffff"/>
+<text x="480" y="31" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#14213d">R3 method runtime by method</text>
+<line x1="85" y1="395.00" x2="932" y2="395.00" stroke="#d8dee9"/>
+<text x="76" y="399.00" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">0.00</text>
+<line x1="85" y1="330.40" x2="932" y2="330.40" stroke="#d8dee9"/>
+<text x="76" y="334.40" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">96.00</text>
+<line x1="85" y1="265.80" x2="932" y2="265.80" stroke="#d8dee9"/>
+<text x="76" y="269.80" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">192.00</text>
+<line x1="85" y1="201.20" x2="932" y2="201.20" stroke="#d8dee9"/>
+<text x="76" y="205.20" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">288.01</text>
+<line x1="85" y1="136.60" x2="932" y2="136.60" stroke="#d8dee9"/>
+<text x="76" y="140.60" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">384.01</text>
+<line x1="85" y1="72.00" x2="932" y2="72.00" stroke="#d8dee9"/>
+<text x="76" y="76.00" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">480.01</text>
+<line x1="85" y1="72" x2="85" y2="395" stroke="#14213d"/>
+<line x1="85" y1="395" x2="932" y2="395" stroke="#14213d"/>
+<text x="18" y="233.50" transform="rotate(-90 18 233.50)" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#14213d">Milliseconds</text>
+<rect x="97.35" y="343.25" width="28.00" height="51.75" fill="#457b9d"/>
+<rect x="127.35" y="167.31" width="28.00" height="227.69" fill="#e76f51"/>
+<text x="127.35" y="411" transform="rotate(38 127.35 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">ecc_affine</text>
+<rect x="182.05" y="358.63" width="28.00" height="36.37" fill="#457b9d"/>
+<rect x="212.05" y="154.59" width="28.00" height="240.41" fill="#e76f51"/>
+<text x="212.05" y="411" transform="rotate(38 212.05 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">ecc_rigid</text>
+<rect x="266.75" y="370.42" width="28.00" height="24.58" fill="#457b9d"/>
+<rect x="296.75" y="214.75" width="28.00" height="180.25" fill="#e76f51"/>
+<text x="296.75" y="411" transform="rotate(38 296.75 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">ecc_translation</text>
+<rect x="351.45" y="232.03" width="28.00" height="162.97" fill="#457b9d"/>
+<rect x="381.45" y="72.00" width="28.00" height="323.00" fill="#e76f51"/>
+<text x="381.45" y="411" transform="rotate(38 381.45 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">mi_affine_2d</text>
+<rect x="436.15" y="305.64" width="28.00" height="89.36" fill="#457b9d"/>
+<rect x="466.15" y="157.69" width="28.00" height="237.31" fill="#e76f51"/>
+<text x="466.15" y="411" transform="rotate(38 466.15 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">mi_rigid_2d</text>
+<rect x="520.85" y="377.61" width="28.00" height="17.39" fill="#457b9d"/>
+<rect x="550.85" y="367.20" width="28.00" height="27.80" fill="#e76f51"/>
+<text x="550.85" y="411" transform="rotate(38 550.85 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">orb_affine</text>
+<rect x="605.55" y="377.01" width="28.00" height="17.99" fill="#457b9d"/>
+<rect x="635.55" y="369.16" width="28.00" height="25.84" fill="#e76f51"/>
+<text x="635.55" y="411" transform="rotate(38 635.55 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">orb_similarity</text>
+<rect x="690.25" y="391.97" width="28.00" height="3.03" fill="#457b9d"/>
+<rect x="720.25" y="390.64" width="28.00" height="4.36" fill="#e76f51"/>
+<text x="720.25" y="411" transform="rotate(38 720.25 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">phase_translation</text>
+<rect x="774.95" y="355.76" width="28.00" height="39.24" fill="#457b9d"/>
+<rect x="804.95" y="320.13" width="28.00" height="74.87" fill="#e76f51"/>
+<text x="804.95" y="411" transform="rotate(38 804.95 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">sift_affine</text>
+<rect x="859.65" y="357.60" width="28.00" height="37.40" fill="#457b9d"/>
+<rect x="889.65" y="343.95" width="28.00" height="51.05" fill="#e76f51"/>
+<text x="889.65" y="411" transform="rotate(38 889.65 411)" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="10" fill="#263238">sift_similarity</text>
+<rect x="85" y="47" width="12" height="12" fill="#457b9d"/>
+<text x="102" y="57" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#263238">median ms</text>
+<rect x="176" y="47" width="12" height="12" fill="#e76f51"/>
+<text x="193" y="57" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#263238">p95 ms</text>
+<text x="85" y="520" font-family="DejaVu Sans, sans-serif" font-size="11" fill="#4a5568">Method-only runtime is present for all 294 attempts and is descriptive for this environment.</text>
+</svg>

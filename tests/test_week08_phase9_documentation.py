@@ -15,25 +15,32 @@ def read_json(relative: str) -> dict:
     return json.loads(read_text(relative))
 
 
-def test_readme_reports_scientific_blocker_and_unchanged_outcomes():
+def test_readme_reports_current_r3_outcome_and_historical_r2_boundary():
     readme = read_text("README.md")
     assert "## Week 8 final evaluation and analysis" in readme
-    assert "284/294 completed (96.60%)" in readme
-    assert "278/294 met the frozen geometric-success criterion (94.56%)" in readme
-    assert "Track B abstained on all 24 eligible pairs" in readme
-    assert "NOT_EVALUABLE_FROM_SEALED_FINAL_RECORDS" in readme
-    assert "policy remains non-deployed" in readme
-    assert "invalid for preregistration-conformant confirmatory claims" in readme
-    assert "G8 is **BLOCKED**" in readme
-    assert "newly reserved, unexposed holdout" in readme
-    assert "week08_phase9_scientific_review_finding.json" in readme
+    current = " ".join(readme.split("## Week 7:", 1)[0].split())
+    assert "280 completed, 1 CHECK, and 13 failed" in current
+    assert "Geometric success was 272/294 (92.52%)" in current
+    assert "Track B selected 18/24 eligible pairs and abstained on 6/24" in current
+    assert "NOT_EVALUABLE_NO_COMMON_THRESHOLD" in current
+    assert "recommendation policy remains non-deployed" in current
+    assert "PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF" in current
+    assert "The earlier R2 run" in current
+    assert "immutable historical evidence" in current
+    assert "week08_r3_phase9_scientific_review.json" in current
     assert "Phase 6 independent-source enrollment is next; Week 8 not run" not in readme
     assert "Planned; blocked pending pre-Week 8 gates" not in readme
 
 
 def test_reproduction_guide_separates_public_and_authorized_scientific_checks():
     guide = read_text("docs/REPRODUCTION_GUIDE.md")
-    assert "## Week 8 archived-run and scientific-review verification" in guide
+    assert "## Week 8 R3 archived-run and scientific-review verification" in guide
+    assert "## Historical R2 archived-run and scientific-review verification" in guide
+    assert "week08_r3_phase8_closure.py --check" in guide
+    assert "week08_r3_phase9_data_quality_closure.py --check" in guide
+    assert "week08_r3_phase9_final_analysis.py --check" in guide
+    assert "week08_r3_phase9_scientific_review.py --check" in guide
+    assert "week08_r3_public_release.py check" in guide
     assert "### Public or lightweight checkout" in guide
     assert "### Authorized attached sealed evidence" in guide
     assert "tests\\test_week08_phase9_final_analysis.py" in guide
@@ -45,36 +52,35 @@ def test_reproduction_guide_separates_public_and_authorized_scientific_checks():
     assert "Never use `week08_prepare_holdout.py`" in guide
 
 
-def test_maintained_gate_register_is_current_and_g8_is_blocked():
+def test_maintained_gate_register_is_current_and_g8_awaits_human_signoff():
     plan = read_text("docs/PRE_WEEK08_INTEGRATION_PLAN.md")
-    assert "ACTIVE PLAN - PHASE 9 SCIENTIFIC REVIEW BLOCKED" in plan
-    assert "**Revision date:** 2026-11-16" in plan
+    assert "R3 PHASE 9 AUTOMATED REVIEW PASSED; NAMED HUMAN G8 SIGNOFF PENDING" in plan
+    assert "**Revision date:** 2026-11-27" in plan
     for gate in range(8):
         assert f"| G{gate} " in plan
         gate_row = next(line for line in plan.splitlines() if line.startswith(f"| G{gate} "))
         assert "| PASSED |" in gate_row
     g8_row = next(line for line in plan.splitlines() if line.startswith("| G8 "))
-    assert "| BLOCKED |" in g8_row
+    assert "| IN PROGRESS |" in g8_row
     assert "policy remains non-deployed" in plan
-    assert "newly reserved, unexposed holdout" in plan
-    assert "week08_phase9_scientific_review_finding.json" in plan
-    assert "no rerun of the exposed holdout, post-label tuning" in plan
+    assert "week08_r3_phase9_scientific_review.json" in plan
+    assert "No rerun, post-label tuning, or broader claim" in plan
     assert "Complete and verify the Phase 9.3" not in plan
 
 
-def test_progress_registry_tracks_phase9_4_blocker_and_new_cycle_requirement():
+def test_progress_registry_tracks_r3_phase9_and_pending_human_g8():
     registry = read_json("reports/progress_registry.json")
     week8 = registry["weeks"]["week_08"]
-    assert week8["status"] == "blocked"
-    assert week8["latest_completed_phase"] == "phase_9_4_scientific_review_finding"
-    assert week8["final_run_status"] == "completed_archived_confirmatory_invalid"
-    assert week8["confirmatory_status"] == "invalid"
-    assert week8["g8_status"] == "blocked"
+    assert week8["status"] == "g8_human_signoff_pending"
+    assert week8["latest_completed_phase"] == "r3_phase_9_4_automated_scientific_review"
+    assert week8["final_run_status"] == "r3r6_completed_archived"
+    assert week8["confirmatory_status"] == "valid_within_pre_authorized_source_specific_scope"
+    assert week8["g8_status"] == "pass_pending_named_human_signoff"
     assert week8["policy_status"] == "non_deployed"
-    assert week8["scientific_review"] == "failed"
-    assert week8["human_scientific_attestation"] == "not_recorded"
-    assert week8["release_review"] == "blocked_by_scientific_review"
-    assert week8["fresh_holdout_required"] is True
+    assert week8["automated_scientific_review"] == "passed_within_claim_scope"
+    assert week8["human_scientific_attestation"] == "pending"
+    assert week8["release_review"] == "pending_named_human_signoff"
+    assert week8["fresh_holdout_required_for_any_future_evaluation"] is True
 
     integration = registry["pre_week08_integration"]
     assert integration["phase_9_3_documentation"]["status"] == "complete"
@@ -85,9 +91,15 @@ def test_progress_registry_tracks_phase9_4_blocker_and_new_cycle_requirement():
     assert phase94["supplement_tables"] == 5
     assert phase94["historical_phase8_phase9_artifacts_modified"] is False
     assert phase94["fresh_holdout_required"] is True
+    r3 = integration["r3_final_cycle"]
+    assert r3["status"] == "automated_scientific_review_passed_human_g8_pending"
+    assert r3["track_a_attempts"] == 294
+    assert r3["track_a_check"] == 1
+    assert r3["track_b_selected_pairs"] == 18
+    assert r3["policy_status"] == "non_deployed"
     assert integration["gate_summary"] == {
         **{f"G{gate}": "passed" for gate in range(8)},
-        "G8": "blocked",
+        "G8": "pass_pending_named_human_signoff",
     }
 
 
@@ -96,10 +108,11 @@ def test_phase9_documentation_links_resolve_and_historical_manifests_remain_immu
     week8 = registry["weeks"]["week_08"]
     for field in (
         "release_manifest",
+        "phase8_closure",
         "data_quality_closure",
         "analysis_manifest",
         "final_analysis",
-        "scientific_review_finding",
+        "scientific_review",
         "scientific_review_document",
     ):
         assert (ROOT / week8[field]).is_file(), field
@@ -131,3 +144,9 @@ def test_phase9_documentation_links_resolve_and_historical_manifests_remain_immu
     assert len(finding["supplement"]["artifacts"]) == 5
     for artifact in finding["supplement"]["artifacts"]:
         assert (ROOT / artifact["path"]).is_file(), artifact["path"]
+
+    current = read_json("reports/week08_r3_phase9_scientific_review.json")
+    assert current["status"] == "PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF"
+    assert current["scientific_disposition"]["recommendation_policy"] == "non_deployed"
+    assert current["human_review"]["scientific_reviewer"]["status"] == "PENDING"
+    assert current["human_review"]["release_reviewer"]["status"] == "PENDING"

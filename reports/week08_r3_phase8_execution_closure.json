@@ -1,0 +1,157 @@
+{
+  "authority_bindings": {
+    "decision_seal_sha256": "0520437b6d1a0687e9b708900efb0ae241b9ae648d9f4aed94a104f1c0c66109",
+    "final_readiness_receipt_file_sha256": "fb3ec941ac8217cd73926028d6a4acc6cd54472a67e98a32df272f709d9d52f8",
+    "frozen_pre_execution_release_manifest_sha256": "7a3b89b0214ee74ad6484eecd80f03c0a43d243d5507b8563f239dba01d8820e",
+    "g7_authorization_sha256": "93f06f7e4675f8fa764d98b79fb0a0ccde5086f115a8c468b071c2a468c56745",
+    "integrity_evidence_sha256": "a674509a4d205c3d7438e1d9ade25fa25e3beadeba7f1e67e5d19edd67700e2b",
+    "label_access_event_sha256": "adeb12bdf5a47e4354005d5b9fdb4fb1d8cd84231923004d5035e9b976ff1c0a",
+    "plan_sha256": "65f999a26d22aecae72a8e1262e7659894ac28a82d2c48e5309b53f7137cc9f8"
+  },
+  "authorized_sequence": {
+    "evaluation_runs": 1,
+    "infrastructure_resumes": 0,
+    "label_access_events_after_verified_decision_seal": 1,
+    "planned_attempts": 294,
+    "policy_decisions": 24,
+    "prepare_invocations": 1,
+    "prepared_pairs": 150,
+    "scientific_sequence_count": 1,
+    "sequence": [
+      "prepare",
+      "decide",
+      "evaluate"
+    ],
+    "terminal_attempts": 294
+  },
+  "claim_scope": {
+    "distinct_independent_sources": 1,
+    "policy_deployed": false,
+    "prohibited_claims": [
+      "anatomical_generalization",
+      "clinical_recommendation",
+      "external_validity",
+      "modality_wide_generalization",
+      "population_generalization",
+      "source_provider_endorsement"
+    ],
+    "real_verified_ground_truth_subset": false,
+    "scope": "source_specific_software_evidence_only"
+  },
+  "gate_state": {
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS_CONSUMED_COMPLETED",
+    "G8": "PENDING_PHASE9_AND_NAMED_HUMAN_SIGNOFF"
+  },
+  "identity": {
+    "authorization_commit": "7635ae3560fc90734eaf867712b9b80cc0884164",
+    "authorization_id": "g7-r3r6-nga106382-20261126",
+    "cycle_id": "week08-r3-confirmatory-20261116",
+    "generated_utc": "2026-11-26T18:19:12Z",
+    "release_commit": "e32dfbd48c7cc9133a84fdf25c870cc203b751c7",
+    "release_tag": "pre-week08-g5r3r6-20261124",
+    "reviewed_g6_enrollment_commit": "fb48cf9f713bc0bdcb83db48a1c9859e315e7f41",
+    "run_id": "week08-final-r3r6-20261126T181912Z"
+  },
+  "integrity": {
+    "decision_and_label_linkage_verified": true,
+    "exact_plan_record_event_and_policy_denominators_verified": true,
+    "exactly_one_post_seal_label_access_event": true,
+    "final_evidence_file_hashes": {
+      "attempt_events.jsonl": "bd7423d501efe23b1175bde1772a85dd16c0e7ed630fcb5a91ffbc89c22e7e19",
+      "decision_seal.json": "43deb8b9693f2eb1eba83c6519a5ac3ac75ec496a36f3db9a3dd63f69617ec8c",
+      "evaluation_plan.json": "7815a8b8094fd6e55cb1a1f9914cb83ad2c42b5ed6e4c524e5a6fbd18d6d6006",
+      "evaluation_summary.json": "c2fa0d381bef78de0df56f06917a24b94692e00a0e2757c7a6e34722b4b3632a",
+      "final_readiness_receipt.json": "fb3ec941ac8217cd73926028d6a4acc6cd54472a67e98a32df272f709d9d52f8",
+      "label_access_audit.jsonl": "94051d254e6f53cccd8743cabe45a34798e5da177741f96c2cd791ee4e9a7db1",
+      "policy_decisions.json": "4be128432d2c2c465a718bf216712f3818c7a36905bd324574606b857e597bdb",
+      "reporting_manifest.json": "31d31f618eac2a72b3d5f0412cc738ff60044051544ff47166267c4b4073ee91",
+      "reporting_tables/pairwise_exact_mcnemar.csv": "338a1305c56f83e5076c6c8d871b3950b4bcb6f61d6f8b9040cf7ecc71c53a69",
+      "reporting_tables/runtime_failure_similarity.csv": "3b6a2edb8a75b17b0ce9d9c9f044ef2f527a269be0cfad307fa27961fae8e3b6",
+      "reporting_tables/track_a_endpoint_distributions.csv": "4fe8d8116e30b1094d03e87e850d3d6b002c53838902ee665e01d294c7fbbcbe",
+      "reporting_tables/track_a_mandatory_strata.csv": "9a7fc0b13bab2d1f1e33181d6ce45144e8fba3d5e9868ee15896f337418c3620",
+      "reporting_tables/track_a_overall.csv": "7f3a449dc6445c7c71186eacd42696c7912407e2a4738169dc6fbb9ca1c44a2f",
+      "reporting_tables/track_b_mandatory_strata.csv": "be3ce15885937c8798bf7db6570dc3540159d4b36b13c264aa694c47c409f666",
+      "reporting_tables/track_b_overall.csv": "1fe8a7ec1a0c4d0a649edb1bc062c8337f711c5c219fdde233861435b3960166",
+      "scientific_records.jsonl": "7902bfa74142a2d784f5688540d25980ed0cbfa025b97e06501cd6035d5ddfd3",
+      "track_a_attempts.csv": "077664f9c4f1a024d2229936eee541a5124b8af7048612168ffdb952d405e2a3",
+      "track_b_pairs.csv": "351df97fabe3bbaed6f85e476c7f0a7c7a9ee783e31ae848b7c217fb102258df"
+    },
+    "no_firewall_or_integrity_incident": true,
+    "no_post_label_change": true,
+    "non_finite_evidence_values": 0,
+    "status": "PASS",
+    "unauthorized_reruns": 0
+  },
+  "next": "Complete R3 Phase 9.1 data-quality closure, Phase 9.2 reproducible analysis, scientific review, documentation, and named G8 signoff without rerunning Phase 8.",
+  "outcome": {
+    "failed_preregistered_gates": [
+      "minimum_selected_pairs",
+      "consistent_direction_in_mandatory_strata"
+    ],
+    "recommendation_disposition": "preserve_results_keep_policy_non_deployed",
+    "track_a": {
+      "geometric_successes": 272,
+      "scientific_infrastructure_incidents": 0,
+      "status_counts": {
+        "check": 1,
+        "completed": 280,
+        "failed": 13
+      }
+    },
+    "track_b": {
+      "abstained_pairs": 6,
+      "correct_selected_pairs": 18,
+      "coverage": 0.75,
+      "eligible_pairs": 24,
+      "invalid_pairs": 0,
+      "missing_decision_pairs": 0,
+      "selected_pairs": 18,
+      "selective_correctness": 1.0,
+      "selective_correctness_wilson_lower_95": 0.824121
+    }
+  },
+  "privacy": {
+    "classification": "tracked_sanitized_aggregate",
+    "contains_label_payload_or_ground_truth_values": false,
+    "contains_pair_or_attempt_identifiers": false,
+    "contains_private_archive_member_inventory": false,
+    "contains_raw_pixels_or_arrays": false,
+    "contains_transforms_or_method_diagnostics": false
+  },
+  "private_evidence_archive": {
+    "archive_members_verified": true,
+    "classification": "private_restricted_not_for_public_release",
+    "extension_counts": {
+      "csv": 9,
+      "json": 10,
+      "jsonl": 3,
+      "npy": 300
+    },
+    "file_count": 322,
+    "file_set_sha256": "770a6fb5dc5df61807124f4c5bba913f561b092e234b9647f6b4a2af90bd463a",
+    "path": "outputs/week08_r3_archives/week08-final-r3r6-20261126T181912Z/week08-final-r3r6-20261126T181912Z-evidence.zip",
+    "private_manifest_file_sha256": "08456f10c4e105e769ea2964d903c15e51b39fee971f1e84aaa83521614fbcb8",
+    "private_manifest_path": "outputs/week08_r3_archives/week08-final-r3r6-20261126T181912Z/week08-final-r3r6-20261126T181912Z-evidence-manifest.json",
+    "private_manifest_self_sha256": "9962d86687cd471b9e4d8dda2e9554fc584258c3d3775b1fd877454589e67fe1",
+    "root_counts": {
+      "outputs/week08_r3_final": 18,
+      "outputs/week08_r3_holdout": 304
+    },
+    "sha256": "e0cf64720eb9e1a10269e552297e2d274eab5dc41dd94a4501e8f808f9477770",
+    "size_bytes": 15646085,
+    "total_source_bytes": 15571533,
+    "workspace_file_set_verified_unchanged": true
+  },
+  "report_payload_sha256": "17eb493eb4efe12a847823189687e363b9bc1822a85072177f570ff0ee484ca4",
+  "reporting_bundle_disposition": {
+    "correction_route": "versioned_phase9_sanitized_supplement",
+    "historical_bundle_payload_sha256": "a33d456fbe1400534c387f89ab858b061d7f7d29d651423b8e3f45a1d8495b84",
+    "known_reporting_only_defect": "lowercase_check_status_omitted_from_two_display_rows",
+    "preserved_unchanged": true,
+    "sealed_outcomes_or_recommendation_affected": false
+  },
+  "schema_version": "week08_r3_phase8_execution_closure_v1",
+  "status": "PHASE8_COMPLETED_ARCHIVED"
+}

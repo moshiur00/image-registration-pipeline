@@ -1,8 +1,8 @@
 # Image Registration Pipeline
 ## Week 8 Execution, Validation, and Release Plan
 
-**Status:** ACTIVE PLAN - PHASE 9 SCIENTIFIC REVIEW BLOCKED; NEW CONFIRMATORY CYCLE REQUIRED
-**Revision date:** 2026-11-16
+**Status:** R3 PHASE 9 AUTOMATED REVIEW PASSED; NAMED HUMAN G8 SIGNOFF PENDING
+**Revision date:** 2026-11-27
 **Authority:** This revision supersedes the earlier planning-only version at this path. It is the single maintained plan for pre-Week 8 integration, final evaluation, and release.
 
 ### 1. Purpose and final objective
@@ -186,6 +186,36 @@ software evidence, the recommendation policy remains non-deployed, and G8 is
 blocked. `reports/week08_phase9_scientific_review_finding.json` binds the
 finding and versioned reporting supplement. A corrected confirmatory claim
 requires corrected frozen code and a newly reserved, unexposed holdout.
+
+#### 3.8 Corrected R3 execution and Phase 9 checkpoint (27 November 2026)
+
+The recommended corrected cycle completed renewed G3, G5, G6, and G7 controls.
+After five historical failed-closed chains, R3r6 executed its authorized
+prepare → decide → evaluate sequence exactly once without a resume. The frozen
+pre-execution authority remains unchanged and is bound into the final readiness
+receipt. A separate Phase 8 closure records the post-run state and verified
+322-file restricted archive.
+
+R3 Track A contains 294 attempts: 280 completed, 1 CHECK, 13 failed, and 272
+geometric successes. Track B contains 24 eligible pairs: 18 selected, all 18
+geometrically correct, and 6 abstained. The policy remains non-deployed because
+the preregistered minimum required 20 selections and repeated-pattern coverage
+was 0/3.
+
+Phase 9.1 reconciles all identities, events, denominators, endpoints, hashes,
+and the single post-seal label-open event. Phase 9.2 publishes seven sanitized
+tables and seven deterministic figures. It version-corrects a preserved
+reporting-only defect in which lowercase `check` was queried as uppercase
+`CHECK`; scientific outcomes and the disposition are unchanged. Automated
+scientific review passes within the pre-authorized source-specific
+software-evidence scope. One independent artwork source with
+synthetic-after-freeze ground truth does not support external, anatomical,
+clinical, population, cross-source, modality-wide, calibrated-confidence, or
+provider-endorsement claims.
+
+G8 is `PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF`. The remaining gate action is
+named human scientific and release review of the exact tracked package; the
+evaluation must not be rerun.
 
 ### 4. Non-negotiable scientific and engineering invariants
 
@@ -957,15 +987,15 @@ Use only NOT STARTED, IN PROGRESS, PASSED, BLOCKED, or DEFERRED.
 
 | Gate | Current status | Evidence / blocking condition |
 |---|---|---|
-| G0 Holdout boundary | PASSED | Boundary held until signed G7 authorization; `reports/pre_week08_release_manifest.json` records one post-seal label-access event, no unauthorized rerun, and no post-label change |
+| G0 Holdout boundary | PASSED | R3 boundary held through signed G7; `reports/week08_r3_phase8_execution_closure.json` records one post-seal label event, no rerun, and no post-label change |
 | G1 Reconcile/checkpoint | PASSED | `reports/pre_week08_phase1_checkpoint.json`; recoverable checkpoint commit contains the reconciled Stage A/B package |
 | G2 Integrity/preflight hardening | PASSED | `reports/pre_week08_phase2_integrity.json`; ledger v2, strict mode, 101/101 + 81/81 verification, deterministic archive and clean restore passed |
-| G3 Evaluator/firewall | PASSED | `reports/pre_week08_phase3_evaluator.json`; 132 current focused tests, 12/12 sealed development attempts, hash-bound preflight contract, no real Week 8 access |
+| G3 Evaluator/firewall | PASSED | `reports/week08_r3_g3_remediation.json`; exact uncertainty, endpoint, integrity, one-shot, and complete-reporting contracts passed before renewed freeze |
 | G4 UI acceptance/scope | PASSED | `reports/pre_week08_stage_b_validation.json`; 5/5 scenarios plus 5/5 supplemental checks; UI v0.2 frozen; optional scope DEFERRED |
-| G5 Release-candidate freeze | PASSED | `docs/PRE_WEEK08_RELEASE_CHECKLIST_R2.md`, `reports/pre_week08_stage_b_rebinding_r2.json`, immutable tag `pre-week08-g5r2-20261115`, and `reports/pre_week08_release_manifest.json` |
-| G6 Source enrollment | PASSED | `reports/pre_week08_source_registration.json`, tracked ledger/enrollment manifest, and renewed custodian approval |
-| G7 Final readiness/execution | PASSED | `reports/pre_week08_phase7_authorization.json` and `reports/pre_week08_release_manifest.json`; the authorized one-run sequence completed and the restricted evidence archive verified |
-| G8 Analysis/release closure | BLOCKED | `reports/week08_phase9_scientific_review_finding.json` and `docs/WEEK08_PHASE9_SCIENTIFIC_REVIEW_FINDING.md`; frozen-quantile, missing-endpoint, evidence-derived-gate, and reporting-completeness defects invalidate confirmatory use of this holdout. Original counts remain non-confirmatory evidence; policy non-deployed; new holdout required for a corrected confirmatory claim |
+| G5 Release-candidate freeze | PASSED | `docs/PRE_WEEK08_RELEASE_CHECKLIST_R3.md`, immutable tag `pre-week08-g5r3r6-20261124`, and frozen authority `reports/pre_week08_r3_release_manifest.json` |
+| G6 Source enrollment | PASSED | `reports/pre_week08_r3_source_registration.json`, tracked R3 ledger/enrollment manifest, and renewed custodian approval |
+| G7 Final readiness/execution | PASSED | `reports/pre_week08_r3_phase7_authorization.json`; the authorized one-run sequence completed without resume and the restricted archive verified |
+| G8 Analysis/release closure | IN PROGRESS | `reports/week08_r3_phase9_scientific_review.json` passes automated review within source-specific scope; named human scientific and release signoff remains pending; policy non-deployed |
 
 Update this table and link the tracked evidence whenever a gate changes.
 
@@ -1001,17 +1031,17 @@ Before G7, prepare, decide, and evaluate were prohibited. After the completed
 authorized run and label reveal, those commands remain prohibited as
 reproduction steps.
 
-Current Phase 9 reporting verification commands:
+Current R3 Phase 9 reporting verification commands:
 
 ~~~powershell
-python -m pytest tests/test_week08_phase9_final_analysis.py -q -p no:cacheprovider
-python -m pytest tests/test_week08_phase9_scientific_review_audit.py -q -p no:cacheprovider
-python scripts/week08_phase9_data_quality_closure.py --check
-python scripts/week08_phase9_final_analysis.py --check
-python scripts/week08_phase9_scientific_review_audit.py --check
+python -m pytest tests/test_week08_r3_phase8_closure.py tests/test_week08_r3_phase9_data_quality_closure.py tests/test_week08_r3_phase9_final_analysis.py tests/test_week08_r3_phase9_scientific_review.py -q -p no:cacheprovider
+python scripts/week08_r3_phase8_closure.py --check
+python scripts/week08_r3_phase9_data_quality_closure.py --check
+python scripts/week08_r3_phase9_final_analysis.py --check
+python scripts/week08_r3_phase9_scientific_review.py --check
 ~~~
 
-The last three commands require the authorized private final evidence at its
+The four reporting commands require the authorized private final evidence at its
 canonical ignored locations. They rebuild or verify sanitized reporting only;
 they do not rerun preparation, registration, decision, or evaluation. After
 label reveal, the Phase 8 prepare/decide/evaluate commands above are historical
@@ -1019,22 +1049,16 @@ records and must not be used as reproduction commands.
 
 ### 23. Immediate next actions
 
-1. Preserve the Phase 8, Phase 9.1, and Phase 9.2 bytes and the Phase 9.4
-   nonconformance finding; do not request normal G8 approval for this run.
-2. Correct the Wilson-quantile call sites, capture or remove every declared
-   endpoint before freeze, and derive integrity/post-label gates from bound
-   evidence. Add tests that enforce complete mandatory-stratum, endpoint, and
-   paired-comparison reporting.
-3. Start a new G5/G6/G7 cycle and reserve a newly independent, unexposed
-   holdout. The current holdout may not be rerun for a corrected confirmatory
-   claim.
-4. Only after a conformant new run, repeat Phase 9 analysis, human scientific
-   and release review, presentation/demo/archive work, and G8 signoff.
+1. Preserve the immutable R3 Phase 8 archive and versioned Phase 9 artifacts.
+2. Have a named scientific reviewer inspect the exact hashes, denominators,
+   uncertainty, reporting correction, limitations, and claim scope.
+3. Have a named release reviewer confirm the public/private evidence boundary,
+   reproduction checks, non-deployed policy, and release package.
+4. Record the G8 decision. If approved, create the final release snapshot/tag;
+   if rejected, preserve the finding without rerunning the exposed holdout.
 
-**Current boundary:** Phase 8 is complete and archived but invalid for
-confirmatory use. Phase 9.1/9.2 remain immutable historical reports; Phase 9.4
-records the automated scientific-audit failure and versioned reporting
-supplement. The policy remains non-deployed, release review is blocked, and G8
-is BLOCKED. Only source-specific, non-confirmatory software reporting is
-authorized; no rerun of the exposed holdout, post-label tuning, or broader
-claim is authorized.
+**Current boundary:** R3 Phase 8 is complete and archived. Phase 9.1/9.2 and
+automated scientific review pass within the source-specific software-evidence
+scope. The policy remains non-deployed, and G8 awaits named human scientific
+and release approval. No rerun, post-label tuning, or broader claim is
+authorized.

@@ -1,0 +1,149 @@
+{
+  "archive": {
+    "compression": "stored",
+    "file_count": 22,
+    "format": "zip",
+    "path": "deliverables/week08_r3_public_evidence.zip",
+    "sha256": "dce21cb183a03494f5be97e5e69c76e2cf88f562f1a212e3c03c7851902aa29d",
+    "size_bytes": 110466
+  },
+  "claim_scope": {
+    "g8": "PENDING_NAMED_HUMAN_SIGNOFF",
+    "policy_status": "non_deployed",
+    "scope": "source_specific_software_evidence_only"
+  },
+  "cycle_id": "week08-r3-confirmatory-20261116",
+  "excluded": [
+    "source image bytes",
+    "prepared image arrays",
+    "sealed labels and per-case ground truth",
+    "pair-level and attempt-level identifiers",
+    "estimated transforms and raw diagnostics",
+    "restricted private evidence archive"
+  ],
+  "file_set_sha256": "b9e71551ad830d3be1fbbc13841d5968f08d810e58c8ec66fc1e13f20a24ca25",
+  "files": [
+    {
+      "path": "docs/WEEK08_R3_DEMO_REHEARSAL.md",
+      "sha256": "9933fb35f83b7c7d7217e920d2bb94cdc8d69f1179c0dd570be04d4338def836",
+      "size_bytes": 3158
+    },
+    {
+      "path": "docs/WEEK08_R3_FINAL_ANALYSIS.md",
+      "sha256": "f5339edc7f7f8df11cc7061f9a4415f4f414fb211398f309dc21491c422e168a",
+      "size_bytes": 8583
+    },
+    {
+      "path": "docs/WEEK08_R3_PHASE9_SCIENTIFIC_REVIEW.md",
+      "sha256": "f765a34d7dbd5221d859c926f4f6cf2930261afa185ef3ad400ca55068decec3",
+      "size_bytes": 3458
+    },
+    {
+      "path": "docs/WEEK08_R3_PRESENTATION.md",
+      "sha256": "826cd42ea5bc0e8c4a2b755d800e7a28045fa38cc1556dac0370821d306d83b2",
+      "size_bytes": 3218
+    },
+    {
+      "path": "docs/figures/week08_r3_phase9/repeated_pattern_outcomes.svg",
+      "sha256": "4367c4e063d7a524933508b77f0430a1e0537dae53ed6132289583b93c3d8d91",
+      "size_bytes": 5471
+    },
+    {
+      "path": "docs/figures/week08_r3_phase9/similarity_geometry_availability.svg",
+      "sha256": "5ae4c3b595fbc6dd48a41df0e24c31d559125e0a2837abc764fae33baac3f2a0",
+      "size_bytes": 5516
+    },
+    {
+      "path": "docs/figures/week08_r3_phase9/track_a_condition_rates.svg",
+      "sha256": "211573fb31a24ccc0f298f6ad0b6a8d3e392a063ce8106bbaa114824a9a5f53d",
+      "size_bytes": 4317
+    },
+    {
+      "path": "docs/figures/week08_r3_phase9/track_a_method_runtime.svg",
+      "sha256": "3f691e3e4b05ec36864e8b7c9c7da1b4fb52e0b6b945d9da6a6cac4dfbcdd970",
+      "size_bytes": 5454
+    },
+    {
+      "path": "docs/figures/week08_r3_phase9/track_a_modality_rates.svg",
+      "sha256": "25122bb6c2dda2a27c746b894613e12480451fb71e74b5fba3e44f69a04d9f1f",
+      "size_bytes": 2943
+    },
+    {
+      "path": "docs/figures/week08_r3_phase9/track_a_overall_rates.svg",
+      "sha256": "41334e0577c9da0b2afc98b73be9e07aa97b7c65cb6ca12e8583e4c4454c1229",
+      "size_bytes": 2838
+    },
+    {
+      "path": "docs/figures/week08_r3_phase9/track_b_policy.svg",
+      "sha256": "83b443be669f874c2b3fa31e542614f60818ad27ab085baa893715bc722cdcb0",
+      "size_bytes": 3088
+    },
+    {
+      "path": "reports/week08_r3_phase8_execution_closure.json",
+      "sha256": "7be3eb70f4eb393d6ede6fe69446176da3df55e5a515996714adae290bca406d",
+      "size_bytes": 7567
+    },
+    {
+      "path": "reports/week08_r3_phase9_data_quality_closure.json",
+      "sha256": "729cd25bee958178ec462d2d09e3199119dbfeb8145189039c7d9d8ecb5dfdc7",
+      "size_bytes": 8437
+    },
+    {
+      "path": "reports/week08_r3_phase9_final_analysis.json",
+      "sha256": "d2d70d3bb8220bdd652829cf72f77797e0fb217de7a0954a950050d9ad8da01f",
+      "size_bytes": 9129
+    },
+    {
+      "path": "reports/week08_r3_phase9_scientific_review.json",
+      "sha256": "e0a436fb90895af885ba818ae08e17d5013acf938c065ea6e3f313722a754a00",
+      "size_bytes": 4252
+    },
+    {
+      "path": "reports/week08_r3_phase9_tables/pairwise_exact_mcnemar.csv",
+      "sha256": "338a1305c56f83e5076c6c8d871b3950b4bcb6f61d6f8b9040cf7ecc71c53a69",
+      "size_bytes": 1374
+    },
+    {
+      "path": "reports/week08_r3_phase9_tables/runtime_failure_similarity.csv",
+      "sha256": "3b6a2edb8a75b17b0ce9d9c9f044ef2f527a269be0cfad307fa27961fae8e3b6",
+      "size_bytes": 1514
+    },
+    {
+      "path": "reports/week08_r3_phase9_tables/track_a_endpoint_distributions.csv",
+      "sha256": "4fe8d8116e30b1094d03e87e850d3d6b002c53838902ee665e01d294c7fbbcbe",
+      "size_bytes": 11847
+    },
+    {
+      "path": "reports/week08_r3_phase9_tables/track_a_mandatory_strata.csv",
+      "sha256": "913f520f4b10de8d82ff305a0cc144253d0d1de18f156d3862b9b5b41ff1aa85",
+      "size_bytes": 6367
+    },
+    {
+      "path": "reports/week08_r3_phase9_tables/track_a_overall.csv",
+      "sha256": "859971b3b6786ec3fbd7f41942d1f41c46527ceeebd881e5123e5b0863f50c89",
+      "size_bytes": 1315
+    },
+    {
+      "path": "reports/week08_r3_phase9_tables/track_b_mandatory_strata.csv",
+      "sha256": "be3ce15885937c8798bf7db6570dc3540159d4b36b13c264aa694c47c409f666",
+      "size_bytes": 5353
+    },
+    {
+      "path": "reports/week08_r3_phase9_tables/track_b_overall.csv",
+      "sha256": "1fe8a7ec1a0c4d0a649edb1bc062c8337f711c5c219fdde233861435b3960166",
+      "size_bytes": 1315
+    }
+  ],
+  "manifest_payload_sha256": "39e05776ebcb3eaa51684bb667b3827e5297e32beed0d78146c691a904f744fa",
+  "privacy": {
+    "classification": "sanitized_public_aggregate_evidence",
+    "contains_label_payloads": false,
+    "contains_pair_or_attempt_identifiers": false,
+    "contains_prepared_arrays": false,
+    "contains_private_archive": false,
+    "contains_source_pixels": false,
+    "contains_transforms_or_per_attempt_diagnostics": false
+  },
+  "schema_version": "week08_r3_public_release_manifest_v1",
+  "status": "READY_PENDING_NAMED_HUMAN_G8_SIGNOFF"
+}

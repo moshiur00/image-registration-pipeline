@@ -1,0 +1,229 @@
+{
+  "attempt_reconciliation": {
+    "attempted": 294,
+    "conditional_accuracy": {
+      "denominator": 280,
+      "numerator": 272,
+      "value": 0.9714285714285714
+    },
+    "execution_completion_rate": {
+      "denominator": 294,
+      "numerator": 280,
+      "value": 0.9523809523809523
+    },
+    "geometric_success_rate": {
+      "denominator": 294,
+      "numerator": 272,
+      "value": 0.9251700680272109
+    },
+    "geometric_successes": 272,
+    "geometrically_evaluable_completed_attempts": 280,
+    "planned_attempts": 294,
+    "scientific_infrastructure_incident_rate": {
+      "denominator": 294,
+      "numerator": 0,
+      "value": 0.0
+    },
+    "status_counts": {
+      "check": 1,
+      "completed": 280,
+      "failed": 13
+    },
+    "terminal_records": 294,
+    "valid_ground_truth_attempts": 294
+  },
+  "claim_scope": {
+    "prohibited_claims": [
+      "anatomical_generalization",
+      "clinical_recommendation",
+      "external_validity",
+      "modality_wide_generalization",
+      "population_generalization"
+    ],
+    "recommendation_disposition": "preserve_results_keep_policy_non_deployed",
+    "scope": "source_specific_software_evidence_only"
+  },
+  "data_quality_checks": {
+    "event_journal": {
+      "attempt_started": 294,
+      "duplicate_rows": 0,
+      "missing_rows": 0,
+      "rows": 588,
+      "scientific_outcome": 294
+    },
+    "impossible_metric_values": 0,
+    "inconsistent_task_metadata": 0,
+    "label_access_after_verified_decision_seal": true,
+    "label_access_events": 1,
+    "no_post_label_change": true,
+    "non_finite_numeric_values": 0,
+    "planned_attempt_id_integrity": {
+      "duplicate_expected": 0,
+      "duplicate_observed": 0,
+      "exact_set_match": true,
+      "expected": 294,
+      "missing": 0,
+      "observed": 294,
+      "unexpected": 0
+    },
+    "policy_decision_id_integrity": {
+      "duplicate_expected": 0,
+      "duplicate_observed": 0,
+      "exact_set_match": true,
+      "expected": 24,
+      "missing": 0,
+      "observed": 24,
+      "unexpected": 0
+    },
+    "scientific_record_id_integrity": {
+      "duplicate_expected": 0,
+      "duplicate_observed": 0,
+      "exact_set_match": true,
+      "expected": 294,
+      "missing": 0,
+      "observed": 294,
+      "unexpected": 0
+    },
+    "summary_attempt_id_integrity": {
+      "duplicate_expected": 0,
+      "duplicate_observed": 0,
+      "exact_set_match": true,
+      "expected": 294,
+      "missing": 0,
+      "observed": 294,
+      "unexpected": 0
+    },
+    "summary_policy_id_integrity": {
+      "duplicate_expected": 0,
+      "duplicate_observed": 0,
+      "exact_set_match": true,
+      "expected": 24,
+      "missing": 0,
+      "observed": 24,
+      "unexpected": 0
+    },
+    "unrecorded_failures": 0
+  },
+  "hash_bindings": {
+    "attempt_events_file_sha256": "bd7423d501efe23b1175bde1772a85dd16c0e7ed630fcb5a91ffbc89c22e7e19",
+    "decision_seal_file_sha256": "43deb8b9693f2eb1eba83c6519a5ac3ac75ec496a36f3db9a3dd63f69617ec8c",
+    "decision_seal_sha256": "0520437b6d1a0687e9b708900efb0ae241b9ae648d9f4aed94a104f1c0c66109",
+    "evaluation_plan_file_sha256": "7815a8b8094fd6e55cb1a1f9914cb83ad2c42b5ed6e4c524e5a6fbd18d6d6006",
+    "evaluation_summary_file_sha256": "c2fa0d381bef78de0df56f06917a24b94692e00a0e2757c7a6e34722b4b3632a",
+    "final_readiness_receipt_file_sha256": "fb3ec941ac8217cd73926028d6a4acc6cd54472a67e98a32df272f709d9d52f8",
+    "frozen_release_manifest_file_sha256": "7a3b89b0214ee74ad6484eecd80f03c0a43d243d5507b8563f239dba01d8820e",
+    "g7_authorization_file_sha256": "93f06f7e4675f8fa764d98b79fb0a0ccde5086f115a8c468b071c2a468c56745",
+    "integrity_evidence_sha256": "a674509a4d205c3d7438e1d9ade25fa25e3beadeba7f1e67e5d19edd67700e2b",
+    "label_access_audit_file_sha256": "94051d254e6f53cccd8743cabe45a34798e5da177741f96c2cd791ee4e9a7db1",
+    "label_access_event_sha256": "adeb12bdf5a47e4354005d5b9fdb4fb1d8cd84231923004d5035e9b976ff1c0a",
+    "phase8_execution_closure_file_sha256": "7be3eb70f4eb393d6ede6fe69446176da3df55e5a515996714adae290bca406d",
+    "plan_sha256": "65f999a26d22aecae72a8e1262e7659894ac28a82d2c48e5309b53f7137cc9f8",
+    "policy_decisions_file_sha256": "4be128432d2c2c465a718bf216712f3818c7a36905bd324574606b857e597bdb",
+    "scientific_records_file_sha256": "7902bfa74142a2d784f5688540d25980ed0cbfa025b97e06501cd6035d5ddfd3",
+    "track_a_table_file_sha256": "077664f9c4f1a024d2229936eee541a5124b8af7048612168ffdb952d405e2a3",
+    "track_b_table_file_sha256": "351df97fabe3bbaed6f85e476c7f0a7c7a9ee783e31ae848b7c217fb102258df"
+  },
+  "identity": {
+    "authorization_id": "g7-r3r6-nga106382-20261126",
+    "cycle_id": "week08-r3-confirmatory-20261116",
+    "generated_utc": "2026-11-26T20:00:00Z",
+    "phase": "9.1",
+    "release_commit": "e32dfbd48c7cc9133a84fdf25c870cc203b751c7",
+    "release_id": "pre-week08-g5r3r6-20261124",
+    "release_tag": "pre-week08-g5r3r6-20261124",
+    "reviewed_g6_enrollment_commit": "fb48cf9f713bc0bdcb83db48a1c9859e315e7f41",
+    "work_package": "r3_data_quality_closure"
+  },
+  "infrastructure": {
+    "authorized_scientific_sequences": 1,
+    "prepare_invocations": 1,
+    "resumes": 0,
+    "scientific_infrastructure_incidents": 0
+  },
+  "integrity": {
+    "all_planned_attempts_accounted_for": true,
+    "all_policy_decisions_accounted_for": true,
+    "decision_and_label_linkage_verified": true,
+    "g8_status": "IN_PROGRESS",
+    "hash_bindings_verified": true,
+    "no_post_label_tuning": true,
+    "no_scientific_infrastructure_incident": true,
+    "privacy_boundary_verified": true,
+    "technical_data_quality_status": "PASS"
+  },
+  "limitations": [
+    "The evaluation contains one independent source and synthetic-after-freeze ground truth; external validity is not established.",
+    "There is no independent real verified-ground-truth subset.",
+    "Only 18 policy pairs were selected, below the preregistered minimum of 20, and repeated-pattern coverage was zero; the policy remains non-deployed.",
+    "The preserved reporting status-count defect is corrected only in versioned Phase 9 outputs and does not change sealed scientific outcomes."
+  ],
+  "next": "Phase 9.2 reproducible tables and figures, followed by named G8 scientific and release review.",
+  "policy_reconciliation": {
+    "abstention_rate": {
+      "denominator": 24,
+      "numerator": 6,
+      "value": 0.25
+    },
+    "correct_selected_pairs": 18,
+    "coverage": {
+      "denominator": 24,
+      "numerator": 18,
+      "value": 0.75
+    },
+    "decision_counts": {
+      "abstained": 6,
+      "invalid": 0,
+      "missing": 0,
+      "selected": 18
+    },
+    "decision_records": 24,
+    "eligible_pairs": 24,
+    "selective_correctness": {
+      "denominator": 18,
+      "numerator": 18,
+      "value": 1.0
+    }
+  },
+  "privacy": {
+    "classification": "tracked_sanitized_aggregate",
+    "contains_label_payload_or_ground_truth_values": false,
+    "contains_pair_attempt_or_source_identifiers": false,
+    "contains_private_archive_member_inventory": false,
+    "contains_raw_pixels_or_arrays": false,
+    "contains_transforms_or_method_diagnostics": false
+  },
+  "report_payload_sha256": "c637eb2d864df772276eac51d43c741ba940cbd2b09179f5632b3144ce5be3bf",
+  "reporting_correction": {
+    "classification": "versioned_reporting_only_correction",
+    "corrected_status_counts": {
+      "check": 1,
+      "completed": 280,
+      "failed": 13
+    },
+    "observed_defect": "The frozen R3 reporting bundle looked up uppercase CHECK while v2 evidence records lowercase check.",
+    "original_overall_status_sum": 293,
+    "preserved_original_bundle": true,
+    "scientific_outcomes_or_recommendation_changed": false,
+    "sealed_overall_status_sum": 294
+  },
+  "review": {
+    "developer_analyst": {
+      "basis": "deterministic aggregate reconciliation",
+      "status": "COMPLETE"
+    },
+    "release_reviewer": {
+      "status": "PENDING"
+    },
+    "scientific_reviewer": {
+      "status": "PENDING"
+    }
+  },
+  "schema_version": "week08_r3_phase9_data_quality_closure_v1",
+  "scope_reconciliation": {
+    "planned_attempts": 294,
+    "policy_eligible_pairs": 24,
+    "prepared_pairs": 150,
+    "sources": 1
+  },
+  "status": "PASS_PENDING_SCIENTIFIC_AND_RELEASE_REVIEW"
+}

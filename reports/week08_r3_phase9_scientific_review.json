@@ -1,0 +1,112 @@
+{
+  "automated_checks": {
+    "endpoint_distribution_rows_complete_126": true,
+    "evidence_derived_integrity_and_no_post_label_change": true,
+    "exact_mcnemar_comparisons_complete_9": true,
+    "frozen_wilson_quantile_exact": true,
+    "mandatory_strata_complete_6_of_6": true,
+    "method_and_total_runtime_complete_294_of_294": true,
+    "no_post_label_tuning": true,
+    "phase8_completed_and_private_archive_verified": true,
+    "phase9_1_byte_reproducible": true,
+    "phase9_2_tables_and_figures_byte_reproducible": true,
+    "public_private_boundary_verified": true,
+    "valid_overlap_absence_contract_13_of_13": true,
+    "valid_overlap_transform_presence_contract_281_of_281": true
+  },
+  "claim_scope": {
+    "ground_truth": "synthetic_created_after_freeze",
+    "independent_sources": 1,
+    "prohibited_claims": [
+      "anatomical_generalization",
+      "clinical_recommendation",
+      "external_validity",
+      "modality_wide_generalization",
+      "population_generalization",
+      "cross_source_generalization",
+      "source_provider_endorsement"
+    ],
+    "real_verified_ground_truth_subset": false,
+    "scope": "source_specific_software_evidence_only"
+  },
+  "human_review": {
+    "release_reviewer": {
+      "name": null,
+      "status": "PENDING"
+    },
+    "scientific_reviewer": {
+      "name": null,
+      "status": "PENDING"
+    }
+  },
+  "identity": {
+    "cycle_id": "week08-r3-confirmatory-20261116",
+    "phase": "9.4",
+    "recorded_utc": "2026-11-26T23:10:00Z"
+  },
+  "next": "Complete Phase 9.3 documentation/release packaging, then obtain named scientific and release approval for G8.",
+  "report_payload_sha256": "cfa240e842fecb9b40e4858087d105cb461d47894cbe89fe364a2926f6fa224c",
+  "reporting_correction": {
+    "classification": "reporting_only_non_outcome_affecting",
+    "corrected_terminal_status_sum": 294,
+    "original_bundle_preserved": true,
+    "original_terminal_status_sum": 293,
+    "scientific_outcomes_rates_decisions_or_recommendation_changed": false
+  },
+  "reviewed_artifacts": {
+    "evaluation_plan_sha256": "7815a8b8094fd6e55cb1a1f9914cb83ad2c42b5ed6e4c524e5a6fbd18d6d6006",
+    "evaluation_summary_sha256": "c2fa0d381bef78de0df56f06917a24b94692e00a0e2757c7a6e34722b4b3632a",
+    "integrity_evidence_payload_sha256": "a674509a4d205c3d7438e1d9ade25fa25e3beadeba7f1e67e5d19edd67700e2b",
+    "phase8_execution_closure": {
+      "file_sha256": "7be3eb70f4eb393d6ede6fe69446176da3df55e5a515996714adae290bca406d",
+      "payload_sha256": "17eb493eb4efe12a847823189687e363b9bc1822a85072177f570ff0ee484ca4"
+    },
+    "phase9_1_data_quality": {
+      "file_sha256": "729cd25bee958178ec462d2d09e3199119dbfeb8145189039c7d9d8ecb5dfdc7",
+      "payload_sha256": "c637eb2d864df772276eac51d43c741ba940cbd2b09179f5632b3144ce5be3bf"
+    },
+    "phase9_2_final_analysis": {
+      "file_sha256": "d2d70d3bb8220bdd652829cf72f77797e0fb217de7a0954a950050d9ad8da01f",
+      "payload_sha256": "431743186580b20fbc3dbd50874f262fca73acf78d8bbed6f9d51c335b04ecaa"
+    }
+  },
+  "schema_version": "week08_r3_phase9_scientific_review_v1",
+  "scientific_disposition": {
+    "execution_evidence": "valid_within_pre_authorized_source_specific_scope",
+    "failed_preregistered_gates": [
+      "minimum_selected_pairs",
+      "consistent_direction_in_mandatory_strata"
+    ],
+    "g8": "PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF",
+    "recommendation_policy": "non_deployed"
+  },
+  "scientific_findings": {
+    "track_a": {
+      "check": 1,
+      "completed": 280,
+      "conditional_accuracy": 0.9714285714285714,
+      "failed": 13,
+      "geometric_success_rate": 0.9251700680272109,
+      "geometric_successes": 272,
+      "geometrically_evaluable": 280,
+      "method_runtime_available": 294,
+      "planned_attempts": 294,
+      "scientific_infrastructure_incidents": 0,
+      "total_runtime_available": 294,
+      "transform_absent": 13,
+      "transform_present": 281
+    },
+    "track_b": {
+      "abstained": 6,
+      "correct_selected": 18,
+      "coverage": 0.75,
+      "eligible": 24,
+      "repeated_pattern_eligible": 3,
+      "repeated_pattern_selected": 0,
+      "selected": 18,
+      "selective_correctness": 1.0,
+      "wilson_lower": 0.824121
+    }
+  },
+  "status": "PASS_PENDING_NAMED_HUMAN_G8_SIGNOFF"
+}

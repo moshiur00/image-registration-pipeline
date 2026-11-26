@@ -1,0 +1,10 @@
+method_a,method_b,common_denominator,both_success,both_failure,method_a_only_success,method_b_only_success,method_a_successes,method_b_successes,mcnemar_exact_two_sided_p
+ecc_affine::week07_frozen_ecc_affine_fa251674b5d7,mi_affine_2d::week07_frozen_mi_affine_2d_fa251674b5d7,24,21,0,0,3,21,24,0.250000
+ecc_affine::week07_frozen_ecc_affine_fa251674b5d7,orb_affine::week07_frozen_orb_affine_fa251674b5d7,21,18,0,0,3,18,21,0.250000
+ecc_affine::week07_frozen_ecc_affine_fa251674b5d7,sift_affine::week07_frozen_sift_affine_fa251674b5d7,21,18,0,0,3,18,21,0.250000
+ecc_rigid::week07_frozen_ecc_rigid_fa251674b5d7,mi_rigid_2d::week07_frozen_mi_rigid_2d_fa251674b5d7,23,22,0,0,1,22,23,1.000000
+ecc_translation::week07_frozen_ecc_translation_fa251674b5d7,phase_translation::week07_frozen_phase_translation_fa251674b5d7,23,22,0,0,1,22,23,1.000000
+mi_affine_2d::week07_frozen_mi_affine_2d_fa251674b5d7,orb_affine::week07_frozen_orb_affine_fa251674b5d7,21,21,0,0,0,21,21,1.000000
+mi_affine_2d::week07_frozen_mi_affine_2d_fa251674b5d7,sift_affine::week07_frozen_sift_affine_fa251674b5d7,21,21,0,0,0,21,21,1.000000
+orb_affine::week07_frozen_orb_affine_fa251674b5d7,sift_affine::week07_frozen_sift_affine_fa251674b5d7,21,21,0,0,0,21,21,1.000000
+orb_similarity::week07_frozen_orb_similarity_fa251674b5d7,sift_similarity::week07_frozen_sift_similarity_fa251674b5d7,21,21,0,0,0,21,21,1.000000
