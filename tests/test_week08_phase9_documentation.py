@@ -27,15 +27,15 @@ def test_readme_is_research_focused_and_preserves_final_r3_evidence():
     assert "272/294 (92.52%)" in current
     assert "18/24 (75.00%)" in current
     assert "6/24 (25.00%)" in current
-    assert "All 150 prepared pairs" in current
+    assert "It reconciles 150 prepared pairs" in current
     assert "source-specific software evidence only" in current
     assert "221/240 geometric successes" in current
     assert "simulated multimodal stratum produced 51/54" in current
     assert "31/36 for occlusion" in current
     assert "22/36 for repeated patterns" in current
     assert "NOT_EVALUABLE_NO_COMMON_THRESHOLD" in current
-    assert "recommendation policy remains" in current
-    assert "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED" in current
+    assert "The selection policy is **non-deployed**" in readme
+    assert "Scientific and release review: complete" in current
     assert "week08_r3_g8_closure.json" in current
     assert "week08-r3-g8-20261127" in current
     assert "docs/PROJECT_HISTORY.md" in readme

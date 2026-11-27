@@ -19,8 +19,8 @@ def test_readme_reports_current_r3_outcome_without_deployment_claim() -> None:
     assert "280 completed, 1 CHECK, and 13 failed" in compact
     assert "272/294" in text
     assert "18/24" in text
-    assert "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED" in text
-    assert "recommendation policy remains" in compact
+    assert "Scientific and release review: complete" in text
+    assert "The selection policy is **non-deployed**" in text
     assert "one independently enrolled artwork source" in compact
     assert "does not support anatomical, clinical" in compact
     assert "source-specific software evidence only" in compact

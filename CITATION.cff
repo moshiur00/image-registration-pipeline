@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Image Registration Pipeline"
+type: software
+authors:
+  - family-names: "Rahman"
+    given-names: "Md Moshiur"
+version: "0.1.0"
+date-released: 2026-11-27
+license: "MIT"
+repository-code: "https://github.com/moshiur00/image-registration-pipeline"
+url: "https://github.com/moshiur00/image-registration-pipeline/tree/week08-r3-g8-20261127"
+abstract: >-
+  A reproducible classical image-registration framework and research workbench
+  for controlled monomodal, simulated-multimodal, and technical 3D evaluation.
