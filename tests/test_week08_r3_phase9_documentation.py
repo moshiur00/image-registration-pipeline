@@ -15,16 +15,17 @@ def read(relative: str) -> str:
 
 def test_readme_reports_current_r3_outcome_without_deployment_claim() -> None:
     text = read("README.md")
-    current = text.split("## Week 7:", 1)[0]
-    compact = " ".join(current.split())
+    compact = " ".join(text.split())
     assert "280 completed, 1 CHECK, and 13 failed" in compact
-    assert "272/294" in current
-    assert "18/24" in current
-    assert "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED" in current
-    assert "Week 8 is complete" in current
-    assert "recommendation policy remains non-deployed" in compact
+    assert "272/294" in text
+    assert "18/24" in text
+    assert "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED" in text
+    assert "recommendation policy remains" in compact
     assert "one independently enrolled artwork source" in compact
     assert "does not support anatomical, clinical" in compact
+    assert "source-specific software evidence only" in compact
+    assert "Project development history" in text
+    assert not any(line.startswith("## Week ") for line in text.splitlines())
 
 
 def test_progress_registry_records_current_r3_gate_state() -> None:

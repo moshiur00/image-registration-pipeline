@@ -15,24 +15,51 @@ def read_json(relative: str) -> dict:
     return json.loads(read_text(relative))
 
 
-def test_readme_reports_current_r3_outcome_and_historical_r2_boundary():
+def test_readme_is_research_focused_and_preserves_final_r3_evidence():
     readme = read_text("README.md")
-    assert "## Week 8 final evaluation and analysis" in readme
-    current = " ".join(readme.split("## Week 7:", 1)[0].split())
+    current = " ".join(readme.split())
+    assert "## Final controlled evaluation" in readme
+    assert "## Research contributions" in readme
+    assert "## Selected benchmark results" in readme
+    assert "## Key findings" in readme
+    assert "## Research workbench" in readme
     assert "280 completed, 1 CHECK, and 13 failed" in current
-    assert "Geometric success was 272/294 (92.52%)" in current
-    assert "Track B selected 18/24 eligible pairs and abstained on 6/24" in current
+    assert "272/294 (92.52%)" in current
+    assert "18/24 (75.00%)" in current
+    assert "6/24 (25.00%)" in current
+    assert "All 150 prepared pairs" in current
+    assert "source-specific software evidence only" in current
+    assert "221/240 geometric successes" in current
+    assert "simulated multimodal stratum produced 51/54" in current
+    assert "31/36 for occlusion" in current
+    assert "22/36 for repeated patterns" in current
     assert "NOT_EVALUABLE_NO_COMMON_THRESHOLD" in current
-    assert "recommendation policy remains non-deployed" in current
+    assert "recommendation policy remains" in current
     assert "G8_PASS_SOURCE_SPECIFIC_EVIDENCE_POLICY_NON_DEPLOYED" in current
-    assert "Week 8 is complete" in current
-    assert "The earlier R2 run" in current
-    assert "immutable historical evidence" in current
-    assert "week08_r3_phase9_scientific_review.json" in current
     assert "week08_r3_g8_closure.json" in current
     assert "week08-r3-g8-20261127" in current
-    assert "Phase 6 independent-source enrollment is next; Week 8 not run" not in readme
-    assert "Planned; blocked pending pre-Week 8 gates" not in readme
+    assert "docs/PROJECT_HISTORY.md" in readme
+    assert not any(line.startswith("## Week ") for line in readme.splitlines())
+    assert "| Week | Focus | Status |" not in readme
+
+
+def test_readme_keeps_key_results_and_moves_chronology_to_project_history():
+    readme = read_text("README.md")
+    history = read_text("docs/PROJECT_HISTORY.md")
+    for expected in (
+        "mean translation error 0.0544 px",
+        "Multiresolution ECC passed 9/9 cases versus 7/9",
+        "ORB passed 10/12 and SIFT 11/12",
+        "Mutual Information passed 11/13 cases versus ECC 7/13",
+        "2/2 rigid MI variants passed technical validation",
+        "61/88 geometric successes",
+    ):
+        assert expected in readme
+    assert "## Eight-week plan" in history
+    assert "### R2 finding" in history
+    assert "### Corrected R3 cycle" in history
+    assert "Day 32 executed 963 compatible attempts" in history
+    assert "Day 35 retained all 88 attempts" in history
 
 
 def test_reproduction_guide_separates_public_and_authorized_scientific_checks():
