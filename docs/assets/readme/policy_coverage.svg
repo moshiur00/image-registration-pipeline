@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="410" viewBox="0 0 1000 410" role="img" focusable="false" aria-labelledby="policy-title policy-desc">
+<title id="policy-title">Selection policy: coverage and abstention</title>
+<desc id="policy-desc">Stacked horizontal bar showing 18 selected and 6 abstained among 24 eligible pairs. A marker at 20 shows the unmet deployment minimum. All 18 selections were geometrically correct, and repeated-pattern coverage was zero of three.</desc>
+<metadata>Derived from reports/week08_r3_phase9_tables/track_b_overall.csv and track_b_mandatory_strata.csv; source-sha256=1fe8a7ec1a0c4d0a649edb1bc062c8337f711c5c219fdde233861435b3960166,be3ce15885937c8798bf7db6570dc3540159d4b36b13c264aa694c47c409f666</metadata>
+<rect width="1000" height="410" fill="#FFFFFF"/>
+<text x="44" y="43" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#13233A">Selection policy: coverage and abstention</text>
+<text x="44" y="71" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#5D6B7A">24 eligible pairs · one method selection or abstention per pair</text>
+<text x="44" y="108" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#5D6B7A" letter-spacing="1">POLICY-ELIGIBLE PAIRS</text>
+<text x="956" y="108" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#5D6B7A" letter-spacing="1">24 TOTAL</text>
+<rect x="44.00" y="139.00" width="912.00" height="58.00" rx="4" fill="#EEF2F5"/>
+<path d="M 48.00 139.00 H 728.00 V 197.00 H 48.00 Q 44.00 197.00 44.00 193.00 V 143.00 Q 44.00 139.00 48.00 139.00 Z" fill="#176F78"/>
+<path d="M 728.00 139.00 H 952.00 Q 956.00 139.00 956.00 143.00 V 193.00 Q 956.00 197.00 952.00 197.00 H 728.00 Z" fill="#E1AD55"/>
+<line x1="804.00" y1="120" x2="804.00" y2="211" stroke="#B6423C" stroke-width="3"/>
+<text x="804" y="115" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#B6423C">minimum 20</text>
+<text x="386" y="175" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Selected 18 (75%)</text>
+<text x="880" y="175" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#13233A">6 abstained · 25%</text>
+<line x1="44.00" y1="200" x2="44.00" y2="207" stroke="#5D6B7A"/>
+<text x="44" y="224" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">0</text>
+<line x1="272.00" y1="200" x2="272.00" y2="207" stroke="#5D6B7A"/>
+<text x="272" y="224" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">6</text>
+<line x1="500.00" y1="200" x2="500.00" y2="207" stroke="#5D6B7A"/>
+<text x="500" y="224" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">12</text>
+<line x1="728.00" y1="200" x2="728.00" y2="207" stroke="#5D6B7A"/>
+<text x="728" y="224" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">18</text>
+<line x1="956.00" y1="200" x2="956.00" y2="207" stroke="#5D6B7A"/>
+<text x="956" y="224" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">24</text>
+<text x="44" y="274" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#176F78">18/18</text>
+<text x="44" y="297" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5D6B7A">selected pairs geometrically correct</text>
+<line x1="326" y1="253" x2="326" y2="309" stroke="#DDE4EA"/>
+<text x="366" y="274" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#B6423C">0/3</text>
+<text x="366" y="297" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5D6B7A">repeated-pattern pairs selected</text>
+<line x1="645" y1="253" x2="645" y2="309" stroke="#DDE4EA"/>
+<text x="686" y="274" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#B6423C">NOT DEPLOYED</text>
+<text x="686" y="297" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5D6B7A">selection minimum and stratum gate not met</text>
+<line x1="44" y1="334" x2="956" y2="334" stroke="#DDE4EA"/>
+<text x="44" y="360" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">Coverage: 75% (descriptive Wilson 95% CI 55.1–88.0%) · 0 invalid · 0 missing decisions</text>
+<text x="44" y="386" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">The policy is retained as research evidence only; the frozen deployment criteria were not met.</text>
+</svg>

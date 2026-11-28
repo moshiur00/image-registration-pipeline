@@ -88,13 +88,18 @@ illumination, and no added stress; 35/36 for low texture; 34/36 for partial
 overlap; 31/36 for occlusion; and 22/36 for repeated patterns. Condition labels
 identify associated stresses, not proven failure mechanisms.
 
-![Geometric success by condition](docs/figures/week08_r3_phase9/track_a_condition_rates.svg)
+![Geometric success by condition](docs/assets/readme/condition_success.svg)
 
 All 18 selected Track B pairs were geometrically correct, but the protocol
 required at least 20 selections and coverage across mandatory strata. The
 policy abstained on 6/24 pairs, including every repeated-pattern pair.
 
-![Selection and abstention policy](docs/figures/week08_r3_phase9/track_b_policy.svg)
+![Selection and abstention policy](docs/assets/readme/policy_coverage.svg)
+
+These figures are deterministic presentation views of the sanitized
+[Track A condition table](reports/week08_r3_phase9_tables/track_a_mandatory_strata.csv)
+and [Track B policy table](reports/week08_r3_phase9_tables/track_b_overall.csv).
+Reproduce them with `python scripts/readme_portfolio_figures.py --check`.
 
 Repeated patterns accounted for 11 of 13 failures and the only CHECK.
 Similarity-versus-geometry disagreement is

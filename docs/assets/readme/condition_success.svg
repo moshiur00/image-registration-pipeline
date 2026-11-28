@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" focusable="false" aria-labelledby="condition-title condition-desc">
+<title id="condition-title">Geometric success by condition</title>
+<desc id="condition-desc">Horizontal dot and interval chart of geometric success for nine benchmark conditions. Repeated patterns had the lowest observed success, 22 of 36 attempts. Whiskers are Wilson 95 percent confidence intervals.</desc>
+<metadata>Derived from reports/week08_r3_phase9_tables/track_a_mandatory_strata.csv; source-sha256=913f520f4b10de8d82ff305a0cc144253d0d1de18f156d3862b9b5b41ff1aa85</metadata>
+<rect width="1000" height="660" fill="#FFFFFF"/>
+<text x="34" y="43" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#13233A">Geometric success by condition</text>
+<text x="34" y="71" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#5D6B7A">Final source-specific evaluation · 272 of 294 compatible attempts met the geometric criterion</text>
+<text x="34" y="101" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#5D6B7A" letter-spacing="1.1">CONDITION</text>
+<text x="818" y="101" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#5D6B7A" letter-spacing="1">SUCCESS / ATTEMPTS</text>
+<line x1="252.00" y1="109.00" x2="252.00" y2="543.00" stroke="#DDE4EA" stroke-width="1"/>
+<line x1="386.50" y1="109.00" x2="386.50" y2="543.00" stroke="#DDE4EA" stroke-width="1"/>
+<line x1="521.00" y1="109.00" x2="521.00" y2="543.00" stroke="#DDE4EA" stroke-width="1"/>
+<line x1="655.50" y1="109.00" x2="655.50" y2="543.00" stroke="#DDE4EA" stroke-width="1"/>
+<line x1="790.00" y1="109.00" x2="790.00" y2="543.00" stroke="#DDE4EA" stroke-width="1"/>
+<text x="34" y="133" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#13233A">No added stress</text>
+<line x1="252.00" y1="128.00" x2="790.00" y2="128.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="738.13" y1="128.00" x2="790.00" y2="128.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="738.13" y1="122.00" x2="738.13" y2="134.00" stroke="#778899" stroke-width="2"/>
+<line x1="790.00" y1="122.00" x2="790.00" y2="134.00" stroke="#778899" stroke-width="2"/>
+<circle cx="790.00" cy="128.00" r="7" fill="#286F9B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="133" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#13233A">36/36  ·  100%</text>
+<text x="34" y="182" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#13233A">Gaussian blur</text>
+<line x1="252.00" y1="177.00" x2="790.00" y2="177.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="738.13" y1="177.00" x2="790.00" y2="177.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="738.13" y1="171.00" x2="738.13" y2="183.00" stroke="#778899" stroke-width="2"/>
+<line x1="790.00" y1="171.00" x2="790.00" y2="183.00" stroke="#778899" stroke-width="2"/>
+<circle cx="790.00" cy="177.00" r="7" fill="#286F9B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="182" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#13233A">36/36  ·  100%</text>
+<text x="34" y="231" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#13233A">Gaussian noise</text>
+<line x1="252.00" y1="226.00" x2="790.00" y2="226.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="738.13" y1="226.00" x2="790.00" y2="226.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="738.13" y1="220.00" x2="738.13" y2="232.00" stroke="#778899" stroke-width="2"/>
+<line x1="790.00" y1="220.00" x2="790.00" y2="232.00" stroke="#778899" stroke-width="2"/>
+<circle cx="790.00" cy="226.00" r="7" fill="#286F9B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="231" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#13233A">36/36  ·  100%</text>
+<text x="34" y="280" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#13233A">Illumination shift</text>
+<line x1="252.00" y1="275.00" x2="790.00" y2="275.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="738.13" y1="275.00" x2="790.00" y2="275.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="738.13" y1="269.00" x2="738.13" y2="281.00" stroke="#778899" stroke-width="2"/>
+<line x1="790.00" y1="269.00" x2="790.00" y2="281.00" stroke="#778899" stroke-width="2"/>
+<circle cx="790.00" cy="275.00" r="7" fill="#286F9B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="280" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#13233A">36/36  ·  100%</text>
+<text x="34" y="329" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#13233A">Low texture</text>
+<line x1="252.00" y1="324.00" x2="790.00" y2="324.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="713.77" y1="324.00" x2="787.35" y2="324.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="713.77" y1="318.00" x2="713.77" y2="330.00" stroke="#778899" stroke-width="2"/>
+<line x1="787.35" y1="318.00" x2="787.35" y2="330.00" stroke="#778899" stroke-width="2"/>
+<circle cx="775.06" cy="324.00" r="7" fill="#286F9B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="329" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#13233A">35/36  ·  97.2%</text>
+<text x="34" y="378" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#13233A">Simulated multimodal mapping</text>
+<line x1="252.00" y1="373.00" x2="790.00" y2="373.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="580.00" y1="373.00" x2="790.00" y2="373.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="580.00" y1="367.00" x2="580.00" y2="379.00" stroke="#778899" stroke-width="2"/>
+<line x1="790.00" y1="367.00" x2="790.00" y2="379.00" stroke="#778899" stroke-width="2"/>
+<circle cx="790.00" cy="373.00" r="7" fill="#286F9B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="378" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#13233A">6/6  ·  100%</text>
+<text x="34" y="427" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#13233A">Occlusion</text>
+<line x1="252.00" y1="422.00" x2="790.00" y2="422.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="635.81" y1="422.00" x2="757.28" y2="422.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="635.81" y1="416.00" x2="635.81" y2="428.00" stroke="#778899" stroke-width="2"/>
+<line x1="757.28" y1="416.00" x2="757.28" y2="428.00" stroke="#778899" stroke-width="2"/>
+<circle cx="715.28" cy="422.00" r="7" fill="#286F9B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="427" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#13233A">31/36  ·  86.1%</text>
+<text x="34" y="476" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#13233A">Partial overlap</text>
+<line x1="252.00" y1="471.00" x2="790.00" y2="471.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="692.38" y1="471.00" x2="781.73" y2="471.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="692.38" y1="465.00" x2="692.38" y2="477.00" stroke="#778899" stroke-width="2"/>
+<line x1="781.73" y1="465.00" x2="781.73" y2="477.00" stroke="#778899" stroke-width="2"/>
+<circle cx="760.11" cy="471.00" r="7" fill="#286F9B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="476" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#13233A">34/36  ·  94.4%</text>
+<text x="34" y="525" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="650" fill="#B6423C">Repeated pattern</text>
+<line x1="252.00" y1="520.00" x2="790.00" y2="520.00" stroke="#EEF2F5" stroke-width="3" stroke-linecap="round"/>
+<line x1="493.37" y1="520.00" x2="656.66" y2="520.00" stroke="#778899" stroke-width="3" stroke-linecap="round"/>
+<line x1="493.37" y1="514.00" x2="493.37" y2="526.00" stroke="#778899" stroke-width="2"/>
+<line x1="656.66" y1="514.00" x2="656.66" y2="526.00" stroke="#778899" stroke-width="2"/>
+<circle cx="580.78" cy="520.00" r="7" fill="#B6423C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="818" y="525" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="650" fill="#B6423C">22/36  ·  61.1%</text>
+<text x="252" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">0%</text>
+<text x="386.5" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">25%</text>
+<text x="521" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">50%</text>
+<text x="655.5" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">75%</text>
+<text x="790" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">100%</text>
+<text x="521" y="595" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#5D6B7A" letter-spacing="1">GEOMETRIC SUCCESS RATE</text>
+<line x1="34" y1="613" x2="966" y2="613" stroke="#DDE4EA"/>
+<text x="34" y="638" text-anchor="start" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5D6B7A">Points show observed success; whiskers show Wilson 95% CIs. Attempts share one source, so intervals are descriptive.</text>
+</svg>

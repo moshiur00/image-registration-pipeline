@@ -71,8 +71,9 @@ def test_readme_has_portfolio_navigation_without_weekly_structure() -> None:
     ):
         assert heading in readme
     assert "**Track A**" in readme and "**Track B**" in readme
-    assert "docs/figures/week08_r3_phase9/track_a_condition_rates.svg" in readme
-    assert "docs/figures/week08_r3_phase9/track_b_policy.svg" in readme
+    assert "docs/assets/readme/condition_success.svg" in readme
+    assert "docs/assets/readme/policy_coverage.svg" in readme
+    assert "scripts/readme_portfolio_figures.py --check" in readme
     assert "examples\\quickstart.py" in readme
     assert "examples/quickstart.py" in readme
     assert not any(line.startswith("## Week ") for line in readme.splitlines())
